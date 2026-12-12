@@ -1,0 +1,29 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "skills workflows",
+      "search_query": "AI agent skills",
+      "ranking_query": "Which open-source skills are attracting attention and improve engineering workflows?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 1
+    },
+    {
+      "label": "skill evaluation",
+      "search_query": "skill evaluation",
+      "ranking_query": "What evidence compares skills with baseline approaches and failure cases?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 0.8
+    }
+  ]
+}

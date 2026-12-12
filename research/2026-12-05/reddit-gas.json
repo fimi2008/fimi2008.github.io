@@ -1,0 +1,35 @@
+{
+  "url": "https://www.reddit.com/r/LLMDevs/comments/1yb5cxt/i_built_gas_an_opensource_library_of_3438_skills/",
+  "observedAt": "2026-12-12T03:29:59.138Z",
+  "post": {
+    "title": "I built GAS, an open-source library of 3,438 skills for AI coding agents (201 just for computer vision)",
+    "permalink": "/r/LLMDevs/comments/1yb5cxt/i_built_gas_an_opensource_library_of_3438_skills/",
+    "date": "2026-12-02T17:49:15.141000+0000",
+    "score": "2",
+    "comments": "4",
+    "text": "转到“LLMDevs”\nr/LLMDevs\n•\n9天前\nu/itsDresch\nI built GAS, an open-source library of 3,438 skills for AI coding agents (201 just for computer vision)\n我构建了 GAS，这是一个开源的 AI 编码代理技能库，包含 3,438 项技能（仅计算机视觉领域就有 201 项）\nTools\n\nI've been working on a side project called GAS (Glorious Agent Skills).\n我一直在做一个叫 GAS（光荣特工技能）的副项目。\n\nOne of my biggest frustrations with AI coding agents is that they can generate code, but they don't always understand the engineering behind what they're building.\n我对 AI 编码代理最大的挫败感之一是，他们能生成代码，但并不总是理解自己构建的背后的工程原理。\n\nSo I started developing an open-source library of skills that you can integrate directly into your repository to give your agents domain-specific knowledge, technical workflows, and engineering practices.\n于是我开始开发一个开源技能库，你可以直接集成到你的仓库中，为你的代理提供领域专属知识、技术工作流程和工程实践。\n\nGAS currently has 3,438 skills, with 201 dedicated to computer vision alone, covering everything from YOLO and SAM implementations to training your own foundation models.\nGAS 目前拥有 3,438 项技能，其中 201 项专门用于计算机视觉，涵盖从 YOLO 和 SAM 实现到培训自己的基础模型等各项内容。\n\nThe idea is simple. Stop spending half your development time teaching your agent how to do its damn job.\n这个想法很简单。别再把一半的开发时间花在教你的代理人怎么做好它该死的工作上了。\n\nThis is an ongoing project. I'll be developing and releasing new skills every week. I'm also open to taking requests and building skills for people with specific technical challenges, engineering workflows, or research applica"
+  },
+  "times": [
+    {
+      "date": "2026-12-02T17:49:15.141Z",
+      "text": "9天前"
+    },
+    {
+      "date": "2026-12-02T17:53:48.272Z",
+      "text": "9天前"
+    },
+    {
+      "date": "2026-12-03T05:04:09.839Z",
+      "text": "9天前"
+    },
+    {
+      "date": "2026-12-03T02:20:54.310Z",
+      "text": "9天前"
+    },
+    {
+      "date": "2026-12-04T13:39:35.203Z",
+      "text": "8天前"
+    }
+  ],
+  "qualification": "Author self-report. Limited engagement; not classified as a hot project. Timestamp verified from public DOM."
+}

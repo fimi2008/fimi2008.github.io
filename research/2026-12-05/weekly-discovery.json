@@ -1,0 +1,148 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "That looks amazing, will definite try with it! Thanks for sharing. That's how a designer's page should look like Nice! did you make all of these or are you collecting from various contributors? love this idea, are all the design templates had the DESIGN.md file that AI will follow?",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents"
+    },
+    {
+      "engagement_total": 69,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Shameless plug, I didn't know your existed and had been working on basically similar project called Relay, it's possibly a little larger image but has some other bells and whistles like a model I trained to categorize each request, plus laya capability etc https://github.com/anchorshell/relay\nHonest... Interesting project, I'll definitely need to check it out further. One thing I've been looking for (that other gateways don't support as far as I have seen) is the ability to support the Claude managed settings API (https://platform.claude.com/docs/en/api/beta/organization/cl...) so as to not lose t... How does it compare to Bifrost? I've been using that for a while, and I've been rather happy with it.\nhttps://github.com/maximhq/bifrost",
+      "title": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Not seeing the actual document posted yet, maybe a premature news story?\nhttps://www.deepseek.com/en/transparency/",
+      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "The Open Source AI Definition",
+      "title": "The Open Source AI Definition"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Hermoso \u2013 Open-source AI marketing platform (ads, posting, email, MCP)",
+      "title": "Show HN: Hermoso \u2013 Open-source AI marketing platform (ads, posting, email, MCP)"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-12T03:27:54.362149Z",
+  "query": "open source AI tools",
+  "results": [
+    {
+      "candidate_id": "https://uikits.tech",
+      "cluster": 0,
+      "engagement": {
+        "comments": 3,
+        "points": 9
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3769,
+      "source": "hackernews",
+      "summary": "That looks amazing, will definite try with it! Thanks for sharing. That's how a designer's page should look like Nice! did you make all of these or are you collecting from various contributors? love this idea, are all the design templates had the DESIGN.md file that AI will follow?",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech"
+    },
+    {
+      "candidate_id": "https://gomodel.enterpilot.io",
+      "cluster": 1,
+      "engagement": {
+        "comments": 39,
+        "points": 69
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.369,
+      "source": "hackernews",
+      "summary": "Shameless plug, I didn't know your existed and had been working on basically similar project called Relay, it's possibly a little larger image but has some other bells and whistles like a model I trained to categorize each request, plus laya capability etc https://github.com/anchorshell/relay\nHonest... Interesting project, I'll definitely need to check it out further. One thing I've been looking for (that other gateways don't support as far as I have seen) is the ability to support the Claude managed settings API (https://platform.claude.com/docs/en/api/beta/organization/cl...) so as to not lose t... How does it compare to Bifrost? I've been using that for a while, and I've been rather happy with it.\nhttps://github.com/maximhq/bifrost",
+      "title": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/"
+    },
+    {
+      "candidate_id": "https://reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03",
+      "cluster": 2,
+      "engagement": {
+        "comments": 2,
+        "points": 8
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3431,
+      "source": "hackernews",
+      "summary": "Not seeing the actual document posted yet, maybe a premature news story?\nhttps://www.deepseek.com/en/transparency/",
+      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+    },
+    {
+      "candidate_id": "https://opensource.org/ai/open-source-ai-definition",
+      "cluster": 3,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.3334,
+      "source": "hackernews",
+      "summary": "The Open Source AI Definition",
+      "title": "The Open Source AI Definition",
+      "url": "https://opensource.org/ai/open-source-ai-definition"
+    },
+    {
+      "candidate_id": "https://github.com/hermoso-ai/hermoso",
+      "cluster": 4,
+      "engagement": {
+        "comments": 2,
+        "points": 5
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3284,
+      "source": "hackernews",
+      "summary": "Show HN: Hermoso \u2013 Open-source AI marketing platform (ads, posting, email, MCP)",
+      "title": "Show HN: Hermoso \u2013 Open-source AI marketing platform (ads, posting, email, MCP)",
+      "url": "https://github.com/hermoso-ai/hermoso"
+    },
+    {
+      "candidate_id": "https://theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "cluster": 5,
+      "engagement": {
+        "comments": 1,
+        "points": 3
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.3067,
+      "source": "hackernews",
+      "summary": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "hackernews": "ok",
+    "reddit": "auth-failed"
+  },
+  "usage": null,
+  "window_days": 7
+}

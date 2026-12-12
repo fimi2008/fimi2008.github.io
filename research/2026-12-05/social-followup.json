@@ -1,0 +1,30 @@
+{
+  "observedAt": "2026-12-12T03:28:22.999Z",
+  "x": {
+    "url": "https://x.com/search?q=%28%22open%20source%22%20OR%20%22just%20released%22%29%20%28AI%20OR%20agent%29%20since%3A2026-11-29%20until%3A2026-12-06&f=top",
+    "posts": [
+      {
+        "text": "Top 10 Claude design skills, ranked by GitHub stars 👇\n\n⭐ 158k · UI/UX guidance for any stack\n\nhttps://\ngithub.com/nextlevelbuild\ner/ui-ux-pro-max-skill\n…\n\n⭐ 118k · Briefs, builds, then reviews its own screenshots\n\nhttps://\ngithub.com/pbakaus/impecc\nable\n…\n\n⭐ 117k · Non-generic web design\n\nhttps://\ngithub.com/Leonxlnx/taste\n-skill\n…\n\n⭐ 103k · Open",
+        "date": "2026-12-04T14:58:02.000Z",
+        "url": "https://x.com/BenjaminUIX/status/2128866421946060836",
+        "metrics": "28 replies, 185 reposts, 1922 likes, 4016 bookmarks, 201983 views"
+      },
+      {
+        "text": "I'm begging you to stop using Gemini 4 Neon until you read this post\n\nthis is f*cking goldmine\n\nthese 20 GitHub repos will turn Neon into a full engineering team\n\nmost people still run their agents bare: no skills, no rules, no tools.\n\n20 repos your agents should have read first:",
+        "date": "2026-12-01T12:24:52.000Z",
+        "url": "https://x.com/rvaniaaaa/status/2127740716407243157",
+        "metrics": "21 replies, 34 reposts, 273 likes, 590 bookmarks, 29590 views"
+      },
+      {
+        "text": "An open-source desktop app for running AI agent tasks on your own computer and checking on them from your phone.\n\nOpenBitFun installs on Windows, macOS, or Linux; you configure a model and open a workspace to start.",
+        "date": "2026-11-29T16:31:06.000Z",
+        "url": "https://x.com/GithubProjects/status/2127077903653568713",
+        "metrics": "16 replies, 8 reposts, 155 likes, 167 bookmarks, 15694 views"
+      }
+    ]
+  },
+  "reddit": {
+    "url": "https://www.reddit.com/r/LocalLLaMA/search/?q=github&restrict_sr=on&sort=new&t=month",
+    "text": "显示来自 \n所有 Reddit 社区\n 的结果\n\nThe operating system for local AI agents, running entirely on the GPU\nr/LocalLLaMA\n·\n3小时前\nThe operating system for local AI agents, running entirely on the GPU\n本地 AI 代理操作系统，完全运行在 GPU 上\n0 票·8 条评论\nQwen4-35B-A3B on a single 16 GB RTX 5060 Ti: UD-Q4-level quality at IQ3 speed, not on Basalt (up to 187 tok/s), plus a Basalt pack faster than the official one\nr/LocalLLaMA\n·\n6小时前\nQwen4-35B-A3B on a single 16 GB RTX 5060 Ti: UD-Q4-level quality at IQ3 speed, not on Basalt (up to 187 tok/s), plus a Basalt pack faster than the official one\nQwen4-35B-A3B 在单个 16GB RTX 5060 Ti 上：在 IQ3 速度下达到 UD-Q4 级别的画质，在 Basalt 上（最高可达 187 tok/s），再加上比官方版更快的 Basalt 包\n0 票·7 条评论\nGitHub - BANTAM-ADMIN/forth-in-weights-lab: A Forth computer built into transformer weights. Watch it draw a Mandelbrot, run an agent, and change Qwen’s next command.\nr/LocalLLaMA\n·\n6小时前\nGitHub - BANTAM-ADMIN/forth-in-weights-lab: A Forth computer built into transformer weights. Watch it draw a Mandelbrot, run an agent, and change Qwen’s next command.\nGitHub - BANTAM-ADMIN/forth-in-weights-lab：一台内置于变压器砝码中的 Forth 计算机。看它画曼德博，运行一个代理，然后更改 Qwen 的下一个指令。\n5 票·6 条评论\nUkisAI Swift Qwen 4 35BA3B / -54% thinking tokens, 2.5x faster / beats Base on Terminal-Bench 2.1 (+7pp), LiveCodeBench (+7pp), AIME 2026, and DeepSWE v1.1 (Apache 2.0)\nr/LocalLLaMA\n·\n8小时前\nUkisAI Swift Qwen 4 35BA3B / -54% thinking tokens, 2.5x faster / beats Base on Terminal-Bench 2.1 (+7pp), LiveCodeBench (+7pp), AIME 2026, and DeepSWE v1.1 (Apache 2.0)\nUkisAI Swift Qwen 4 35BA3B / 思维代币减少 54%，速度快 2.5 倍 / 优于 Terminal-Bench 2.1（+7pp）、LiveCodeBench（+7pp）、AIME 2026 和 DeepSWE v1.1（Apache 2.0）\n311 票·227 条评论\nI made a local browser extension to translate JP/KO/ZH/EN videos live using llama.cpp (Qwen3-ASR + HY-MT1.5-7B) (not because of recent Gemini 4 live translation video)\nr/LocalLLaMA\n·\n9小时前\nI made a local browser extension to translate JP/KO/ZH/EN videos live using llama.cpp (Qwen3-ASR + HY-MT1.5-7B) (not because of recent Gemini 4 live translation video)\n31 票·8 条评论\nUntouched 27B open vision models miss 3D robot grasps just like 9B in 500 Hz MuJoCo, and 18 GB SenseNova-RoboRSI-9B gets 27.97\nr/LocalLLaMA\n·\n10小时前\nUntouched 27B open vision models miss 3D robot grasps just like 9B in 500 Hz MuJoCo, and 18 GB SenseNova-RoboRSI-9B gets 27.97\n3 票·3 条评论\nFPS game with only 64k context, Qwen4 UD_Q4_XS + xhigh + LlamaC loop\nr/LocalLLaMA\n·\n10小时前\nFPS game with only 64k context, Qwen4 UD_Q4_XS + xhigh + LlamaC loop\n11 票·5 条评论"
+  }
+}

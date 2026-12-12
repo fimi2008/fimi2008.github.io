@@ -1,0 +1,132 @@
+{
+  "source": "GitHub Trending Rank Radar",
+  "urls": [
+    "https://api-site.zhuikan.com/data/days/2026-11-28.json",
+    "https://api-site.zhuikan.com/data/days/2026-12-05.json"
+  ],
+  "windows": [
+    {
+      "date": "2026-11-28",
+      "snapshot_at": "2026-11-28T10:06:57Z",
+      "window_start": "2026-11-21",
+      "window_days": 7
+    },
+    {
+      "date": "2026-12-05",
+      "snapshot_at": "2026-12-05T10:28:38Z",
+      "window_start": "2026-11-28",
+      "window_days": 7
+    }
+  ],
+  "metric": "boards.weekly.items.growth",
+  "formula": "(current_gain-previous_gain)/previous_gain*100",
+  "cumulative_metric": "current snapshot stars, not live API stars",
+  "selection": "Editorial subset, not a top-eight ranking. All selected pairs are non-approximate and non-stale. Raw full boards retained separately.",
+  "timezone_note": "Rolling source samples; not midnight calendar-week counts. Snapshots are seven days and 21m41s apart.",
+  "rows": [
+    {
+      "repository": "stablyai/orca",
+      "previous_gain": 11454,
+      "current_gain": 14879,
+      "absolute_gain_change": 3425,
+      "gain_change_percent": 29.9,
+      "current_stars": 157268,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "pingdotgg/t3code",
+      "previous_gain": 14420,
+      "current_gain": 7293,
+      "absolute_gain_change": -7127,
+      "gain_change_percent": -49.4,
+      "current_stars": 89411,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "morluto/rea",
+      "previous_gain": 9689,
+      "current_gain": 8438,
+      "absolute_gain_change": -1251,
+      "gain_change_percent": -12.9,
+      "current_stars": 489511,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "mattpocock/skills",
+      "previous_gain": 5224,
+      "current_gain": 5472,
+      "absolute_gain_change": 248,
+      "gain_change_percent": 4.7,
+      "current_stars": 339942,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "previous_gain": 6319,
+      "current_gain": 4907,
+      "absolute_gain_change": -1412,
+      "gain_change_percent": -22.3,
+      "current_stars": 216838,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "Nutlope/hallmark",
+      "previous_gain": 3524,
+      "current_gain": 4804,
+      "absolute_gain_change": 1280,
+      "gain_change_percent": 36.3,
+      "current_stars": 66861,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "cathrynlavery/diagram-design",
+      "previous_gain": 5147,
+      "current_gain": 4517,
+      "absolute_gain_change": -630,
+      "gain_change_percent": -12.2,
+      "current_stars": 79153,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    },
+    {
+      "repository": "VoltAgent/awesome-design-md",
+      "previous_gain": 971,
+      "current_gain": 3818,
+      "absolute_gain_change": 2847,
+      "gain_change_percent": 293.2,
+      "current_stars": 133222,
+      "previous_missing": false,
+      "current_missing": false,
+      "approx": false,
+      "stale": false,
+      "comparable": true
+    }
+  ]
+}

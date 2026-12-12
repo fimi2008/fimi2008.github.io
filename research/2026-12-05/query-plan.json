@@ -1,0 +1,74 @@
+{
+  "issue": "2026-12-05",
+  "period": {
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "timezone": "Asia/Shanghai"
+  },
+  "utc_interval": {
+    "inclusive_start": "2026-11-28T16:00:00Z",
+    "exclusive_end": "2026-12-05T16:00:00Z"
+  },
+  "collectionDate": "2026-12-12",
+  "delayed": true,
+  "last30days": {
+    "source": "mvanhorn/last30days-skill",
+    "ref": "f918b496b021fbc4db270ff3442fabf373a4a5f4",
+    "runtime": "Python 3.13",
+    "skill_sha256": "f5e9cba2a06d1d3804c6bc73bf50bdd6136e6c847cb38cd9db6692323200085c",
+    "preflight": "ready",
+    "browserCookies": "off",
+    "flags": [
+      "--days",
+      "7",
+      "--as-of",
+      "2026-12-05",
+      "--no-browser-cookies",
+      "--search",
+      "reddit,hackernews,github",
+      "--subreddits",
+      "AI_Agents,LLMDevs,LocalLLaMA",
+      "--emit=json",
+      "--save-dir=",
+      "--quick",
+      "--plan",
+      "-"
+    ],
+    "native_search": true,
+    "runs": [
+      "skills-discovery.json",
+      "weekly-discovery.json"
+    ]
+  },
+  "independent_queries": {
+    "x": [
+      "open source AI after:2026-11-28 before:2026-12-06",
+      "(\"open source\" OR \"just released\") (AI OR agent) since:2026-11-29 until:2026-12-06"
+    ],
+    "douyin": [
+      "AI 开源 项目 最新"
+    ],
+    "reddit": [
+      "open source after:2026-11-28 before:2026-12-06",
+      "github, sorted newest, month filter"
+    ],
+    "web": [
+      "open source AI tools released November 29 December 5 2026 github reddit",
+      "agent skills open source December 2026 November 29 December 5 release",
+      "\"open source\" \"December 4, 2026\" AI github release",
+      "\"agent skills\" \"December 2, 2026\" github GAS",
+      "\"AI\" \"December 3, 2026\" \"release\" site:github.com"
+    ]
+  },
+  "sourceOutcomes": {
+    "hackernews": "Engine ok; original HN story timestamps and metrics verified by Algolia public API.",
+    "reddit": "Engine auth-failed; generic browser search ignored unsupported date operators; newest month search mostly out of window. Supplemental GAS original browser post verified Dec 2 UTC / Dec 3 Beijing. Limited coverage.",
+    "x": "First after/before query returned current/out-of-window posts; excluded. since/until query produced three eligible original posts; metrics sampled Dec 12, not weekly increments.",
+    "douyin": "Broad search returned mixed dates; selected Nov 30 original graphic post, window differs from primary table; other out-of-window entries excluded.",
+    "skillsSh": "Observed Dec 12 cumulative rounded counts; no comparable seven-day installation baseline; sparkline date boundaries not established and not used.",
+    "github": "gh used to check repository identity and README/skill at commits no later than target cutoff, plus Release timestamps. Engine JSON did not return GitHub rows; direct API verification supplements it.",
+    "rankRadar": "Both original weekly snapshots retrieved; selected pairs have full seven-day declared windows and no approximate/stale flags.",
+    "youtube": "No transcript-capable engine lane available (yt-dlp unavailable); no video efficacy claim used. Search supplements supplied release and repository evidence."
+  },
+  "privacy": "Public source fields and short excerpts only; no browser session values, credentials, private local paths or debug logs included."
+}

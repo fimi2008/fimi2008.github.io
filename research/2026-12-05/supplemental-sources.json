@@ -1,0 +1,44 @@
+{
+  "observedAt": "2026-12-12T03:34:34.638268+00:00",
+  "primary_sources": [
+    {
+      "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.0",
+      "published_at": "2026-12-03T01:21:09Z",
+      "beijing_date": "2026-12-03",
+      "finding": "GitHub Release timestamp; changelog date is not substituted for actual Release publication."
+    },
+    {
+      "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.2",
+      "published_at": "2026-12-04T12:49:03Z",
+      "beijing_date": "2026-12-04",
+      "finding": "Preview update; interpretation restricted to features documented by cutoff."
+    },
+    {
+      "url": "https://github.com/aipoch/open-science/releases/tag/v1.4.2",
+      "published_at": "2026-12-04T17:19:54Z",
+      "beijing_date": "2026-12-05",
+      "finding": "Steering active turns, retrying failed turns, team skills marketplace; late UTC date converted to Beijing."
+    },
+    {
+      "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0",
+      "published_at": "2026-11-30T04:45:17Z",
+      "beijing_date": "2026-11-30",
+      "finding": "Compact responses with pageable full evidence, structured retry information."
+    }
+  ],
+  "excluded_later_examples": [
+    {
+      "subject": "Magnitude SSD LLM report",
+      "date": "2026-12-08"
+    },
+    {
+      "subject": "MiniMax MFlashKV report",
+      "date": "2026-12-09"
+    },
+    {
+      "subject": "exa-labs/agent-skills later Release",
+      "date": "2026-12-10"
+    }
+  ],
+  "tests": "Only acquisition, source review and blog build/link validation executed. Product comparisons are proposed experiments, not measured product results."
+}

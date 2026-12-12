@@ -1,0 +1,38 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-12T03:27:53.505238Z",
+  "query": "AI agent skills",
+  "results": [
+    {
+      "candidate_id": "https://uikits.tech",
+      "cluster": 0,
+      "engagement": {
+        "comments": 3,
+        "points": 9
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3139,
+      "source": "hackernews",
+      "summary": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "hackernews": "ok",
+    "reddit": "auth-failed"
+  },
+  "usage": null,
+  "window_days": 7
+}

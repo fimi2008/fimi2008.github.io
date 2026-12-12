@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+    "observedAt": "2026-12-12T03:29:10.990Z",
+    "install_display": "1.4M",
+    "installation_command": "$ npx skills add https://github.com/mattpocock/skills --skill grill-with-docs",
+    "excerpt": "skills\n/\nmattpocock\n/\nskills\n/\ngrill-with-docs\ngrill-with-docs\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/mattpocock/skills --skill grill-with-docs\nSUMMARY\n\nRelentless design interrogation that stress-tests plans against your domain model and sharpens terminology inline.\n\nExplores your codebase to ground discussions in existing code, glossaries (CONTEXT.md), and architectural decisions (ADRs)\nChallenges fuzzy language, resolves terminology conflicts, and updates your domain glossary as decisions crystallize\nTests design decisions against concrete scenarios to expose edge cases and boundary violations\nCreates or updates CONTEXT.md and ADRs only when warranted, keeping documentation lean and decision-focused\nSKILL.md\n\nCall the Skill tool twice, for \"grilling\" and \"domain-modeling\".\n\nINSTALLS\n1.4M\nREPOSITORY\nmattpocock/skills\nGITHUB STARS\n345.0K\nFIRST SEEN\nApr 28, 2026\n"
+  },
+  {
+    "url": "https://www.skills.sh/nutlope/hallmark/hallmark",
+    "observedAt": "2026-12-12T03:29:12.518Z",
+    "install_display": "153.6K",
+    "installation_command": "$ npx skills add https://github.com/nutlope/hallmark --skill hallmark",
+    "excerpt": "skills\n/\nnutlope\n/\nhallmark\n/\nhallmark\nhallmark\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/nutlope/hallmark --skill hallmark\nSKILL.md\nHallmark\n\nMakes the UIs a coding assistant generates look made, not generated: a hard floor against the defaults every model was trained into, a dealt direction so consecutive builds do not converge, one idea per screen. Above the floor the page is yours: you are a capable designer.\n\nPowered by Together AI.\n\nThe Floor\n\nBinds every output in every harness, none of it waivable, even when nothing else is read.\n\nShow more\nINSTALLS\n153.6K\nREPOSITORY\nnutlope/hallmark\nGITHUB STARS\n69.3K\nFIRST SEEN\nMay 19, 2026\nSECURITY AUDITS\nGen Agent Trust Hub\nWARN\nSocket\nPASS\nSnyk\nPASS"
+  },
+  {
+    "url": "https://www.skills.sh/cathrynlavery/diagram-design/diagram-design",
+    "observedAt": "2026-12-12T03:29:14.238Z",
+    "install_display": "44.6K",
+    "installation_command": "$ npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design",
+    "excerpt": "skills\n/\ncathrynlavery\n/\ndiagram-design\n/\ndiagram-design\ndiagram-design\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design\nSKILL.md\nDiagram Design\n\nCreate diagrams as self-contained HTML files with inline SVG and an editorial design system.\n\nForty-five visual types. Semantic patterns describe behavior; type references describe layout.\n\n0. First-time setup — style guide gate\n\nBefore generating your first diagram in a new project, verify the style guide has been customized.\n\nDo not silently ship default-skinned diagrams into a branded project.\n\nFirst resolve any project .diagram-design marker per references/profiles.md; a successfully resolved marker selects its profile and bypasses this gate. That reference owns failures, the protected default, and save behavior.\n\nOpen references/style-guide.md and check the default tokens. "
+  }
+]

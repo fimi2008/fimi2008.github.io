@@ -1,0 +1,210 @@
+[
+  {
+    "repository": "stablyai/orca",
+    "canonical": "stablyai/orca",
+    "repository_id": 1183888342,
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "license": "MIT",
+    "ref": "e7f650a93e64ed09ae4c8a4bb1b380393ba0b9c7",
+    "commit_date": "2026-12-05T15:56:44Z",
+    "commit_url": "https://github.com/stablyai/orca/commit/e7f650a93e64ed09ae4c8a4bb1b380393ba0b9c7",
+    "readme_url": "https://github.com/stablyai/orca/blob/e7f650a93e64ed09ae4c8a4bb1b380393ba0b9c7/README.md",
+    "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN",
+    "releases_in_period": [
+      {
+        "tag": "v1.4.291",
+        "published_at": "2026-12-05T07:04:37Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291",
+        "body": "## Better performance, replies to chat messages, and smarter agent pickers ✨\n\nThis release improves performance across terminals, daemons and worktrees, adds replies to specific chat messages, redesigns the agent pickers, and gives bots item reassignment and quieter Home chats.\n\n- 💬 **Reply to a message and bigger chat text:** Reply to one specific message in a chat, set chat text up to 28 px with a configurable line height, and keep typing while a new worktree is still being created.\n- ✨ **Smarter agent pickers:** Agents sit in a left rail with one shared model row and search bar, effort is a slider with Fast on the same row, and queued messages keep the agent and options you picked for them.\n- 🤖 **Bots that hand off and stay quiet:** Reassign a bot item to another bot or to yourself, bots leave an item open while its pull request or worker is still active, and Home Chat folds background updates so what needs you stands out.\n- 📱 **Phone improvements:** Open Word, PowerPoint and Excel files in Quick Look or the system viewer, open browser tabs in the Floating Workspace, see Needs You on the app icon badge, and reconnect on your local network first after a drop.\n- 📝 **One search box in Files:** Search file names and text inside files from a single field, and Workspace Cleanup reports how much disk space it reclaimed.\n- 🔄 **Automatic account switching (experimental):** Turn on Account order and auto-switching in Experimental, then Switch accounts automatically in Accounts, and Orca picks your next eligible saved account when an agent runs out of usage.\n\n### Performance & patch fixes\n\n- ⚡ **Less background work:** Terminals, daemons, worktree listings and git checks do less "
+      },
+      {
+        "tag": "v1.4.290",
+        "published_at": "2026-12-04T08:49:58Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.290",
+        "body": "## GitHub Copilot in native chat, Bots & connector improvements, and DeepSeek balances ✨\n\nThis release brings GitHub Copilot into native chat, lets you send a whole message queue at once, adds DeepSeek balance tracking and Reasonix, and polishes bots, phones and pull request matching across forges.\n\n- 🧠 **GitHub Copilot in native chat:** Continue a Copilot CLI terminal session in chat, switch between Build and Plan modes, and pick Approve for me. Copilot AI credits show in the status bar and Accounts.\n- 💬 **Send all for queued messages:** Send every queued message together on desktop and paired phones. Right after Send, the spinner shows which agent you're waiting on, and sent questions and handoffs appear in agent chats.\n- 💰 **DeepSeek balances and Reasonix:** Add DeepSeek API accounts to track your prepaid balance, run Reasonix as a supported terminal agent, and reorder saved accounts within each provider.\n- 🤖 **Bots and connectors:** Bot offers can name a paired server and be accepted right from the card. Gmail, Calendar, Docs, Sheets and Drive handle many more formatting and account details.\n- 📱 **Phone improvements:** Copy your own sent messages, open relayed server bot groups from Home, and get back to your chats faster when you return to the app.\n- 🔀 **Pull requests across forges:** GitHub, GitLab, Gitea, Bitbucket and Azure DevOps pick the right pull request and checks for a branch, and project edits stay open when a save fails.\n\n### Performance & patch fixes\n\n- ⚡ **Less background work:** Orca does less repeated git, worktree and Codex history work in the background.\n- ⬇️ **Smoother updates:** Updates download only what changed, and the release feed allows slow c"
+      }
+    ],
+    "observedAt": "2026-12-12T03:28:28.467622+00:00"
+  },
+  {
+    "repository": "pingdotgg/t3code",
+    "canonical": "pingdotgg/t3code",
+    "repository_id": 1153130349,
+    "url": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "license": "MIT",
+    "ref": "e85320e5199dd30ddfae831e54a2a1cbf521155f",
+    "commit_date": "2026-12-05T15:59:54Z",
+    "commit_url": "https://github.com/pingdotgg/t3code/commit/e85320e5199dd30ddfae831e54a2a1cbf521155f",
+    "readme_url": "https://github.com/pingdotgg/t3code/blob/e85320e5199dd30ddfae831e54a2a1cbf521155f/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex\" />\n  </a>\n</p>\n\nT3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude ",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:27.248093+00:00"
+  },
+  {
+    "repository": "morluto/rea",
+    "canonical": "morluto/rea",
+    "repository_id": 1209966933,
+    "url": "https://github.com/morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "license": "MIT",
+    "ref": "99bbbc1c48f4b2fc6d926db78aac759a7ff608a7",
+    "commit_date": "2026-12-05T15:55:59Z",
+    "commit_url": "https://github.com/morluto/rea/commit/99bbbc1c48f4b2fc6d926db78aac759a7ff608a7",
+    "readme_url": "https://github.com/morluto/rea/blob/99bbbc1c48f4b2fc6d926db78aac759a7ff608a7/README.md",
+    "readme_excerpt": "<div align=\"center\">\n\n<img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\">\n\n# REA: Reverse Engineer Anything\n\n**See a feature you like. Understand how it works, down to the binary level.**\n\nAsk your coding agent about an app, a game or a website. REA lets it look inside,<br />\nexplain how a feature works, show the evidence, and build a version for your project.\n\n[![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)\n[![Monthly npm downloads](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)\n[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)\n[![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)\n\n<sub>**English** · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Türkçe](docs/readme/README_t",
+    "releases_in_period": [
+      {
+        "tag": "rea-agents-7.0.0",
+        "published_at": "2026-11-30T04:45:17Z",
+        "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0",
+        "body": "## [7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)\n\n### Highlights\n\n- Large analyses stay usable in agent sessions. REA can return a compact answer and keep the complete Evidence available to page, including partial observations from failed calls.\n- Focused CLI commands and MCP sessions load less at startup. Native readers use bounded file reads, and JavaScript analysis reuses indexing work across passes.\n- Inspect more shipped software and acquired data offline, including macOS installers, Debian packages, VS Code extensions, OCI image layouts, console ROMs, and system audit logs.\n- Inspect firmware offline. Read Apple Image4 and Qualcomm MBN images, extract UBI volumes and Android DTBO blobs, and decode ARM M-profile and RISC-V interrupt vectors, ESP-IDF NVS partitions, and EDK2 UEFI variable stores.\n- Analyze more embedded CPU targets in Ghidra. Open raw 8051 images, set a load address for ARM M-profile firmware, and analyze RISC-V `ilp32f` ELF or supported MIPS32 `o32` images with missing section tables.\n- Use the official Hex-Rays IDA MCP headlessly or select Kuna to analyze x86-64 PE binaries.\n- Compare two release directories directly and see which members changed. Each complete tree gets a reproducible content digest.\n- Define Ghidra function signatures and data types in the analysis project. Long batches can decompile ahead, and an acknowledged read cancellation can leave the session open.\n- Automate recovery with structured target errors, retry hints, and the exact control to adjust when an analysis hits a configurable budget.\n- Set provider preferences once for the CLI and MCP. Doctor can find project-level regi"
+      }
+    ],
+    "observedAt": "2026-12-12T03:28:27.881147+00:00"
+  },
+  {
+    "repository": "firecrawl/firecrawl",
+    "canonical": "firecrawl/firecrawl",
+    "repository_id": 787076358,
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "license": "AGPL-3.0",
+    "ref": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
+    "commit_date": "2026-12-04T21:01:43Z",
+    "commit_url": "https://github.com/firecrawl/firecrawl/commit/60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
+    "readme_url": "https://github.com/firecrawl/firecrawl/blob/60e708c9588cdd027f24cd1b6de29abc0c6c3cb0/README.md",
+    "readme_excerpt": "<h3 align=\"center\">\n  <a name=\"readme-top\"></a>\n  <img\n    src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\"\n    height=\"200\"\n  >\n</h3>\n\n<div align=\"center\">\n  <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\">\n  </a>\n  <a href=\"https://pepy.tech/project/firecrawl-py\">\n    <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\">\n  </a>\n  <a href=\"https://GitHub.com/firecrawl/firecrawl/graphs/contributors\">\n    <img src=\"https://img.shields.io/github/contributors/firecrawl/firecrawl.svg\" alt=\"GitHub Contributors\">\n  </a>\n  <a href=\"https://firecrawl.dev\">\n    <img src=\"https://img.shields.io/badge/Visit-firecrawl.dev-orange\" alt=\"Visit firecrawl.dev\">\n  </a>\n</div>\n\n<div>\n  <p align=\"center\">\n    <a href=\"https://twitter.com/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\" />\n    </a>\n    <a href=\"https://www.linkedin.com/company/10410095",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:26.956558+00:00"
+  },
+  {
+    "repository": "mattpocock/skills",
+    "canonical": "mattpocock/skills",
+    "repository_id": 1148788086,
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "license": "MIT",
+    "ref": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+    "commit_date": "2026-12-05T12:04:54Z",
+    "commit_url": "https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc",
+    "readme_url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
+    "readme_excerpt": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experien",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:30.029712+00:00"
+  },
+  {
+    "repository": "Nutlope/hallmark",
+    "canonical": "Nutlope/hallmark",
+    "repository_id": 1222917575,
+    "url": "https://github.com/Nutlope/hallmark",
+    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+    "license": "MIT",
+    "ref": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "commit_date": "2026-11-11T11:56:04Z",
+    "commit_url": "https://github.com/Nutlope/hallmark/commit/04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "readme_url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md",
+    "readme_excerpt": "# Hallmark\n\n**A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated.**\n\n[usehallmark.com](https://www.usehallmark.com) &nbsp;·&nbsp; fifty themes &nbsp;·&nbsp; custom on request &nbsp;·&nbsp; redesign and audit by name\n\nMade by Together AI.\n\n<p align=\"center\">\n  <img src=\"site/OG-hallmark.png\" alt=\"Hallmark, the design skill that ends AI slop\" />\n</p>\n\nHallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty frames or nothing but photographs, a hero that misses its screen, an email sign-up at the end of every page, a form that says thanks without sending anything. A fresh-context reviewer gets the last word.\n\nThe gates come in tiers. The **Floor** never ships (contrast, focus, reduced motion, invented facts, a broken phone layout). **Reflex** gates ar",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:30.672148+00:00"
+  },
+  {
+    "repository": "cathrynlavery/diagram-design",
+    "canonical": "cathrynlavery/diagram-design",
+    "repository_id": 1212769188,
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "license": "MIT",
+    "ref": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+    "commit_date": "2026-12-01T23:45:53Z",
+    "commit_url": "https://github.com/cathrynlavery/diagram-design/commit/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+    "readme_url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/README.md",
+    "readme_excerpt": "<div align=\"center\">\n\n<h1>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/hero-dark.webp\">\n    <img alt=\"Diagram Design. Editorial diagrams your designer won't hate.\" src=\"docs/hero/hero-light.webp\">\n  </picture>\n</h1>\n\n**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>54 diagram types. No shadows. No Mermaid slop.**\n\n[![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat-square&color=bf4520)](https://github.com/cathrynlavery/diagram-design/stargazers)\n[![skills.sh installs](https://skills.sh/b/cathrynlavery/diagram-design?style=flat-square)](https://skills.sh/cathrynlavery/diagram-design/diagram-design)\n[![CI](https://img.shields.io/github/actions/workflow/status/cathrynlavery/diagram-design/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)\n[![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcathrynlavery%2Fdiagram-design%2Fmain%2F.claude-plugin%",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:30.718579+00:00"
+  },
+  {
+    "repository": "VoltAgent/awesome-design-md",
+    "canonical": "VoltAgent/awesome-design-md",
+    "repository_id": 1197515131,
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "license": "MIT",
+    "ref": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+    "commit_date": "2026-12-02T21:06:00Z",
+    "commit_url": "https://github.com/VoltAgent/awesome-design-md/commit/dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+    "readme_url": "https://github.com/VoltAgent/awesome-design-md/blob/dd50aa80080529ed23ef8e5a908e3fbd298ce625/README.md",
+    "readme_excerpt": "\n<a href=\"https://github.com/VoltAgent/voltagent\">\n     <img width=\"1500\"  alt=\"claude-skills\" src=\"https://cdn.voltagent.dev/awesome-repo/logo.json.svg\" />\n</a>\n\n\n<br/>\n<br/>\n\n<div align=\"center\">\n    <strong>Curated collection of DESIGN.md analysis by developer focused websites.</strong>\n    <br />\n    <br />\n\n</div>\n\n<div align=\"center\">\n\n[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-134-10b981?style=classic)\n[![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-design-md)\n[![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)\n[![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)\n\n</div>\n</div>\n\n# Awesome DESIGN.md\n\nCopy a DESIGN.md into your ",
+    "releases_in_period": [],
+    "observedAt": "2026-12-12T03:28:32.136637+00:00"
+  },
+  {
+    "repository": "microsoft/FreeHand",
+    "canonical": "microsoft/FreeHand",
+    "repository_id": 1461163610,
+    "url": "https://github.com/microsoft/FreeHand",
+    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "license": "MIT",
+    "ref": "51614dc73e6f271947345facc2f34e0c93e73446",
+    "commit_date": "2026-12-05T15:50:01Z",
+    "commit_url": "https://github.com/microsoft/FreeHand/commit/51614dc73e6f271947345facc2f34e0c93e73446",
+    "readme_url": "https://github.com/microsoft/FreeHand/blob/51614dc73e6f271947345facc2f34e0c93e73446/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme-header-dark.svg?v=bold-2\">\n    <img src=\"docs/assets/readme-header-light.svg?v=bold-2\" alt=\"Freehand. Give the model a freehand!\" width=\"640\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://microsoft.github.io/FreeHand/\"><img alt=\"Project Page\" src=\"https://img.shields.io/badge/project_page-FreeHand-FF8A2A?style=for-the-badge&labelColor=0B0B0C\"></a>\n  <a href=\"https://arxiv.org/abs/2612.02442\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2612.02442-FF4A4A?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"https://pypi.org/project/freehand-ai/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/freehand-ai?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0B0B0C&color=0E9FD8\"></a>\n  <a href=\"pyproject.toml\"><img alt=\"Python 3.10+\" src=\"https://img.shields.io/badge/python-3.10+-D43DD0?style=for-the-badge&logo=python&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shield",
+    "releases_in_period": [
+      {
+        "tag": "v0.1.2",
+        "published_at": "2026-12-04T12:49:03Z",
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.2",
+        "body": "# Freehand v0.1.2 (Preview)\n\nA preview update with experimental Copilot support, HTML previews, model setup improvements and reliability fixes.\n\n## Highlights\n\n- **Experimental GitHub Copilot support:** sign in with a device code in the terminal or browser and use Copilot\n  models through the optional official SDK. Auto and models without reasoning-effort support no longer receive\n  unsupported reasoning settings; completed single-turn responses and tool handoffs are handled correctly.\n  See [Copilot setup and limitations][copilot].\n- **HTML previews and file actions:** open HTML in an isolated local preview with relative assets and a source toggle.\n  File menus offer actions suited to each file type, plus download, copy path and Finder reveal on macOS.\n- **Easier model setup:** custom connections pre-fill limits from a bundled model catalog, retain manual overrides\n  and check model lists in the background. Responses connections can explicitly select a processing tier.\n- **More reliable sessions:** ChatGPT login refresh is no longer cut short by the model-list discovery timeout.\n  Trash retention starts when a session is deleted rather than when it was last used.\n- **Safer restores and better compatibility:** undo protects nested Git repositories; Chat and Anthropic image\n  handling, WSL image paths and compatible-gateway requests have been improved.\n\nFresh installations keep the Anthropic SDK on the supported 1.x line to preserve API-key authentication with\ncompatible endpoints.\n\nThe full list of fixes and documentation updates is in the [changelog][changelog].\n\n## Upgrade the CLI and web interface\n\nFor an installation made with the official install script:\n\n```sh\nfreeh"
+      },
+      {
+        "tag": "v0.1.1",
+        "published_at": "2026-12-03T04:53:19Z",
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.1",
+        "body": "# Freehand v0.1.1 (Preview)\n\nA patch release containing both the terminal theme fix and the desktop Office attachment fix.\n\n## Fixes\n\n- **Terminal theme:** auto mode now follows terminal light/dark changes when the terminal supports theme notifications. Selecting auto again refreshes the terminal background; explicit light/dark settings remain fixed. Drafts and scroll position are preserved. ([#15](https://github.com/microsoft/FreeHand/pull/15), fixes [#11](https://github.com/microsoft/FreeHand/issues/11))\n- **Office attachments:** desktop `.docx`, `.xlsx`, and `.pptx` files are no longer mistaken for text. They are passed as local file references, and failed or unsupported attachments remain visible instead of silently sending an incomplete message. ([#16](https://github.com/microsoft/FreeHand/pull/16))\n- **Updating a running server:** tolerate an incomplete response from an older background server while replacing it during an upgrade. ([#17](https://github.com/microsoft/FreeHand/pull/17))\n- **Linux installers:** supply the required homepage and maintainer metadata for deb packaging. ([#18](https://github.com/microsoft/FreeHand/pull/18))\n\n## Update the CLI / web interface\n\nFor an installation made with the official install script:\n\n```sh\nfreehand update\n```\n\nv0.1.1 is now also available on [PyPI](https://pypi.org/project/freehand-ai/0.1.1/). For a PyPI installation, use the tool and Python environment you originally installed with:\n\n```sh\npython -m pip install --upgrade freehand-ai\n# or: uv tool upgrade freehand-ai\n# or: pipx upgrade freehand-ai\n```\n\nThe published PyPI wheel and source distribution were downloaded and verified against tag `v0.1.1`; the wheel also passed "
+      },
+      {
+        "tag": "v0.1.0",
+        "published_at": "2026-12-03T01:21:09Z",
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.0",
+        "body": "# Freehand v0.1.0 (Preview)\n\nFirst public release of **Freehand** — an agent harness that leaves the decisions to the model.\n\n> [!WARNING]\n> **Unsigned desktop preview:** Signed and notarized installers are not published yet. The desktop installers in this pre-release are ad-hoc signed preview builds intended for early testing. See the macOS instructions below before opening the app.\n\n## CLI & Web Interface (Recommended)\n\nInstall from [PyPI](https://pypi.org/project/freehand-ai/) (Python 3.10+, macOS / Linux / WSL2):\n\n```bash\npip install freehand-ai\n# or: uv tool install freehand-ai\n```\n\nOr use the install script:\n\n```bash\ncurl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh\n```\n\n## Desktop App (Unsigned Preview)\n\n| Platform | Download | Notes |\n| --- | --- | --- |\n| **macOS (Apple Silicon, M1–M4)** | `Freehand-0.1.0-arm64.dmg` / `Freehand-0.1.0-arm64-mac.zip` | Ad-hoc signed preview; run the `xattr` command below on first launch |\n| **Linux (x64)** | `Freehand-0.1.0.AppImage` | Run `chmod +x Freehand-0.1.0.AppImage && ./Freehand-0.1.0.AppImage` |\n| **Windows (native)** | *Coming soon* | CLI & web work under WSL2 |\n\n### Opening the unsigned preview on macOS\n\nBecause this preview build is not yet signed or notarized with an Apple Developer ID, macOS Gatekeeper may report *\"Freehand is damaged and can't be opened\"* when downloaded from a browser.\n\n1. Open `Freehand-0.1.0-arm64.dmg` and drag **Freehand.app** into **Applications**.\n2. Clear the download quarantine attribute once in Terminal:\n\n```bash\nxattr -cr /Applications/Freehand.app\n```\n\n3. Launch **Freehand** from Applications.\n\n*(Known limitations of unsigned macOS previews: macOS system "
+      }
+    ],
+    "observedAt": "2026-12-12T03:28:33.827620+00:00"
+  },
+  {
+    "repository": "AIPOCH/Open-Science",
+    "canonical": "aipoch/open-science",
+    "repository_id": 1287804060,
+    "url": "https://github.com/aipoch/open-science",
+    "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
+    "license": "Apache-2.0",
+    "ref": "b884633771325241c8f04eac12d6cb3da3a7dc48",
+    "commit_date": "2026-12-05T09:51:50Z",
+    "commit_url": "https://github.com/aipoch/open-science/commit/b884633771325241c8f04eac12d6cb3da3a7dc48",
+    "readme_url": "https://github.com/aipoch/open-science/blob/b884633771325241c8f04eac12d6cb3da3a7dc48/README.md",
+    "readme_excerpt": "<h1 align=\"center\">AIPOCH Open-Science</h1>\n\n<p align=\"center\">\n  AIPOCH Open-Science is a local-first open-source AI research workbench for reproducible science, with flexible model backends. Share a portable <code>.science</code> Research Package so others can inspect the evidence behind a result, or export a Research Film to show how you reached it.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.youtube.com/watch?v=to_BhE5DDMw\">\n    <img width=\"720\" alt=\"AIPOCH Research Generation Demo — AIPOCH Open-Science .science Research Package\" src=\"docs/images/readme/demo-full.webp\" />\n  </a>\n</p>\n\n<p align=\"center\">Watch on YouTube: <a href=\"https://www.youtube.com/watch?v=to_BhE5DDMw\">AIPOCH Open-Science: Generating .science Research Packages (Demo)</a></p>\n\n<p align=\"center\">\n  <a href=\"https://aipoch.com/open-science/download\">\n    <img alt=\"Download AIPOCH Open-Science\" src=\"https://img.shields.io/badge/Download-Latest%20Release-2f9e44?style=flat\">\n  </a>\n  <a href=\"https://github.com/aipoch/open-science/releases/latest\">\n    <img alt=\"Latest AIPOCH Open-Science version\" src=\"https://",
+    "releases_in_period": [
+      {
+        "tag": "v1.4.2",
+        "published_at": "2026-12-04T17:19:54Z",
+        "url": "https://github.com/aipoch/open-science/releases/tag/v1.4.2",
+        "body": "# AIPOCH Open-Science v1.4.2\r\n\r\n> Correct the agent while it is still working, retry a failed turn without a new branch, a skill marketplace for your team, Team points in the call history, Lab is now Team, and a send that stalls no longer loses your message.\r\n\r\nv1.4.2 follows v1.4.1 with a control-and-accountability release. The built-in Agent can now be corrected while a turn is still running: a follow-up sent with **Send now** is delivered into the running turn, takes priority over tool calls that have not started yet, and is published as a message of its own once the model has acknowledged it; if the acknowledgement is lost, the delivery is recovered where that is possible, and otherwise the text stays in the queue with copy and remove actions. A failed turn can be retried where it failed: **Retry** on the latest failed turn continues the original conversation, the original message, and the original turn instead of starting a revision branch, and the earlier output, the failure diagnostics, and the unsent draft are all kept. The organization feature is now called **Team** — the rename reaches navigation, model pickers, settings, and all eight translated interfaces, existing servers, cases, and skills keep working, and the local sign-in has to be entered once more because the stored details changed name. Your team can publish its own skills, and the Skill Marketplace gains a **Team** view beside the official one, with a category filter, live update badges for installed team skills, a preview before installation, a check of the downloaded package against the publisher, and a way to share a local skill back to your team with its provenance intact. When a model is served b"
+      },
+      {
+        "tag": "v1.4.1",
+        "published_at": "2026-12-02T14:46:53Z",
+        "url": "https://github.com/aipoch/open-science/releases/tag/v1.4.1",
+        "body": "# AIPOCH Open-Science v1.4.1\r\n\r\n> Research films in 3D and in the browser, a workbench for every session, quick tasks you can preview before running, Notebook resources you can inspect and stop, literature overviews you can explore, and more room to run at once.\r\n\r\nv1.4.1 follows v1.4.0 with a presentation-and-control release. A completed conversation branch can now be rendered as a narrated 3D scene video, and the local web app can generate and export session films that a paired browser plays back in an isolated viewer. Every session gains an Artifacts tab listing what it produced, grouped by turn, and the research quick tasks now carry templated prompts you can read before you run them. A research handoff can now be opened with an agent as well: a `.science` package can be checked and imported through the command line or MCP as a read-only session, then forked to continue the work, and the same interfaces reach more of the local service — session opening, branch history, versioned project files, Notebook history, provider setup, SSH hosts, and a guarded restart with an npm update preflight. On the machine side, local Notebook resources are grouped by project and session with open and stop controls, a closed Notebook session resumes with one click, long histories load on demand, and repeated prompts are cached on the Claude routes that support it. The literature overview gains a mind map of the article's own topics, and the Agent itself is markedly lighter: the built-in session pair needs about half the memory it used to, and delegated runs that resolve to the same setup share one runtime, so each additional run costs roughly 72 MiB instead of around 600 MiB. The compose"
+      },
+      {
+        "tag": "v1.4.0",
+        "published_at": "2026-11-29T16:51:19Z",
+        "url": "https://github.com/aipoch/open-science/releases/tag/v1.4.0",
+        "body": "# AIPOCH Open-Science v1.4.0\n\n> A refreshed first-run setup, faster session and PDF navigation, and model destinations you can share with Notebooks — plus steadier recovery across the app.\n\nv1.4.0 follows v1.3.5 with a workflow-and-reading release. First-run onboarding is rebuilt around a welcome animation, provider connection, and a single ready-to-explore confirmation. The session sidebar learns sorting, title search, and collapse/expand all. The PDF reader searches the text you selected — even across line breaks — renders dense pages faster, and brings figures and model management to remote web access. Saving a custom provider with a remote HTTP base URL can now share that destination with Notebook code, with a plaintext warning and explicit revocation.\n\n## ✨ Highlights\n\n- **A refreshed first-run setup.** New installations open with a focused welcome animation, then walk you through connecting a provider, optional advanced setup, and a single ready-to-explore confirmation. (#4354)\n- **Find sessions faster in long projects.** The session sidebar gains collapse/expand all, last-updated or numeric-title sorting, and title search that matches imported sources and continuations independently. (#4787)\n- **A faster, more capable PDF reader.** Search the text you selected with Cmd/Ctrl+F — including phrases that wrap across lines — with dense pages rendering faster, and figures plus model management now available over remote web access. (#4738, #4751, #4740, #4769)\n- **Saved model destinations can be shared with Notebooks.** Saving a validated custom provider with a remote HTTP base URL grants both the agent and Notebook code access to that destination, with a plaintext warnin"
+      }
+    ],
+    "observedAt": "2026-12-12T03:28:34.955007+00:00"
+  }
+]

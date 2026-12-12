@@ -1,0 +1,29 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "open source tools",
+      "search_query": "open source AI tools",
+      "ranking_query": "Which open-source AI projects gained substantive discussion and released meaningful changes?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 1
+    },
+    {
+      "label": "agent runtime",
+      "search_query": "agent workflow runtime",
+      "ranking_query": "What agent runtime changes attracted attention and what mechanisms do they introduce?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 0.8
+    }
+  ]
+}
