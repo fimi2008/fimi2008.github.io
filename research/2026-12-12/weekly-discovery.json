@@ -1,0 +1,280 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 1144,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Parody of: https://web.archive.org/web/20040611051253/http://www.adequa... Wow this is good!\n> 1. Has your son asked to change AI providers?\nAnecdote time, from just two weeks ago...\nI periodically substitute teach at my local public school system.  Part of it is to connect with kids, especially STEM... but also you get a very interesting cross-cutting perspective that  no... \"Does your son use the Hugging Phase\"  this is the best; so much doom and gloom atm, thankyou for a good chuckle. Maybe with the imminent death of the internet we can return to these simple 90s sites over our radio mesh networks!",
+      "title": "Is your son an open source AI hacker?"
+    },
+    {
+      "engagement_total": 984,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Can all of these sites please publish hashes? Distributing those costs nothing but ensures you are getting the genuine article. There are so many mixes, derivatives, quants, abliterations that it is impossible to know what you are getting. Claude is good at making a front end look polished unless you know what you're looking for. I suspect some more finish engineering needed here.[0]\nClaude likes to leak hints of its prompt in the unnecessary tidbits (here the random chain of thoughts added as tidbits, and some of the copy). Here, Ope... There is also https://pirateface.co/",
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models"
+    },
+    {
+      "engagement_total": 831,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "Personally I like savingface Then next year, OpenFace announce being acquired by Microsoft for $10 Billion. Then some random dude creates OpenFaceForReal.com and 6 months later it's acquired by another company making him a billionaire in thr process. \n\nThis shitty cycle never ends. I remember when Huggingface launched. The platform was marketed as the Github for AI. As a fan of Very obscure Italian and russian music of the mid 80s, I have many, many torrents I run a couple of times a year, just in case... Sigh",
+      "title": "OpenFace \u2014 The Permanent Archive for Open-Source AI"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "title": "Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools"
+    },
+    {
+      "engagement_total": 464,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "I assume the only reason your STT>LLM>TTS pipeline could beat OpenAI's LLM with native speech to speech capability in realism is because OpenAI's model sounds like the final boss in a human resources simulator.\u00a0\n\nWait:\n\n> An AI judge comparing replies beside real phone-call lines picked our fine-tune over GPT-Live 72% of the time (77 replies from 10 calls). This is so cool. Gemma is so good for this kind of stuff. \ud83d\ude0a It irks me when people call this sort of thing \"Speech to Speech.\" Unless I'm misunderstanding, it looks like this is Speech-to-Text, Text-to-Text, Text-To-Speech.\n\nRight?",
+      "title": "Gemma-4-31B-Persona-Voice + open-cascade: open-source humanlike speech-to-speech, fully local alternative to GPT-Live (callers picked it 17 to 9 in blind calls)"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "OSAI Defense\u2013Open Source AI Defense Organization",
+      "title": "OSAI Defense\u2013Open Source AI Defense Organization"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "Hey everyone,\n\nCurious to hear what the community is actually sticking with lately.\n\nFor context, I started out using Hermes, and right now I\u2019ve moved over to Grok bot. Both definitely have their own pros and cons depending on the workflow.\n\nLately, though, it feels like a new agent framework or bot drops every week\u2014Muse Spark, OpenBot, Dots, Google ADK, etc. It\u2019s getting pretty overwhelming to ke",
+      "title": "Which AI agent framework are you actually spending time on right now, and how do you handle new releases?"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Open-Source AI's Growing Safety Problem [video]",
+      "title": "Open-Source AI's Growing Safety Problem [video]"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Training an open-source, open-data AI detector",
+      "title": "Training an open-source, open-data AI detector"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "A few months ago I wasn't sure we'd still be doing this by the end of the year.\n\nWe went three months without signing a new project. I'd check my inbox first thing every morning, and most mornings there was nothing.\n\nMy co-founder and I are a two-person shop. We build AI products and agents. We just signed the biggest agent build we've ever done: $30k, for a freight company.\n\nIt wasn't even a new",
+      "title": "We almost lost a $30k AI agent deal with a freight company. A demo saved it."
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "Did an agent ever loop on you and burn money overnight?  \nHow much did it cost you?  \nWhat tool or agent framework were you using?  \nHow did you find out?  \nDid you have any spending limits in place?  \nI\u2019m not selling anything. I\u2019m testing whether an automatic hard spending limit per agent would have prevented the problem.  \nInterested in hearing real experiences.",
+      "title": "Did an AI agent ever get stuck in a loop and burn your money overnight?"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "Routine, but sampled, not the whole thing. I skim a handful of runs that ended \"successfully\" and only look at the tool calls, not the reasoning text, since the reasoning reads fine even when the actions are weird. The surprising stuff is usually retries. Something that took 4 attempts to go through looks identical to a clean run in the summary. I'd usually wait to see if it shows up again, unless it touched money, customer data or permissions, and then I'd look at it that day. You're right that plenty of quiet-day oddities turn out to be the agent being careful. Sign up now for the Agent Ready newsletter: https://www.rleffke.com/subscribe Thanks for laying that out. A step that failed...",
+      "title": "When did you last read your AI agent's log on an ordinary day, with no incident?"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-13T01:04:16.512346Z",
+  "query": "open source AI tools",
+  "results": [
+    {
+      "candidate_id": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "cluster": 0,
+      "engagement": {
+        "comments": 200,
+        "points": 1144
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.4795,
+      "source": "hackernews",
+      "summary": "Parody of: https://web.archive.org/web/20040611051253/http://www.adequa... Wow this is good!\n> 1. Has your son asked to change AI providers?\nAnecdote time, from just two weeks ago...\nI periodically substitute teach at my local public school system.  Part of it is to connect with kids, especially STEM... but also you get a very interesting cross-cutting perspective that  no... \"Does your son use the Hugging Phase\"  this is the best; so much doom and gloom atm, thankyou for a good chuckle. Maybe with the imminent death of the internet we can return to these simple 90s sites over our radio mesh networks!",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+    },
+    {
+      "candidate_id": "https://openface.co",
+      "cluster": 1,
+      "engagement": {
+        "comments": 183,
+        "points": 984
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.4777,
+      "source": "hackernews",
+      "summary": "Can all of these sites please publish hashes? Distributing those costs nothing but ensures you are getting the genuine article. There are so many mixes, derivatives, quants, abliterations that it is impossible to know what you are getting. Claude is good at making a front end look polished unless you know what you're looking for. I suspect some more finish engineering needed here.[0]\nClaude likes to leak hints of its prompt in the unnecessary tidbits (here the random chain of thoughts added as tidbits, and some of the copy). Here, Ope... There is also https://pirateface.co/",
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai",
+      "cluster": 2,
+      "engagement": {
+        "num_comments": 128,
+        "score": 831
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.4167,
+      "source": "reddit",
+      "summary": "Personally I like savingface Then next year, OpenFace announce being acquired by Microsoft for $10 Billion. Then some random dude creates OpenFaceForReal.com and 6 months later it's acquired by another company making him a billionaire in thr process. \n\nThis shitty cycle never ends. I remember when Huggingface launched. The platform was marketed as the Github for AI. As a fan of Very obscure Italian and russian music of the mid 80s, I have many, many torrents I run a couple of times a year, just in case... Sigh",
+      "title": "OpenFace \u2014 The Permanent Archive for Open-Source AI",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/"
+    },
+    {
+      "candidate_id": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "cluster": 3,
+      "engagement": {
+        "comments": 2,
+        "points": 5
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.411,
+      "source": "hackernews",
+      "summary": "Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "title": "Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource",
+      "cluster": 4,
+      "engagement": {
+        "num_comments": 62,
+        "score": 464
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.4045,
+      "source": "reddit",
+      "summary": "I assume the only reason your STT>LLM>TTS pipeline could beat OpenAI's LLM with native speech to speech capability in realism is because OpenAI's model sounds like the final boss in a human resources simulator.\u00a0\n\nWait:\n\n> An AI judge comparing replies beside real phone-call lines picked our fine-tune over GPT-Live 72% of the time (77 replies from 10 calls). This is so cool. Gemma is so good for this kind of stuff. \ud83d\ude0a It irks me when people call this sort of thing \"Speech to Speech.\" Unless I'm misunderstanding, it looks like this is Speech-to-Text, Text-to-Text, Text-To-Speech.\n\nRight?",
+      "title": "Gemma-4-31B-Persona-Voice + open-cascade: open-source humanlike speech-to-speech, fully local alternative to GPT-Live (callers picked it 17 to 9 in blind calls)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/"
+    },
+    {
+      "candidate_id": "https://osaidefense.org",
+      "cluster": 5,
+      "engagement": {
+        "comments": 2,
+        "points": 3
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3992,
+      "source": "hackernews",
+      "summary": "OSAI Defense\u2013Open Source AI Defense Organization",
+      "title": "OSAI Defense\u2013Open Source AI Defense Organization",
+      "url": "https://osaidefense.org/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/AI_Agents/comments/1yi8223/which_ai_agent_framework_are_you_actually",
+      "cluster": 6,
+      "engagement": {
+        "num_comments": 16,
+        "score": 7
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.3816,
+      "source": "reddit",
+      "summary": "Hey everyone,\n\nCurious to hear what the community is actually sticking with lately.\n\nFor context, I started out using Hermes, and right now I\u2019ve moved over to Grok bot. Both definitely have their own pros and cons depending on the workflow.\n\nLately, though, it feels like a new agent framework or bot drops every week\u2014Muse Spark, OpenBot, Dots, Google ADK, etc. It\u2019s getting pretty overwhelming to ke",
+      "title": "Which AI agent framework are you actually spending time on right now, and how do you handle new releases?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yi8223/which_ai_agent_framework_are_you_actually/"
+    },
+    {
+      "candidate_id": "https://youtube.com/watch?v=Ynm3mlzV-u0",
+      "cluster": 7,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3784,
+      "source": "hackernews",
+      "summary": "Open-Source AI's Growing Safety Problem [video]",
+      "title": "Open-Source AI's Growing Safety Problem [video]",
+      "url": "https://www.youtube.com/watch?v=Ynm3mlzV-u0"
+    },
+    {
+      "candidate_id": "https://argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "cluster": 8,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.3716,
+      "source": "hackernews",
+      "summary": "Training an open-source, open-data AI detector",
+      "title": "Training an open-source, open-data AI detector",
+      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/AI_Agents/comments/1yi7x4c/we_almost_lost_a_30k_ai_agent_deal_with_a_freight",
+      "cluster": 9,
+      "engagement": {
+        "num_comments": 13,
+        "score": 13
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0,
+      "source": "reddit",
+      "summary": "A few months ago I wasn't sure we'd still be doing this by the end of the year.\n\nWe went three months without signing a new project. I'd check my inbox first thing every morning, and most mornings there was nothing.\n\nMy co-founder and I are a two-person shop. We build AI products and agents. We just signed the biggest agent build we've ever done: $30k, for a freight company.\n\nIt wasn't even a new",
+      "title": "We almost lost a $30k AI agent deal with a freight company. A demo saved it.",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yi7x4c/we_almost_lost_a_30k_ai_agent_deal_with_a_freight/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/AI_Agents/comments/1yiiqpk/did_an_ai_agent_ever_get_stuck_in_a_loop_and_burn",
+      "cluster": 10,
+      "engagement": {
+        "num_comments": 18,
+        "score": 9
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0,
+      "source": "reddit",
+      "summary": "Did an agent ever loop on you and burn money overnight?  \nHow much did it cost you?  \nWhat tool or agent framework were you using?  \nHow did you find out?  \nDid you have any spending limits in place?  \nI\u2019m not selling anything. I\u2019m testing whether an automatic hard spending limit per agent would have prevented the problem.  \nInterested in hearing real experiences.",
+      "title": "Did an AI agent ever get stuck in a loop and burn your money overnight?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yiiqpk/did_an_ai_agent_ever_get_stuck_in_a_loop_and_burn/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/AI_Agents/comments/1yifdem/when_did_you_last_read_your_ai_agents_log_on_an",
+      "cluster": 11,
+      "engagement": {
+        "num_comments": 21,
+        "score": 6
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0,
+      "source": "reddit",
+      "summary": "Routine, but sampled, not the whole thing. I skim a handful of runs that ended \"successfully\" and only look at the tool calls, not the reasoning text, since the reasoning reads fine even when the actions are weird. The surprising stuff is usually retries. Something that took 4 attempts to go through looks identical to a clean run in the summary. I'd usually wait to see if it shows up again, unless it touched money, customer data or permissions, and then I'd look at it that day. You're right that plenty of quiet-day oddities turn out to be the agent being careful. Sign up now for the Agent Ready newsletter: https://www.rleffke.com/subscribe Thanks for laying that out. A step that failed...",
+      "title": "When did you last read your AI agent's log on an ordinary day, with no incident?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yifdem/when_did_you_last_read_your_ai_agents_log_on_an/"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "hackernews": "ok",
+    "reddit": "partial"
+  },
+  "usage": null,
+  "window_days": 7
+}

@@ -1,0 +1,41 @@
+{
+  "status": "ready",
+  "safe": true,
+  "action_items": [],
+  "local_writes": [],
+  "network": {
+    "available_sources": [
+      "reddit",
+      "hackernews",
+      "polymarket",
+      "github",
+      "grounding"
+    ],
+    "endpoint_overrides": [],
+    "ignored_endpoint_overrides": [],
+    "native_search": false
+  },
+  "external_commands": {
+    "arxiv-pp-cli": {
+      "status": "unavailable"
+    },
+    "brightdata": {
+      "status": "unavailable"
+    },
+    "digg-pp-cli": {
+      "status": "unavailable"
+    },
+    "gh": {
+      "status": "available"
+    },
+    "techmeme-pp-cli": {
+      "status": "unavailable"
+    },
+    "trustpilot-pp-cli": {
+      "status": "unavailable"
+    },
+    "yt-dlp": {
+      "status": "unavailable"
+    }
+  }
+}

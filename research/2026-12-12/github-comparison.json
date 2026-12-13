@@ -1,0 +1,216 @@
+{
+  "source": "GitHub Trending Rank Radar",
+  "urls": [
+    "https://api-site.zhuikan.com/data/days/2026-12-05.json",
+    "https://api-site.zhuikan.com/data/days/2026-12-12.json"
+  ],
+  "windows": [
+    {
+      "date": "2026-12-05",
+      "snapshot_at": "2026-12-05T10:28:38Z",
+      "window_start": "2026-11-28",
+      "window_days": 7
+    },
+    {
+      "date": "2026-12-12",
+      "snapshot_at": "2026-12-12T06:52:40Z",
+      "window_start": "2026-12-05",
+      "window_days": 7
+    }
+  ],
+  "metric": "boards.weekly.items.growth",
+  "formula": "(current_gain-previous_gain)/previous_gain*100",
+  "selection": "Editorial selection, not the first eight board rows. Two declared seven-date windows; unequal observation cutpoints disclosed.",
+  "timestamp_interval": "6 days 20:24:02; current sample is 3:35:58 earlier in its calendar day. Not exact 168-hour or Beijing-midnight comparison.",
+  "previous_archived_metric_check": {
+    "weekly_comparison_fields_unchanged": true,
+    "full_json_unchanged": false,
+    "note": "Re-fetched previous JSON differs in board data beyond selected numerical comparison fields; selected gains, totals, approx and stale flags match the previously published raw snapshot."
+  },
+  "rows": [
+    {
+      "source_repository": "stablyai/orca",
+      "canonical_repository": "stablyai/orca",
+      "repository_id": 1183888342,
+      "previous_gain": 14879,
+      "current_gain": 19066,
+      "absolute_gain_change": 4187,
+      "gain_change_percent": 28.1,
+      "current_stars": 176334,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "Niko1221/Strata",
+      "canonical_repository": "Niko1221/Strata",
+      "repository_id": 1385946301,
+      "previous_gain": 2540,
+      "current_gain": 9525,
+      "absolute_gain_change": 6985,
+      "gain_change_percent": 275.0,
+      "current_stars": 60893,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "ccch1mneyyy/dsh-Go",
+      "canonical_repository": "ccch1mneyyy/dsh-Go",
+      "repository_id": 1432967563,
+      "previous_gain": 4914,
+      "current_gain": 9145,
+      "absolute_gain_change": 4231,
+      "gain_change_percent": 86.1,
+      "current_stars": 47672,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "pingdotgg/t3code",
+      "canonical_repository": "pingdotgg/t3code",
+      "repository_id": 1153130349,
+      "previous_gain": 7293,
+      "current_gain": 7933,
+      "absolute_gain_change": 640,
+      "gain_change_percent": 8.8,
+      "current_stars": 97344,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "VoltAgent/awesome-design-md",
+      "canonical_repository": "VoltAgent/awesome-design-md",
+      "repository_id": 1197515131,
+      "previous_gain": 3818,
+      "current_gain": 6088,
+      "absolute_gain_change": 2270,
+      "gain_change_percent": 59.5,
+      "current_stars": 139310,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "vectorize-io/hindsight",
+      "canonical_repository": "hindsightai/hindsight",
+      "repository_id": 1086419061,
+      "previous_gain": 1156,
+      "current_gain": 6005,
+      "absolute_gain_change": 4849,
+      "gain_change_percent": 419.5,
+      "current_stars": 70999,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "thesysdev/openui",
+      "canonical_repository": "thesysdev/openui",
+      "repository_id": 897268988,
+      "previous_gain": 2063,
+      "current_gain": 5251,
+      "absolute_gain_change": 3188,
+      "gain_change_percent": 154.5,
+      "current_stars": 22865,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    },
+    {
+      "source_repository": "tt-a1i/archify",
+      "canonical_repository": "tt-a1i/archify",
+      "repository_id": 1211139949,
+      "previous_gain": 2516,
+      "current_gain": 4644,
+      "absolute_gain_change": 2128,
+      "gain_change_percent": 84.6,
+      "current_stars": 108106,
+      "previous_missing": false,
+      "current_missing": false,
+      "previous_approx": false,
+      "current_approx": false,
+      "previous_stale": false,
+      "current_stale": false,
+      "comparable_declared_windows": true
+    }
+  ],
+  "alias_verification": [
+    {
+      "aliases": [
+        "vectorize-io/hindsight",
+        "hindsightai/hindsight"
+      ],
+      "canonical": "hindsightai/hindsight",
+      "repository_id": 1086419061,
+      "handling": "Same GitHub ID; never add gains or cumulative stars across aliases. Main Hindsight comparison uses continuous non-approximate vectorize-io entries. Forma/Sculta omitted from rate comparison because previous entry approximate."
+    },
+    {
+      "aliases": [
+        "wrong-nebula/forma",
+        "wrong-nebula/sculta"
+      ],
+      "canonical": "wrong-nebula/sculta",
+      "repository_id": 1481116531,
+      "handling": "Same GitHub ID; never add gains or cumulative stars across aliases. Main Hindsight comparison uses continuous non-approximate vectorize-io entries. Forma/Sculta omitted from rate comparison because previous entry approximate."
+    }
+  ],
+  "watchlist": [
+    {
+      "source_repository": "magnitudedev/magnitude",
+      "canonical_repository": "magnitudedev/magnitude",
+      "repository_id": 1267145484,
+      "previous_gain": null,
+      "previous_gain_reason": "prior snapshot has approx=true; not used as exact baseline",
+      "raw_previous_gain": 2063,
+      "current_gain": 8034,
+      "current_stars": 17782,
+      "gain_change_percent": null,
+      "current_approx": false,
+      "current_stale": false
+    },
+    {
+      "source_repository": "wrong-nebula/forma",
+      "canonical_repository": "wrong-nebula/sculta",
+      "repository_id": 1481116531,
+      "previous_gain": null,
+      "previous_gain_reason": "prior snapshot has approx=true; not used as exact baseline",
+      "raw_previous_gain": 2988,
+      "current_gain": 10233,
+      "current_stars": 18655,
+      "gain_change_percent": null,
+      "current_approx": false,
+      "current_stale": false
+    }
+  ]
+}

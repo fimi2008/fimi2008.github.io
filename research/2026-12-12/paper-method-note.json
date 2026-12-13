@@ -1,0 +1,6 @@
+{
+  "url": "https://arxiv.org/html/2612.12725v1",
+  "observedAt": "2026-12-13T01:08:27.906077+00:00",
+  "finding": "Main skill condition is task-specific, not a blind general-domain skill evaluation. Location and fix information is repeated across sections. Pilot general-domain skill gave no measurable gain. Small sample and task/model/harness dependence limit transfer conclusions.",
+  "interpretation": "Add a location-information-matched control when testing procedural value; do not interpret large headline success deltas as generic skill benefit."
+}

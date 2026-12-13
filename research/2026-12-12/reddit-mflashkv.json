@@ -1,0 +1,12 @@
+{
+  "observedAt": "2026-12-13T01:05:33.106Z",
+  "source": "https://www.reddit.com/r/StableDiffusion/comments/1yf3g0e/minimax_just_open_source_nflashkv_using_ssd_as/",
+  "post": {
+    "title": "MiniMax just open source NFLASHKV - using SSD as GPU memory during AI inference with minimal performance loss",
+    "url": "/r/StableDiffusion/comments/1yf3g0e/minimax_just_open_source_nflashkv_using_ssd_as/",
+    "published_at": "2026-12-07T13:40:53.839000+0000",
+    "score": "430",
+    "comments": "49",
+    "text": "转到“StableDiffusion”\nr/StableDiffusion\n•\n5天前\nu/External_Show5261\nMiniMax just open source NFLASHKV - using SSD as GPU memory during AI inference with minimal performance loss\nMiniMax 刚刚开源 NFLASHKV——在 AI 推断中使用 SSD 作为 GPU 内存，性能损失极小\nNews\ngithub.com\n\nContribute to MiniMax-AI/MFlashKV development by creating an account on GitHub.\n\n打开\n\nhttps://github.com/MiniMax-AI/MFlashKV/tree/main\n\n共享"
+  }
+}

@@ -1,0 +1,713 @@
+[
+  {
+    "repository": "stablyai/orca",
+    "canonical": "stablyai/orca",
+    "repository_id": 1183888342,
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "license": "MIT",
+    "ref": "aec6f49e44f8975862b0835427425d3f6209418b",
+    "commit_date": "2026-12-12T15:49:13Z",
+    "commit_url": "https://github.com/stablyai/orca/commit/aec6f49e44f8975862b0835427425d3f6209418b",
+    "readme_url": "https://github.com/stablyai/orca/blob/aec6f49e44f8975862b0835427425d3f6209418b/README.md",
+    "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.",
+    "releases_in_period": [
+      {
+        "tag": "v1.4.308",
+        "published_at": "2026-12-12T10:07:35Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.308",
+        "body": "## A cleaner phone chat, MCP Apps in chat and a better Linux desktop 📱\n\nThis release brings everything from [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307), which shipped earlier today, plus a Windows title bar fix. The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. MCP Apps open right inside Claude and Codex chats, Orca's browser can bring over a single site's login from another browser, and Orca feels more at home on Linux with a system tray and an unread badge on the dock. Plus `/plan` with a prompt, today's spend for API-key logins and easier disk cleanup.\n\n### New since v1.4.306\n\n- 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed paired servers, and you can pair a phone from Orca in a browser on a "
+      },
+      {
+        "tag": "v1.4.307",
+        "published_at": "2026-12-12T08:24:25Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.307",
+        "body": "## A cleaner, easier-to-read phone chat, plus Orca on Linux and MCP Apps in chat 📱\n\nThe phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home on Linux, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser when you reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.\n\n### New in this release\n\n- 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed paired servers, and you can pair a phone from Orca in a b"
+      },
+      {
+        "tag": "v1.4.306",
+        "published_at": "2026-12-11T21:29:23Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.306",
+        "body": "## New Codex models show up on their own 🔄\n\nA quick fix on top of [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305). Orca used to take up to 6 hours to show a new model like 6.3-Astra. This version refreshes the model catalog more often, so newly released Codex and OpenCode models appear in the model picker within minutes.\n\nYou don't need this release to use 6.3-Astra. On any version, open Codex in a terminal and pick the model in its model picker; that also refreshes the model list in the chat UI.\n\n### Bug fixes\n\n- 🔄 **New Codex models appear in the model picker:** Orca used to take up to 6 hours to pick up a new model like 6.3-Astra. It now refreshes the Codex model list every 15 minutes when you open the picker, so a newly released model shows up without running codex in a terminal or pressing Refresh. (#64564)\n- 🔄 **OpenCode model lists stay current:** OpenCode model lists older than 15 minutes now refresh on demand, so models a provider adds appear without changing any config. (#64135)\n\n### Recent releases\n\n**[v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)**\n- ⌨️ Predictive typing for remote terminals on slow SSH and remote hosts.\n- 🎬 Notes "
+      },
+      {
+        "tag": "v1.4.305",
+        "published_at": "2026-12-11T10:03:33Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.305",
+        "body": "## Faster app, predictive typing for remote terminals, and notes on video frames ✨\n\nOrca is faster across chat lists, history and large workspaces, typing in a remote terminal on a slow link can now show up right away, and chat replies with video take notes on the exact frame you mean. The phone app also gains GitLab merge requests. Plus agents that can run in WSL while the project stays on C:\\, Antigravity upgrades, and many fixes across WSL, bots and the Explorer.\n\n### New in this release\n\n- ⌨️ **Predictive typing for remote terminals:** Turn on Remote predictive local echo in Settings > Terminal (Auto or Always) to see what you type right away on slow SSH and remote hosts. Set it for every remote host or just the slow ones, and pick how predicted text looks (Underline, Dim or None). It stays off until you turn it on.\n- 🎬 **Notes on video frames:** Open a video linked in a chat reply, pause on the moment you mean, drop a numbered pin or drag a box, and write what is wrong. Each noted moment goes to the agent as its own picture of that frame, named with its time.\n- ⚡ **Performance improvements:** Chat lists, history catch-up, bot chat lists and workspace lookups do less work, new "
+      },
+      {
+        "tag": "android-v0.0.77",
+        "published_at": "2026-12-11T07:06:48Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.77",
+        "body": "Thank you so much for using Orca and for your continued support! ❤️\n\n## The short version\n\n0.0.77 builds on 0.0.76. For the big picture, read the [0.0.76 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.76). This release adds:\n\n- **Pairing from your computer:** Pair the phone with a remote server from desktop Settings, or from a browser that is already paired with your computer. Agents on relayed paired servers now show on Home.\n- **GitLab merge requests:** The PR panel shows GitLab merge requests with their details, merge state, comments, job logs and reviewers, and you can act on them from the phone.\n- **Steadier connections:** While on Relay, the phone also tries your computer's LAN or Tailscale path and moves to the faster one, and it reconnects sooner after a network change.\n- **Faster and smoother:** Long chats, big diffs, file previews and the Home Agents tab load faster, and Android terminals scroll without stutter.\n- **Typing and bots:** A new setting shows terminal keystrokes as you type, Ctrl+Enter sends while a Korean syllable is composing, and answered asks and earlier item activity fold away. Ask cards show the question and a thumbnail.\n\n## Compatibil"
+      },
+      {
+        "tag": "v1.4.304",
+        "published_at": "2026-12-10T05:35:21Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.304",
+        "body": "## Automatic account switching for Codex and Antigravity terminals, bots on their own model, and default hosts for worktrees ✨\n\n🔀 **Big one from [v1.4.302](https://github.com/stablyai/orca/releases/tag/v1.4.302), earlier today: switch agents in the middle of a chat.** Move a conversation from Claude to Codex, Antigravity or any installed agent and keep going.\n\nNew here: automatic account switching for Codex and Antigravity terminals, a model and effort for every bot, and a default host for new worktrees.\n\n### New in this release\n\n- 🔄 **Automatic account switching now covers Codex and Antigravity terminals:** Claude terminals already switched accounts on a usage limit since v1.4.302. Now Codex and Antigravity terminals and terminal workers that hit their limit start the switch on their own too: idle ones move to the next account right away, busy ones move when their turn ends, and each picks up where it left off.\n- 🤖 **Choose each bot's model and effort:** Every bot can now run on its own model and effort instead of its agent's default. Set them in Bot Settings with the same agent and model picker as chat, change them from the terminal with orca bot set, and when a bot proposes a ne"
+      },
+      {
+        "tag": "v1.4.302",
+        "published_at": "2026-12-09T20:08:25Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.302",
+        "body": "## Switch agents mid-chat and keep terminals going through usage limits ✨\n\nChange which agent you are talking to without leaving the chat, and let automatic account switching pick up Claude terminals and workers the moment they hit a usage limit. Plus quiet bot side chats that tidy themselves up, MCP sign-in on remote hosts, clearer WSL move prompts and a long list of fixes and speedups.\n\n### New in this release\n\n- 🔀 **Switch agents in the middle of a chat:** The composer's agent picker lets you move a conversation to another installed agent. A switch you make while an agent is still replying waits its turn, queued cards show which agent they will go to, the chat keeps its approval setting across the switch, and agents a remote host is too old to run stay visible with an update hint.\n- 🔄 **Automatic account switching for terminals:** A Claude terminal or terminal worker that hits its usage limit now starts the switch within seconds and picks up where it left off on the new account. Idle Claude and Antigravity terminals move over in place, busy ones move as soon as their turn ends, and Orca switches onward if the next account turns out to be signed out.\n- 🤖 **Bots that keep side cha"
+      },
+      {
+        "tag": "v1.4.301",
+        "published_at": "2026-12-09T10:01:32Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.301",
+        "body": "## Bots remember the chat you left open ✨\n\nThis is a small update to [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300). Switching between bots now brings you back to the chat you were reading, with the cursor ready in its message box, instead of jumping to Home Chat every time.\n\n### New in this release\n\n- 🤖 **Bots keep your place:** Switch to another bot and back, and Orca reopens the side chat or thread you left open in that bot. This works the same from the Bots sidebar, sidebar search, Up Next badges, hover cards, the Activity Inbox, collapsed bot avatars and Cmd+J.\n\n### Recent releases\n\n**[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**\n- 🌐 One-step browser import\n- 🧹 Friendlier Workspace Cleanup\n- 📱 Calmer phone connections\n\n**[v1.4.299](https://github.com/stablyai/orca/releases/tag/v1.4.299)**\n- 📊 Auto account switching improvement\n- 🐧 Move WSL projects onto their WSL host\n- 🌈 Antigravity chats that keep up\n\n**[v1.4.298](https://github.com/stablyai/orca/releases/tag/v1.4.298)**\n- 🔔 Cleaner left sidebar & right side panel\n- 🤖 Cleaner agent picker\n- 📱 Phone app feed loading fix\n\n### Bug fixes & performance\n\n- 🤖 **Bots:** Switching back to a "
+      },
+      {
+        "tag": "v1.4.300",
+        "published_at": "2026-12-09T03:59:50Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.300",
+        "body": "## One-step browser import, a friendlier Workspace Cleanup and calmer phone connections ✨\n\nBring your history, cookies, extensions and saved logins over from another browser in one dialog, review and tidy old workspaces with a cleaner Workspace Cleanup, and keep the Orca phone app connected when you switch apps and come back. Plus workers that keep your saved permission setting on paired computers, lighter background workers and a long list of fixes for WSL, terminals, Git and the editor.\n\n### New in this release\n\n- 🌐 **Import from your browser in one step:** One \"Import from your browser\" dialog replaces the old cookie-only menus. Pick a browser profile, choose history, cookies, extensions and saved logins, and see a summary with a Retry option if anything fails.\n- 🧹 **A friendlier Workspace Cleanup:** Preview what a turned-off rule would remove before turning it on, get the same \"Pin and keep\" confirmation when you change a project's cleanup setting, and keep your scan and checked boxes when you close and reopen Review workspaces. The settings, review dialog and confirmation have a cleaner layout, and workspaces with unreadable activity now say \"Activity unknown\".\n- 📱 **Calmer ph"
+      },
+      {
+        "tag": "android-v0.0.76",
+        "published_at": "2026-12-09T07:10:06Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.76",
+        "body": "Thank you so much for using Orca and for your continued support! ❤️\n\n## The short version\n\n0.0.76 builds on 0.0.75. For the big picture, read the [0.0.75 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.75). This is a small release. It adds:\n\n- **Reviewing changes:** If the file you tapped has already left Changes, for example because it was committed on your computer, the phone shows \"Select a file to review\" instead of opening a different file.\n- **When a terminal ends:** Close the last terminal on your computer and the phone switches to the empty session with Create Tab, as the desktop does.\n- **Languages:** The descriptions for /new, /clear, /compact, /mcp, /model, /effort and /plan are translated, and screen readers read a group chat's Back button in your language.\n- **Fixes on your computer:** Everything else is desktop and host fixes and speed-ups.\n\n## Compatibility & upgrade notes\n\n**Update your computer or server too:** The phone's screens come from the computer or server it's paired with. Most of what's new here only shows up once that host runs an up-to-date Orca.\n\n## Installing\n\n- **Google Play users:** you'll get this update from Play once it's publish"
+      },
+      {
+        "tag": "v1.4.299",
+        "published_at": "2026-12-08T10:23:14Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.299",
+        "body": "## Account usage at a glance, WSL project moves and Antigravity chats that keep up ✨\n\nSaved Claude and Codex accounts now show their usage right in Settings, Windows users can move WSL bridge projects onto their WSL host in a click, and messages you send to Antigravity mid-reply go through right away. Plus bots that tidy up finished side chats, a floating workspace with full tab rows and splits, Cmd+F search in the file explorer and lower memory use in the background.\n\n### New in this release\n\n- 📊 **Account usage in Settings:** Saved Claude and Codex account cards show a usage gauge, with a Refresh button when a reading is stale. Accounts can be renamed inline from a tidy `⋯` row menu, and \"Use reset\" works the same way across every agent and surface, showing up only when an account has hit a limit a reset can refill.\n- 🔄 **More reliable automatic account switching:** Orca checks that a saved login still works before switching to it, remembers a sign-out until that account signs in again, and the sign-in notice in chat names the account and the switch.\n- 🐧 **Move WSL projects onto their WSL host:** Orca now offers to move a distro's `\\\\wsl.localhost` projects onto its WSL host, and"
+      },
+      {
+        "tag": "v1.4.298",
+        "published_at": "2026-12-08T06:49:36Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.298",
+        "body": "## Cleaner left sidebar & right side panel and phone app feed loading issue affecting some users\n\nThis is a small update to [v1.4.297](https://github.com/stablyai/orca/releases/tag/v1.4.297) with a cleaner left sidebar and right side panel, a tidier agent picker and a fix for a phone app feed loading issue affecting some users.\n\n- 🗂️ **Group by Host fixes:** We fixed issues with the sidebar's Group by Host view.\n- 🔔 **Calmer sidebar header:** Moving the pointer near the activity bell no longer reveals the other header icons.\n- 🔍 **Tidier file explorer search:** The file explorer search box now stays tucked behind a search icon in the toolbar. Click the icon or just start typing in the file explorer to search.\n- 🤖 **Cleaner agent picker:** The new-agent picker now lists only agents that are enabled and ready to use, keeps the effort setting beside the model list and adds an Open in switch. Pressing Enter in search picks the top match.\n- 📱 **Phone app feed loading fix:** For some users on v1.4.297, opening a workspace from the Orca phone app showed an error instead of the session feed. This fix only requires updating Orca on your desktop. No phone app update is needed.\n\n**In case you"
+      },
+      {
+        "tag": "v1.4.297",
+        "published_at": "2026-12-08T02:34:38Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.297",
+        "body": "## Smarter account switching, browser extension, history and cookie import, a better-placed activity bell and background uploads ✨\n\nAutomatic account switching now keeps usage-limited chats going, Orca's browser can import your Chrome extensions, browsing history and cookies, the activity bell sits beside the new workspace button when you don't use the app rail, and files upload to a paired host in the background while you keep chatting. Plus a choice of browser for sign-in, finished bot replies in group rooms, steadier Workspace Cleanup and a round of WSL fixes.\n\n**In case you missed it:** [v1.4.296](https://github.com/stablyai/orca/releases/tag/v1.4.296) brought a cleaner left side panel, Pi chats that survive restarts, trackpad swipe navigation and bots linked to projects.\n\n### New in this release\n\n- 🔄 **Smarter automatic account switching:** Turning on automatic account switching now also continues chats when a limit resets, the usage-limit notice lets you pick between switching and waiting, Orca never switches to a signed-out Claude or Codex account, and a stopped chat says why it couldn't switch.\n- 🧩 **Import extensions, history and cookies into the browser:** Orca can now im"
+      },
+      {
+        "tag": "android-v0.0.75",
+        "published_at": "2026-12-09T00:00:35Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.75",
+        "body": "Thank you so much for using Orca and for your continued support! ❤️\n\n## The short version\n\n0.0.75 builds on 0.0.74. For the big picture, read the [0.0.74 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.74). This is a small release. It adds:\n\n- **Quick Commands across checkouts:** A Quick Command saved for a repository shows up in every checkout of that project on the phone, the same as on the desktop.\n- **Tidier bot chat lists:** With an updated computer, a bot's side chats close on their own after 7 quiet days. Their history stays, and reopening one starts the clock again.\n- **Fixes on your computer:** Most other changes are desktop and host fixes and speed-ups. They reach the phone through your computer once it runs this version.\n\n## Compatibility & upgrade notes\n\n**Update your computer or server too:** The phone's screens come from the computer or server it's paired with. Most of what's new here only shows up once that host runs an up-to-date Orca.\n\n## Installing\n\n- **Google Play users:** you'll get this update from Play once it's published there.\n- **GitHub users:** download `app-release.apk` below and install it over your current copy. Your hosts and settings"
+      },
+      {
+        "tag": "android-v0.0.74",
+        "published_at": "2026-12-08T15:04:13Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.74",
+        "body": "Thank you so much for using Orca and for your continued support! ❤️\n\n## The short version\n\n0.0.74 builds on 0.0.73. For the big picture, read the [0.0.73 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.73). This release adds:\n\n- **Agent Items as a page:** An agent's Items open as their own page, and its home chat gets an Items button that counts what needs you. Answer a Needs you ask right from its row, with a few seconds to undo.\n- **One session menu:** The ⋯ menu, or a tap on the tab's title, lists what you can do with the open tab, including renaming a chat. Swipe the session title to switch tabs.\n- **Chat queue and reading:** Send all sends your queued messages as one turn, and the chat keeps your place while a reply streams in.\n- **Notes edited on the phone:** Markdown notes keep their lists, quotes, tables, code blocks and links as written when you save them from the phone.\n- **Projects and bots:** Cancel a repository clone that's taking too long, and accept a bot's offer to make a new bot on another computer you paired.\n- **Steadier and faster:** Reconnects over Tailscale and after network changes are steadier, file search is faster, and a session covered b"
+      },
+      {
+        "tag": "v1.4.296",
+        "published_at": "2026-12-07T23:26:19Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.296",
+        "body": "## Cleaner left side panel, Pi chats that survive restarts and trackpad swipe navigation ✨\n\nA cleaner left side panel that shows its controls only when you hover, Pi chats that keep going across restarts and updates, and swipe back and forward on a Mac trackpad. Plus bots linked to projects, Skills over MCP in Claude chats, phone chat upgrades, the Rust terminal host on by default and a big round of performance work.\n\n**In case you missed it:** [v1.4.295](https://github.com/stablyai/orca/releases/tag/v1.4.295) brought isolated Antigravity chats, a calmer sidebar, Claude usage resets and faster cold starts on Windows and Linux.\n\n### New in this release\n\n- 🧹 **Cleaner left side panel:** Section header controls like options, fold and collapse-all stay hidden until you hover near them, so the panel stays uncluttered. New and bot search stay visible.\n- 🥧 **Pi chats that survive restarts:** Restarting or updating Orca no longer stops your Pi chats. Idle chats, replies in progress and open extension dialogs reattach where they left off.\n- 👆 **Swipe back and forward on macOS:** Two- and three-finger trackpad swipes move back and forward in Orca and the built-in browser, with an indicator a"
+      },
+      {
+        "tag": "v1.4.295",
+        "published_at": "2026-12-07T09:40:27Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.295",
+        "body": "## Isolated Antigravity chats, a cleaner sidebar and more capable bots ✨\n\nAntigravity chats now run on the latest Antigravity ACP, so each one is isolated and leaner. Plus a tidier sidebar and tabs, bots that keep you in the loop in Slack, Claude usage resets in Orca, faster cold starts on Windows and Linux, and fixes across chat, files, the browser and the phone app.\n\n**In case you missed it:** [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292), [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293) and [v1.4.294](https://github.com/stablyai/orca/releases/tag/v1.4.294) added a multi repo source control view, WSL on by default, rounded tabs, image annotation in chat, fork and rewind for any agent, auto account switching and much faster worktree removal.\n\n### New in this release\n\n- 🛰️ **Isolated Antigravity chats:** Orca's ACP integration already matches Antigravity's latest design: each chat runs isolated on its own server, carries less context and stays fast as you open more. Existing chats move over automatically, and forks or copies leave the original untouched.\n- 🔑 **Smoother Antigravity sign-in:** If you sign in to a different Google account in a te"
+      },
+      {
+        "tag": "v1.4.294",
+        "published_at": "2026-12-07T03:19:21Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.294",
+        "body": "## Fixes and polish on top of today's two big releases ✨\n\nThis is our third release today. Earlier today we shipped [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) and [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293), which brought most of the new features below. This release adds a few fixes and small improvements on top.\n\n### Earlier today in [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292)\n\n- 🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project, with a worktree for every repository, one Source Control view across all of them and a combined pull request and CI badge.\n- 🪟 **WSL 2.0:** WSL hosts are out of Experimental and on by default for everyone on Windows.\n- 🎨 **Rounded tabs:** Tabs are rounded pills, and the focused group's tab stands out across splits.\n- 🖍️ **Annotate images in chat:** Drop numbered pins or draw boxes on a chat image and add a note to each.\n- 🧭 **Collapsible app rail:** The app rail can auto-hide like the macOS Dock.\n- 🏢 **Enterprise Antigravity / Gemini support:** Gemini CLI is back for Gemini Code Assist Standard and Enterprise, Vertex AI and paid API"
+      },
+      {
+        "tag": "v1.4.293",
+        "published_at": "2026-12-06T21:43:59Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.293",
+        "body": "## Faster worktree removal, clearer WSL host status, and smoother bots ✨\n\nThis release makes removing worktrees in large repositories much faster, shows clearly when a WSL distro has stopped, and polishes chat, bots, source control, the phone app and Windows support.\n\n**In case you missed it:** [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) was one of our biggest releases yet. It added a multi repo source control view, so a folder holding several repositories works as one project with one Source Control view and a combined pull request and CI badge. WSL hosts left Experimental and are on by default for everyone on Windows. Tabs became rounded pills, the app rail can auto-hide like the macOS Dock, and you can annotate chat images with numbered pins, boxes and notes. It also brought back Gemini CLI for Gemini Code Assist Standard and Enterprise, Vertex AI and paid API key users, added MiniMax Code and Qoder CLI CN, moved automatic account switching to Beta, and made phone connections redial as soon as your phone is back online. [Read the full v1.4.292 release notes](https://github.com/stablyai/orca/releases/tag/v1.4.292).\n\n- ⌨️ **Phone terminal typing fixed:** On "
+      },
+      {
+        "tag": "v1.4.292",
+        "published_at": "2026-12-06T11:00:34Z",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.292",
+        "body": "## Multi Repo Source Control View, WSL 2.0, and rounded tabs ✨\n\nThis release brings a multi repo source control view, WSL 2.0 for everyone on Windows, rounded tabs, a collapsible app rail, and image annotation in chat.\n\n- 🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project. Each workspace gets a worktree for every repository, one Source Control view across all of them, a combined pull request and CI badge, and project environment variables.\n- 🪟 **WSL 2.0:** WSL hosts are out of Experimental and on by default. WSL distros connect when Orca starts, can be opened from paired desktops and phones, show distro names in any language, and have their own WSL hosts settings page. Existing Windows-drive projects keep using Windows Git.\n- 🎨 **Rounded tabs:** Tabs are now rounded pills in place of the rigid square tabs, and the focused group's tab stands out so you can see where you are across splits.\n- 🖍️ **Annotate images in chat:** Open a chat image, press Annotate, drop numbered pins or draw boxes, and add a note to each. The marked-up image and your notes go into your message.\n- 🧭 **Collapsible app rail:** Right-click the app rail to tur"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:11.099985+00:00"
+  },
+  {
+    "repository": "pingdotgg/t3code",
+    "canonical": "pingdotgg/t3code",
+    "repository_id": 1153130349,
+    "url": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "license": "MIT",
+    "ref": "bb6bb516b6c152d0f6709024e5457e7b7d4576b5",
+    "commit_date": "2026-12-12T15:46:16Z",
+    "commit_url": "https://github.com/pingdotgg/t3code/commit/bb6bb516b6c152d0f6709024e5457e7b7d4576b5",
+    "readme_url": "https://github.com/pingdotgg/t3code/blob/bb6bb516b6c152d0f6709024e5457e7b7d4576b5/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from ",
+    "releases_in_period": [
+      {
+        "tag": "v0.1.16",
+        "published_at": "2026-12-12T12:02:00Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16",
+        "body": "**v0.1.16** · 1360 changes from 143 contributors\n\n- **Thread groups (beta).** Group related threads across projects and machines, and pin groups in the sidebar.\n- **Thread windows (beta).** Pop a thread into its own desktop window with files, diffs, and a terminal.\n- **Subagents panel.** Watch subagents, inspect their relationships, and open their conversations from the right panel.\n- **Terminal search.** Find text directly in the integrated terminal.\n- **Quote file selections.** Select lines in the Files viewer and quote them directly in your message.\n- **Larger attachments.** Attach files up to 2 GiB to local servers or servers reached directly over Tailscale.\n- **Easier dictation.** Start dictation with fewer setup steps and record beyond the previous five-minute limit.\n\n### Plus 1269 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(pi): a steer sent while Pi is thinking no longer folds the answer it finished first by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51019\n* fix(web): sidebar issue badge shows the whole issue key by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51015\n* fix("
+      },
+      {
+        "tag": "v0.1.16-nightly.20261212.6106",
+        "published_at": "2026-12-12T09:48:49Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6106",
+        "body": "**v0.1.16-nightly.20261212.6106** · 71 changes from 20 contributors\n\n- **Quote lines from files.** Select multiple lines in the Files viewer and quote them directly in the composer.\n- **Reorder queued messages.** Change the order of queued messages before they run.\n- **Stop turns with Esc.** Press Esc to stop a running turn without reaching for the mouse.\n- **Token usage breakdown.** See input, cached input, and output token counts in thread context details.\n- **Audio attachments for Codex.** Send WAV recordings to Codex models that support audio input.\n- **Pinch to zoom PDFs.** Use a trackpad pinch to zoom PDF previews around the pointer.\n- **Faster dictation startup.** Speech model preparation starts when you intend to use the microphone, reducing cold-start wait time.\n\n### Plus 56 more bug fixes.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(pi): whitespace-only text blocks no longer show as \"(empty response)\" by @ampereFX in https://github.com/pingdotgg/t3code/pull/54022\n* fix(shared): licence and copying file attachments preview as text by @iamshadmantaqi in https://github.com/pingdotgg/t3code/pull/54028\n* fix(server): block competing starts during lega"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261212.6093",
+        "published_at": "2026-12-12T03:35:28Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6093",
+        "body": "**Full Changelog**: https://github.com/pingdotgg/t3code/compare/v0.1.16-nightly.20261212.6091...v0.1.16-nightly.20261212.6093"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261212.6091",
+        "published_at": "2026-12-12T03:25:24Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6091",
+        "body": "**v0.1.16-nightly.20261212.6091** · 76 changes from 16 contributors\n\n- **Full thread pop-out workspaces.** Open files, diffs, and the terminal directly in a desktop thread pop-out.\n- **Terminal search.** Find text in the integrated terminal with Cmd+F on macOS or Ctrl+Shift+F elsewhere.\n- **Background compaction (beta).** Enable Labs to prepare conversation compaction in the background for Codex, Claude Code, Pi, and OpenCode 1.x.\n- **Open diffs from chat.** Right-click a changed file link in an agent reply to open its diff.\n- **Open pull requests by URL.** Paste a pull request URL into pull request search to open it directly.\n- **Pull request merge queues.** Enqueue ready pull requests and see their merge queue status when repositories require a queue.\n- **Faster T3 Connect reconnection.** Reconnect to an online T3 Connect host without waiting for the full retry delay.\n\n### Plus 60 more bug fixes.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(web): mixed source control writer model settings show a mixed switch and picker by @only21mil in https://github.com/pingdotgg/t3code/pull/53845\n* feat(server): analytics tells a late t3_background_wait from one with an"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261211.6081",
+        "published_at": "2026-12-11T21:50:02Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6081",
+        "body": "**v0.1.16-nightly.20261211.6081** · 72 changes from 14 contributors\n\n- **Citation shortcut.** Assign a keyboard shortcut to cite selected assistant text.\n- **Delegated questions.** Idle parent threads now show when a delegated child needs your answer.\n- **Claude session imports.** Imported Claude Code sessions retain messages sent while Claude was working.\n- **Live question answers.** Answers to Pi's live questions remain recorded in the thread.\n- **Elixir worktree threads.** Elixir project dependencies no longer prevent later messages in worktree threads.\n- **Files search.** Search for filenames containing spaces without the search box removing them.\n\n### Plus 61 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix: stuck runs, checkpoint renames, worktree races and four more bugs found by tear simulation testing by @maria-rcks in https://github.com/pingdotgg/t3code/pull/53503\n* fix(mobile): keep thread row menu short with More submenu by @shivamhwp in https://github.com/pingdotgg/t3code/pull/53370\n* feat(web): thread menus show keyboard shortcuts for the open thread by @maria-rcks in https://github.com/pingdotgg/t3code"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261211.6068",
+        "published_at": "2026-12-11T15:26:00Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6068",
+        "body": "**v0.1.16-nightly.20261211.6068** · 141 changes from 23 contributors\n\n- **Pull request approval.** Approve a pull request in two clicks from its header.\n- **Thread completion notifications.** Agents can request a notification when a thread they launch finishes its work.\n- **Scheduled task examples.** Start a scheduled task from one of three examples instead of filling out the editor from scratch.\n- **Move threads between machines.** Move a thread even when its branch is already checked out on the destination machine.\n- **Worktree protection.** Worktree removal preserves files if removal fails and protects checkouts still used by another thread.\n- **Antigravity swarm workers.** Long-running swarm workers can finish without being killed by the 15-minute watchdog.\n- **Antigravity background commands.** Queued turns can continue after a reply even when background commands are still running.\n\n### Plus 121 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(mobile-nitro): the thread background follows a system appearance change by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/53357\n* fix(web): settings search fi"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261211.6055",
+        "published_at": "2026-12-11T08:52:19Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6055",
+        "body": "**v0.1.16-nightly.20261211.6055** · 118 changes from 19 contributors\n\n- **Scheduled task gates.** Use a gate script to decide whether a scheduled task should run, without using model tokens.\n- **Desktop sign-in.** Sign in to T3 Connect when launching a new desktop installation.\n- **Thread search.** Find threads by linked issue or pull request, with linked threads ranked first.\n- **Shorter agent recordings.** Agent browser recordings now have smoother cursor movement and less dead time, making them easier to share.\n- **Simpler dictation.** Start dictating with fewer setup steps and keep existing draft text visible while you speak.\n- **Tab completion.** Get next-prompt suggestions by default, with a toggle in Settings > Threads.\n\n### Plus 105 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* feat(web): new desktop installs can sign in to T3 Connect first by @t3dotgg in https://github.com/pingdotgg/t3code/pull/53061\n* fix(server): Antigravity delegations no longer report another model ran by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/53097\n* fix(server): one Antigravity usage chip per account across machines"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261211.6042",
+        "published_at": "2026-12-11T02:34:04Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6042",
+        "body": "**v0.1.16-nightly.20261211.6042** · 131 changes from 25 contributors\n\n- **Turn off agent servers.** Turn off an agent's MCP server directly from its sign-in notice.\n- **Copy active panel references.** Use the copy shortcut to copy a link to the active right-panel surface.\n- **Preserve composer drafts.** Long runs of formatting characters no longer disappear when a draft is rebuilt.\n- **Restore diff comments.** Edit from here now restores diff comments alongside the original message.\n- **Resume Codex goals.** Active Codex goals keep running after a server update.\n- **Reliable repository pulls.** Manual and automatic pulls no longer conflict when they run in the same checkout.\n\n### Plus 122 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(web): heading links in long rendered Markdown previews scroll to the heading again by @only21mil in https://github.com/pingdotgg/t3code/pull/52819\n* fix(server): t3 update repoints Windows launchers when the T3 home is named through a junction by @StiensWout in https://github.com/pingdotgg/t3code/pull/52839\n* fix(server): a stale ANDROID_HOME no longer hides a complete Android SDK by "
+      },
+      {
+        "tag": "v0.1.16-nightly.20261210.6030",
+        "published_at": "2026-12-10T19:50:18Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6030",
+        "body": "**v0.1.16-nightly.20261210.6030** · 100 changes from 16 contributors\n\n- **Longer voice recordings.** Record voice input beyond five minutes without losing the rest of your recording.\n- **Linked environments.** Link environments without enabling Labs on each machine.\n- **Fast Claude responses.** Use Fast mode with Claude models through Pi.\n- **Live workflow activity.** See Claude workflow members’ activity as they work instead of waiting for the next snapshot.\n- **Resume blocked goals.** Resume a blocked Codex goal and continue working on it.\n- **Browser preview control.** Keep control of a streamed browser preview when resizing its panel or zooming.\n- **Open in IntelliJ IDEA.** On Windows, open IntelliJ IDEA without spawning a flood of console windows.\n\n### Plus 92 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(server): a workspace file read that never returns no longer wedges the server by @oviships in https://github.com/pingdotgg/t3code/pull/52588\n* fix(server): thread search indexes escaped Markdown link labels by @taogezhizun in https://github.com/pingdotgg/t3code/pull/52612\n* fix(server): review branch commit "
+      },
+      {
+        "tag": "v0.1.16-nightly.20261210.6017",
+        "published_at": "2026-12-10T13:26:56Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6017",
+        "body": "**v0.1.16-nightly.20261210.6017** · 109 changes from 24 contributors\n\n- **Google models in fx.** Select Google models when using the fx provider, including when Google is its default backend.\n- **Subagent cards.** See subagent cards and their tool calls for supported local agents, regardless of the agent's name.\n- **OpenCode context usage.** Monitor context usage while an OpenCode turn or subagent is still running.\n- **Faster changes previews.** Diff and Changes refreshes are faster in repositories with many untracked files.\n- **Stashed drafts.** Stashed prompts with unavailable thread mentions are preserved instead of losing those mentions.\n- **Claude subagents.** Background Claude subagents can continue after their delegated tasks finish.\n- **Scheduled tasks.** Other scheduled tasks continue running when one scheduled run gets stuck.\n\n### Plus 99 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(web): Edit from here puts terminal excerpts back in the composer by @StiensWout in https://github.com/pingdotgg/t3code/pull/52358\n* fix(shared): thread titles with | or $ no longer break their links by @only21mil in https://"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261210.6004",
+        "published_at": "2026-12-10T07:02:52Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6004",
+        "body": "**v0.1.16-nightly.20261210.6004** · 57 changes from 14 contributors\n\n- **Larger file attachments.** Attach files up to 2 GiB in web and desktop when connected locally or directly over Tailscale.\n\n### Plus 55 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(web): Escape closes the model picker from a focused favorite star by @only21mil in https://github.com/pingdotgg/t3code/pull/52188\n* fix(web): the command palette shows a checkmark on the active thread action option by @only21mil in https://github.com/pingdotgg/t3code/pull/52197\n* fix(server): cancelling an older queued remote follow-up stops only that run by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/52180\n* fix(web): collapsing a thread group keeps the open thread visible by @t3dotgg in https://github.com/pingdotgg/t3code/pull/52187\n* feat(server): scheduled tasks compact while the cache is warm when the next run would miss it by @t3dotgg in https://github.com/pingdotgg/t3code/pull/51064\n* fix(web): settings scope search finds accented names typed without accents by @smirea in https://github.com/pingdotgg/t3code/pull/52201\n* fix(cli): t3 project r"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261210.5992",
+        "published_at": "2026-12-10T00:48:41Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.5992",
+        "body": "**v0.1.16-nightly.20261210.5992** · 62 changes from 17 contributors\n\n- **Faster project picker.** Project pickers open faster when you have hundreds of projects.\n- **Faster long threads.** Long threads open faster by avoiding a scan of their full history.\n- **Worktree deletion.** Deleting a worktree no longer holds up other server file operations.\n- **Shared worktree protection.** Deleting a thread preserves worktrees and files still used by another project or thread.\n- **GitHub Enterprise pull requests.** Pull requests load and sync again on GitHub Enterprise Server.\n- **Voice input preservation.** Dictation for citation comments and question answers is preserved when you switch threads during transcription.\n- **Subagent question answers.** Answers relayed to a subagent now reach its pending question instead of leaving it blocked.\n\n### Plus 53 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(server): MCP icon lookups stay on local ports and off shared hosting domains by @only21mil in https://github.com/pingdotgg/t3code/pull/52005\n* fix(server): re-deliver a delegated result the provider queued but never read by @jul"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261209.5980",
+        "published_at": "2026-12-09T18:33:01Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261209.5980",
+        "body": "**v0.1.16-nightly.20261209.5980** · 57 changes from 14 contributors\n\n- **SnapShot capture.** SnapShots finish saving even when you send a draft’s first message before capture completes.\n- **Codex subagent threads.** Codex child threads continue showing subagent turns and replies after a server restart.\n- **Worktree creation.** Worktree threads no longer hang when checking out repositories with large diffs.\n- **OpenCode updates.** Updating OpenCode on Windows no longer leaves its command-line tool broken by an idle server.\n\n### Plus 52 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(client-runtime): saved project icons load after a failed first read by @only21mil in https://github.com/pingdotgg/t3code/pull/51825\n* fix(web): Connect devices lists a machine published while setup is open by @StiensWout in https://github.com/pingdotgg/t3code/pull/51819\n* fix(web): external webpages open on the backend of the thread on screen by @StiensWout in https://github.com/pingdotgg/t3code/pull/51812\n* fix(web): links to [::] from another machine open at its address by @only21mil in https://github.com/pingdotgg/t3code/pull/51763\n* f"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261209.5967",
+        "published_at": "2026-12-09T11:48:46Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261209.5967",
+        "body": "**v0.1.16-nightly.20261209.5967** · 54 changes from 12 contributors\n\n- **Subagents panel.** Watch running subagents, inspect their relationships, and navigate their conversations in a persistent side panel.\n- **Devin skills.** Find Devin skills in the picker and insert them anywhere in a prompt.\n- **Desktop app menu.** Press Alt to open the app menu on Windows and Linux, even when a Browser page has focus.\n- **Faster Antigravity starts.** Antigravity threads no longer wait 10 seconds for disabled or unsupported plugins before the first prompt.\n- **Clone prompt links.** Clone a prompt link on a newly paired server without needing an existing thread.\n\n### Plus 48 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* perf(server): reveal in a replacement Windows file manager without PowerShell by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51623\n* fix(web): pasting an image over Select All or a selected rule inserts an image chip by @only21mil in https://github.com/pingdotgg/t3code/pull/51660\n* fix(web): shortcut search finds French labels without accents by @tiliakoos in https://github.com/pingdotgg/t3code/pull/"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261209.5954",
+        "published_at": "2026-12-09T05:27:45Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261209.5954",
+        "body": "**v0.1.16-nightly.20261209.5954** · 71 changes from 20 contributors\n\n- **Pop-out threads (beta).** Open a thread in its own desktop window to work across multiple screens.\n- **Faster SSH reconnection.** SSH environments reconnect in seconds instead of about a minute after your computer wakes.\n- **Smoother reconnection.** The app stays responsive while reconnecting environments with thousands of threads.\n- **Citation comment protection.** Escape or Cancel now asks before discarding an unsaved citation comment.\n- **Desktop startup.** The desktop app opens even when another machine has already connected to its SSH environment.\n- **Database upgrade.** V1 installations with compacted databases can upgrade to V2 without failing at startup.\n- **First thread agent.** The first thread created by t3 uses an installed agent instead of an unavailable Codex.\n\n### Plus 62 more bug fixes.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(web): EPUB preview applies stylesheets imported into a cascade layer by @iamshadmantaqi in https://github.com/pingdotgg/t3code/pull/51490\n* fix(web): ODT text boxes inside bold or italic text no longer take its formatting by @iamshadmantaqi in"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261208.5941",
+        "published_at": "2026-12-08T22:49:57Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261208.5941",
+        "body": "**v0.1.16-nightly.20261208.5941** · 118 changes from 25 contributors\n\n- **Pin thread groups.** Pin thread groups and right-click their headings to open the group menu.\n- **Worktree cleanup.** Clean up worktrees whose changes landed through rebase or cherry-pick.\n- **Preserved group drafts.** Removing a checkout now preserves its unsent thread-group drafts.\n- **Keep dev servers running.** Using Edit from here in Antigravity threads no longer stops the agent’s dev servers.\n\n### Plus 113 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* fix(server): retrying an interrupted empty worktree launch finishes its worktree by @StiensWout in https://github.com/pingdotgg/t3code/pull/50836\n* fix(shared): a lone Tibetan stack no longer doubles in the project monogram by @saphid in https://github.com/pingdotgg/t3code/pull/50843\n* fix(server): reverting a message on an ACP thread keeps the agent's dev servers running by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51292\n* fix(client-runtime): subagent card previews keep flags, joined emoji, and combining marks whole by @saphid in https://github.com/pingdotgg/t3code/pull/50"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261208.5927",
+        "published_at": "2026-12-08T16:20:17Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261208.5927",
+        "body": "**v0.1.16-nightly.20261208.5927** · 106 changes from 16 contributors\n\n- **Custom desktop frontend.** Load a custom frontend in the desktop app from a build folder or development URL.\n- **T3 Connect resilience.** Direct connections can stay available during relay outages after machines are paired.\n- **Workflow run history.** Page through workflow runs beyond the 500 most recent results.\n- **Force Stop for external clients.** Authorized external clients can force stop stuck runs so later prompts can proceed.\n- **Move threads with Git LFS.** Move threads from repositories with Git LFS files while carrying subagent work along.\n- **Faster Azure DevOps details.** Linked work item details load faster, especially when opening several threads together.\n- **Safer file rewind.** Reverting files on Windows and macOS preserves files whose names changed only by letter case.\n\n### Plus 96 more bug fixes and performance improvements.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* perf(server): agent awareness reads its relay secrets concurrently by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/50827\n* fix(server): Antigravity checks no longer stall the server when i"
+      },
+      {
+        "tag": "v0.1.16-nightly.20261208.5905",
+        "published_at": "2026-12-08T08:28:46Z",
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261208.5905",
+        "body": "**v0.1.16-nightly.20261208.5905** · 8 changes from 2 contributors\n\n- **Thread groups (beta).** Group related threads across projects and machines in the sidebar.\n- **Add providers from chat.** Open the Add provider wizard directly from the model picker without leaving your draft.\n\n### Plus 5 more bug fixes.\n\n<details>\n<summary>Full changelog</summary>\n\n## What's Changed\n* feat(mobile-nitro): math stays as typed in your messages, drag up dismisses the keyboard, and @ finds other projects by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51119\n* fix(web,mobile): MCP App thread links open the thread in T3 by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51093\n* fix(tailscale): Serve comes back after a slow or failed startup check by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51116\n* fix(server): a queued fresh-context send ends the old Claude session by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51118\n* fix(server): Claude picker keeps the gateway model the default-model variables point at by @juliusmarminge in https://github.com/pingdotgg/t3code/pull/51120\n* fix(server): editors and browsers opened from the AppImage no long"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:10.917328+00:00"
+  },
+  {
+    "repository": "Niko1221/Strata",
+    "canonical": "Niko1221/Strata",
+    "repository_id": 1385946301,
+    "url": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "license": "MIT",
+    "ref": "68d642db54d4e41054f74ff09d9d173dbcaa446d",
+    "commit_date": "2026-12-12T01:47:57Z",
+    "commit_url": "https://github.com/Niko1221/Strata/commit/68d642db54d4e41054f74ff09d9d173dbcaa446d",
+    "readme_url": "https://github.com/Niko1221/Strata/blob/68d642db54d4e41054f74ff09d9d173dbcaa446d/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/host/public/brand/strata-lockup-dark.svg\">\n    <img src=\"app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run powerful AI on your own computer.</h3>\n<p align=\"center\">Chat, code and work with images, locally.</p>\n\n<p align=\"center\">\n  <a href=\"#models\">Models</a> · <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#hardware\">Hardware</a> · <a href=\"#tools\">Tools</a> ·\n  <a href=\"#help\">Help</a> · <a href=\"#support-strata\">Support</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Niko1221/Strata/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887\" alt=\"Download Strata\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT lic",
+    "releases_in_period": [
+      {
+        "tag": "v0.2.29",
+        "published_at": "2026-12-08T06:29:11Z",
+        "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.29",
+        "body": "# Strata 0.2.29\r\n\r\nApp 0.2.29, Control 0.1.77 and new Qwen4 engines 0.1.77 for NVIDIA (Windows and Linux). Strata updates itself: press Update in the app, run `strata update`, or just start a model. Mac and Intel Arc: later.\r\n\r\n## What's new\r\n\r\n- **New draft layer (MTP) from Qwen.** Qwen updated the MTP file of Qwen4-35B-A3B on 2026-12-07. The Unsloth GGUF builds (UD-Q4_K_XL to UD-Q8_K_XL), the GSQ-RCO builds and the Compact, Balanced and Ultra builds (a new MTP file, downloaded once) now use it, and answers stay identical (table below). A model you already have gets the new draft layer once, the next time you start it; for the GSQ-RCO builds only the last part of the file is fetched again. If anything fails, the old draft layer stays and works.\r\n- **DFlash2 drafting, opt-in (NVIDIA RTX 20 series and newer).** Choose Drafting: DFlash2 in the app (Models page or Settings) or set `\"drafting\": \"dflash2\"` in the Terminal. MTP stays the default. If you do not choose DFlash2, nothing changes: answers are identical to 0.1.76 (checked on an RTX PRO 6000 with 36 test prompts, 0 differences). The first time you use it, Strata downloads the drafter (RadixArk/Qwen4-35B-A3B-Dflash2, 0.8 GB). Nu"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:10.797530+00:00"
+  },
+  {
+    "repository": "ccch1mneyyy/dsh-Go",
+    "canonical": "ccch1mneyyy/dsh-Go",
+    "repository_id": 1432967563,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "license": "AGPL-3.0",
+    "ref": "4be13d9d388c6860b932c10209392d5b8208fcfd",
+    "commit_date": "2026-12-12T14:44:23Z",
+    "commit_url": "https://github.com/ccch1mneyyy/dsh-Go/commit/4be13d9d388c6860b932c10209392d5b8208fcfd",
+    "readme_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/4be13d9d388c6860b932c10209392d5b8208fcfd/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <b>简体中文</b> · <a href=\"README.en.md\">English</a>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-zh-dark.webp\">\n    <img src=\"docs/assets/hero-zh-light.webp\" alt=\"DSH Go：把 DeepSeek Harness 装进口袋\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  DeepSeek Harness 的手机应用：Android 版已发布；iOS 版仍在开发和真机测试，需在 Mac 上自行签名编译（<a href=\"app/ios/README.md\">iOS 工程</a> · <a href=\"docs/architecture.md\">架构</a>）。\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/ccch1mneyyy/dsh-go/releases/latest\"><img alt=\"Android 8+\" src=\"https://img.shields.io/badge/Android-8%2B-4B67B4?style=flat-square&logo=android&logoColor=white&labelColor=2B3245\"></a>\n  <a href=\"LICENSE\"><img alt=\"许可证 AGPL-3.0\" src=\"https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-AGPL--3.0-4B67B4?style=flat-square&labelColor=2B3245\"></a>\n  <a href=\"https:",
+    "releases_in_period": [
+      {
+        "tag": "v1.8.2",
+        "published_at": "2026-12-10T17:53:03Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2",
+        "body": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这一版迎来重磅升级：伙伴串门现在支持跨手机真实对聊并写进各自记忆，还带来「精简模式」、纸面鲸屿分享卡片、双源插件市场与双列创意工坊改版、对话轨迹直跳轮次、轻点消息查看时间以及官方渠道安全提示。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！\n\n#### 新功能\n\n- **伙伴门廊真实对聊与串门记忆。** 派她出门串门时，两位伙伴现在会在各自手机上用各自的模型你来我往聊满 4 句（打招呼 → 邻居回话 → 再聊一句 → 邻居送别），消息通过加密盲信箱异步传递，双方手机无需同时在线；若对方版本较旧、关闭了亲自接待、开启深潜模式或超过一天未回话，本机仍会优雅收尾并送达兼容旧版的明信片。门廊「正在串门」实时逐句浮现对话与当前轮次状态（等待对方回话 / 正在想下一句），串门结束后双方伙伴还会用各自口吻把这次串门记进记忆里（邻居的话以引用区分，手动删掉的记忆"
+      },
+      {
+        "tag": "v1.8.2-run.1",
+        "published_at": "2026-12-10T17:59:03Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2-run.1",
+        "body": "## 同步 1.8.2 正式基线（DSH Run 1.8.2-run.1）\n\n独立预览通道，可与正式版 **DSH Go 1.8.2** 并存安装，互不影响数据。本版与 `v1.8.2` 正式版同一份代码（`main` `ca11934b9`），较 `1.8.1-run.1` 的变化：\n\n- **伙伴门廊真实对聊与串门记忆。** 派她出门串门时，双方伙伴在各自手机上用各自的模型异步往返聊满 4 句，门廊「正在串门」实时逐句展示与显示轮次状态；结束后双方各自以自己口吻记进记忆（邻居的话以引用区分，删过的记忆不会回来）。门廊新增「她自己接待客人」（默认开）与「串门时可以聊起你们的事」（默认关）两项设置。\n- **精简模式。** 首次运行与 **设置 → 界面 → 精简模式** 中可按需收起用不上的功能（伙伴小屋、酒馆、桌宠、鲸屿卡片、社区），随时单项恢复，保留全部对话与记忆。\n- **纸面鲸屿卡片与 3D 盒庭界面精修。** 全新 3:4 纸面海报风分享卡片（双线边框、透明底盒庭剪影、专属短句、二维码邮票、6 种主题纸色），3D 盒庭统一衬线标题与单行控件，截卡后自动恢复实时泛光分辨率。\n- **双源插件市场与创意工坊双列改版。** 市场分为互不阻塞的 **DSH Go 市场** 与 **社区目录**（10 分类、18 标签、113 款插件），新增安装量、点赞、排序与匿名口碑短签；工坊焕新双列视觉网格，支持主题包免落盘全 App 实时预览与桌搭分享码。\n- **对话轨迹直跳聊天轮次与点消息看时间。** 对话详情「轨迹」卡片带时间且已完成轮次默认折叠，点卡片直跳聊天对应轮次，右侧箭头展开步骤；聊天中轻点消息展开时间（回复带模型名），不影响双击选词与长按选字。\n- **官方下载渠道与防投毒提示页。** 首次启动与升级后明确展示唯一官方 GitHub 仓库与官网渠道，提醒防范盗版站点与篡改安装包。\n- **伙伴门廊体验升级与加固。** 一枚结契码 30 分钟内可接待多位好友，6 位以上邻居支持搜索与置顶，重装可从任一方重扫恢复结契，增强跨模型 JSON 兼容与异常处理。\n\n---\n\n## Synced with 1.8.2 Stable (DSH Run 1.8.2-run.1)\n\nStandalone preview track installed next to **DSH Go 1.8.2** (separate package and data), built from the same code as `v1.8.2` (`main` `ca11934b9`). Changes since `1.8.1-run.1`:\n\n- **Real cross-phone Porch conversations & visit memories.** Companio"
+      },
+      {
+        "tag": "v1.8.1",
+        "published_at": "2026-12-10T01:14:53Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.1",
+        "body": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以"
+      },
+      {
+        "tag": "v1.8.1-run.1",
+        "published_at": "2026-12-10T02:07:37Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.1-run.1",
+        "body": "> [!IMPORTANT]\n> **内测 / 抢先预览版（DSH Run）** — 本版本为独立抢先预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go 1.8.1** 并存安装，互不覆盖数据；不会推送给正式版用户。\n>\n> 安装前请核对完整安装包大小：**228.4 MB（`239,462,258` 字节）**，SHA-256：`3aed9c11adc438ee90e1562a2c871699389eefa945d66e92b720f78bd26ecb4c`。已安装 `1.8.0-run.1` 或 `1.7.0-run.4` 的手机通过 App 内检查更新将自动使用约 **22.2 MB 增量包** 升级。\n\n### 下载方式\n- **App 内直接更新（推荐）**：已安装 DSH Run 的手机，打开 **设置 → 关于 → 检查更新** 即可一键升级\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.8.1-run.1-arm64.apk`\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.8.1-run.1/dsh-run-1.8.1-run.1-arm64.apk\n\n---\n\n## 同步 1.8.1 正式基线（DSH Run 1.8.1-run.1）\n\n独立预览通道，可与正式版 **DSH Go 1.8.1** 并存安装，互不影响数据。本版与 `v1.8.1` 正式版同一份代码（`main` `8684eaee4`），较 `1.8.0-run.1` 的变化：\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的"
+      },
+      {
+        "tag": "v1.8.0",
+        "published_at": "2026-12-09T17:41:43Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0",
+        "body": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是一次分量很足的大版本更新，带来伙伴「门廊」、3D 鲸屿藏品、小屋全记录玻璃球、Ubuntu 目录共享以及一轮覆盖超长对话、酒馆、高刷续航与界面质感的深度优化。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，让更多人发现它！\n\n#### 新功能\n\n- **伙伴「门廊」：邻里、串门与明信片。** 伙伴小屋新增第 5 个页签「门廊」，可以按她的名字与设定替她起草「外出名片」（只读人设，不碰聊天与记忆），每一项都支持点哪里改哪里，Star 持有者还会自动带上编号鲸屿印记。通过一次性「结契码」（二维码、口令或 `dshgo://` 链接）即可和朋友结为邻居；选一份伴手礼和一句留言就能派她出门串门，外出期间名牌会实时显示去向，回来后双方都会收到一张明信片，可以翻看它俩的对话、收进手账本、派她回访，或是只读逛逛 TA 的鲸屿。支持调节自主出门频率、单邻每日上限以及一键「深潜模式」隐身；跨设备信件全程采用本地 X25519 + Ed25519 签名与 No"
+      },
+      {
+        "tag": "v1.8.0-run.1",
+        "published_at": "2026-12-09T17:51:00Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.0-run.1",
+        "body": "> [!IMPORTANT]\n> **内测 / 抢先预览版（DSH Run）** — 本版本为独立抢先预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go 1.8.0** 并存安装，互不覆盖数据；不会推送给正式版用户。\n>\n> 安装前请核对完整安装包大小：**228.4 MB（`239,457,295` 字节）**，SHA-256：`6db7db410127f07d6eb83eed42f88d79cc71c981bbc9c4cccb6d56f7e0d28f5f`。已安装 `1.7.0-run.4` 的手机通过 App 内检查更新将自动使用 **22.1 MB 增量包** 升级。如手机提示「解析软件包时出现错误」，请先确认文件未因网络中断下载残缺。\n\n### 下载方式\n- **App 内直接更新（推荐）**：已安装 DSH Run 的手机，打开 **设置 → 关于 → 检查更新** 即可一键升级（从 `1.7.0-run.4` 升级仅需下载约 22.1 MB 增量包）\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.8.0-run.1-arm64.apk`\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.8.0-run.1/dsh-run-1.8.0-run.1-arm64.apk\n\n---\n\n## 同步 1.8.0 正式基线（DSH Run 1.8.0-run.1）\n\n独立预览通道，可与正式版 **DSH Go 1.8.0** 并存安装，互不影响数据。本版基于与 `v1.8.0` 正式版完全一致的绿灯 `main`（`db61c13c8`）构建，较 `1.7.0-run.4` 新增 20 项细节打磨与加固：\n\n- **抽屉「来过的日子」日历与模式入口整理**：侧边栏顶部新增来过的天数与月度泡泡日历（含 GitHub Star 计数与弹性数字滚动），「网页界面」入口归入「模式」切换（#3352、#3359、#3366）。\n- **伙伴小屋玻璃球可拖动微调**：全记录顶部的居中玻璃球支持拖动调整位置，构图更贴合角色上半身（#3351）。\n- **新对话底栏与渐进模糊消缝**：消除新对话空态底栏硬边界线，并修复 `BackdropVeil` 羽化边缘接缝（#3349）。\n- **运行时安装页呼吸光环**：更新进度光环改为按块平滑推进与自然呼吸动效，非首次安装（升级/重置）时隐藏步骤条（#3371）。\n- **伙伴门廊 12 项切换与稳定性加固**：修复切换伙伴时名片草稿/已结契关系/外发检查同步、忙存储重试与回访伴手礼绑定、隐藏状态持久恢复、撤回持久化、性别中性草稿提示与更严"
+      },
+      {
+        "tag": "v1.7.0-run.4",
+        "published_at": "2026-12-09T04:47:47Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0-run.4",
+        "body": "> [!IMPORTANT]\n> **内测 / 抢先预览版（DSH Run）** — 本版本为独立抢先预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go** 并存安装，互不覆盖数据；不会推送给正式版用户。\n>\n> 安装前请核对下载完整大小：**228.3 MB（`239,419,015` 字节）**，SHA-256：`2661e4a7cd857eb93ba8ddaa76786ac5a3c2168191c392e9c28e5c01b4f17e44`。如手机提示「解析软件包时出现错误」，请先确认文件未因网络中断下载残缺（若不足 228.3 MB 请换本页附件或浏览器重新下载）。\n\n### 下载方式\n- **App 内直接更新**：已安装 DSH Run 的手机，打开 **设置 → 关于 → 检查更新** 即可一键升级\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.7.0-run.4-arm64.apk`\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.7.0-run.4/dsh-run-1.7.0-run.4-arm64.apk\n\n---\n\n## 伙伴门廊、小屋玻璃球视图与 SAF 工作区共享（DSH Run 1.7.0-run.4）\n\n独立预览通道，可与正式版 **DSH Go** 并存安装，互不影响数据。本版基于最新绿灯 `main`（`8c202f60f`）与全新构建的 `arm64-v8a` 运行时，合入自 `run.3` 以来的 18 项更新：\n\n- **伙伴门廊（邻里、串门与明信片）**：小屋新增「门廊」页签，支持从人设起草并就地编辑名片（按完整字形安全截断，Star 持有者带编号鲸屿印记）、通过二维码 / 口令 / `dshgo://` 链接一次性配对、携带小礼物与留言串门收发明信片、只读参观对方鲸屿与回访，并可调节出门节奏、单邻每日上限与隐藏模式；跨设备信件采用 X25519 + Ed25519 签名与 Noise IK 盲信箱密封，外发文本自动遮蔽手机号、链接与本地路径（#3302、#3320、#3324、#3329、#3332）。\n- **伙伴小屋视图记忆与全记录玻璃球**：小屋自动记住上次打开的视图（舞台 / 半屏记录 / 全屏记录）；在全屏记录顶部将她收入玻璃球居中悬浮，双击回到舞台、下拉切回半屏，展开记录时仍可直接点开来源、笔记、地图与工作对话，静置时自动降至 30fps 绘制（#3330）。\n- **Android SAF Ubuntu 工作区共享与 rootfs 维护模式**：支持通过系统存储访问框架（SAF）共享目录至 Ubuntu 工作"
+      },
+      {
+        "tag": "v1.7.0-run.3",
+        "published_at": "2026-12-08T01:38:58Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0-run.3",
+        "body": "> [!IMPORTANT]\n> **内测 / 抢先预览版（DSH Run）** — 本版本为独立抢先预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go** 并存安装，互不覆盖数据；不会推送给正式版用户。\n>\n> 安装前请核对下载完整大小：**228.1 MB（`239,176,524` 字节）**，SHA-256：`58d5d4b66937b31165cb1c5092c185a940ce4b4b076a520d2aafdbf9e51e98e0`。如手机提示「解析软件包时出现错误」，请先确认文件未因网络中断下载残缺（若不足 228.1 MB 请换本页附件或浏览器重新下载）。\n\n### 下载方式\n- **App 内直接更新**：已安装 DSH Run 的手机，打开 **设置 → 关于 → 检查更新** 即可一键升级\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.7.0-run.3-arm64.apk`\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.7.0-run.3/dsh-run-1.7.0-run.3-arm64.apk\n\n---\n\n## 动效精修与壁纸材质升级（DSH Run 1.7.0-run.3）\n\n独立预览通道，可与正式版 **DSH Go** 并存安装，互不影响数据。本版合入最新 `main`（`6326eae0b`）全部伙伴记忆恢复与最新 `arm64-v8a` 运行时补丁，并带来全链路克制动效打磨与自定义壁纸表面融合升级：\n\n- **伙伴小屋底栏液态动效回归与方向过渡**：修复切换「主页 / 记忆 / 交代 / 她」时底栏卸载重建导致液态滑块失效的回归；微调 52dp 底栏液态模糊与图标轻弹反馈，页面切换增加克制水平微移并消除快速折返时的透明度闪烁。\n- **聊天顶 / 底栏真实渐进模糊**：用 4 层阶梯裁剪 `BackdropFilter` 替代硬裁切分界，消除滚动时消息在顶栏与底栏胶囊边缘露出的生硬分界线；随滚动平滑驱动模糊强度，在轻量模式与减少动效下零离屏层开销。\n- **自定义壁纸材质和谐柔化**：开启自定义壁纸后，浅/深色卡片、行内代码、表格表头、提问卡内嵌输入框与代码/审批/工具井自动柔化透出壁纸色调（关闭壁纸文字保护时维持不透明高对比底色，实测对比度 ≥ 4.60），无壁纸模式保持原样。\n- **全新 Motion Primitives 动效细节（设置 → 性能 → 动效细节可独立开关）**：\n  - **文字扫光（Text Shimmer）**：应用在思考状态、顶部活动条、运行中工具行与伙伴名牌状态，全局互斥不喧宾夺主。\n  - "
+      },
+      {
+        "tag": "v1.7.0-run.2",
+        "published_at": "2026-12-07T15:25:15Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0-run.2",
+        "body": "> [!IMPORTANT]\r\n> **内测 / 抢先预览版（DSH Run）** — 本版本为「鲸屿 · Whale Island」3D 盒庭藏品独立预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go** 并存安装，互不覆盖数据；不会推送给正式版用户。\r\n>\r\n> 安装前请核对下载完整大小：**228.0 MB（`239,098,719` 字节）**，SHA-256：`e5e8d7d75a8c0cb0eb69bfa6851c1710884f20efcdc8a01e73d5fc3aa54396aa`。如手机提示「解析软件包时出现错误」，请先确认文件未因网络中断下载残缺（若不足 228.0 MB 请换本页附件或浏览器重新下载）。\r\n\r\n### 下载方式\r\n- **App 内直接更新**：已安装 DSH Run 的手机，打开 **设置 → 关于 → 检查更新** 即可一键升级\r\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.7.0-run.2-arm64.apk`\r\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.7.0-run.2/dsh-run-1.7.0-run.2-arm64.apk\r\n\r\n---\r\n\r\n## 鲸屿 3D 盒庭藏品抢先预览版（DSH Run 1.7.0-run.2）\r\n\r\n独立预览通道，可与正式版 **DSH Go** 并存安装，互不影响数据。本版包含最新 `main` 全部性能优化与伙伴改进，并带来全新 **「鲸屿 · Whale Island」3D 程序化盒庭藏品体验**：\r\n\r\n- **829,440 种千人千面 3D 盒庭**：6 大独立建筑主题骨架（海盐奶油经典书房、樱吹雪和风茶寮、松林雨信壁炉书斋、琥珀暖橘画室音乐角、深海潜艇指挥舱、午夜星云天文台）× 4 种核心功能区 × 多款小鲸鱼配色、头饰、织物、绿植、摆件与三时段电影光影；纯离线内置单文件舞台，60 FPS 流畅渲染。\r\n- **3D 浮雕铭牌 & 家具互动**：底座嵌装真 3D 倒角拉丝黄铜浮雕铭牌（刻录全球唯一顺号 `NO. xxxxx`、`ID #<githubId>` 与 `@GitHub` 署名）；支持 360° 拖拽旋转、一键「全览 / 小鲸鱼 / 浮雕铭牌」特写机位，点击黑胶唱机飘出 3D 金色音符、点击壁炉添柴爆火星、点击落地灯开关暖光，按同行天数（7 / 30 / 100 天）解锁实体纪念摆件，并自适应手机竖屏构图。\r\n- **原生 `GlassSurface` 全面融合与多入口直达**：关于页全面换装 172dp 真 3D WebP 封面卡片与实时早鸟稀缺顺"
+      },
+      {
+        "tag": "v1.7.0-run.1",
+        "published_at": "2026-12-06T06:37:42Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0-run.1",
+        "body": "> [!IMPORTANT]\n> **内测 / 抢先预览版（DSH Run）** — 本版本为性能优化专项独立预览通道（包名 `io.github.ccch1mneyyy.dsh_app.run`，应用名 **DSH Run**），可与正式版 **DSH Go** 并存安装，互不覆盖数据；不会推送给正式版用户。\n>\n> 安装前请核对下载完整大小：**227.0 MB（`238,037,550` 字节）**，SHA-256：`fad6c60a7dac951de16914f1e68bc0ce70ae64a525aca5bda653badf4003a768`。如手机提示「解析软件包时出现错误」，请先确认文件未因网络中断下载残缺（若不足 227 MB 请换本页附件或浏览器重新下载）。\n\n### 下载方式\n- **GitHub 附件（本页下方 Assets）**：`dsh-run-1.7.0-run.1-arm64.apk`\n- **备用直链（Cloudflare R2）**：https://dl.chimneys.ai/run/1.7.0-run.1/dsh-run-1.7.0-run.1-arm64.apk\n\n---\n\n### 更新内容（中文）\n\n本抢先版合入全局性能优化专项全部 6 条主线及三轮跨模型独立对抗审查加固：\n\n- **冷启动与本地引擎**：消除 Android 开屏忙等（改 `CountDownLatch` 事件唤醒）与启动主题主线程阻塞；音效缓存命中跳过 2.96 MB 资源读取；并行初始化配置/密钥/性能档位；本地 Node 桥路由懒加载、RR-TTL DNS 缓存与 PRoot 系统调用削减。\n- **超长会话与流式渲染**：修复 >200 轮 / >600 工具调用缓存失效问题（长会话持久更新提速 ~14×、流式单帧 ~3.7×、编辑/重试版本索引降至对数复杂度）；酒馆世界书扫描支持 64K-bit bigram 预筛与按轮清缓存（长聊提速最高千倍级、避免多轮扩深内存暴涨）。\n- **待机功耗、发热与 120 Hz**：Android 120 Hz 自动档过滤光标与空闲桌宠帧并由 Dart 统一持票（静止页 700 ms 自动回落低刷，修复锁屏解锁静止页钉 120 Hz）；手机操控关闭时后台唤醒归零；关闭陪伴常驻即时注销电源广播；浮窗 Live2D 降低空闲 GPU 读回频率（-82%，普通档保留原 4× DPR 画质）；后台隐藏 WebView 自动暂停。\n- **远程与 UI/GPU**：合并 3 路 `session/control` 流至共享 `SessionControlHub`（含断连与单流超时退避恢复）；Relay 编解码与 Noise 加密路径提速；视频壁纸模糊前裁剪、滚动渐隐去离屏层、液态玻璃缓存复用；修复同名工作区图片覆写"
+      },
+      {
+        "tag": "v1.7.0",
+        "published_at": "2026-12-05T17:22:01Z",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.7.0",
+        "body": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **手机操控快车道与技能脚本回放。** 新增可选的手机操控快车道与本地执行计划：成功跑通的任务流程会自动整理成带参数的技能脚本，可在技能页查看、编辑并直接回放；支持把 OCR 识别到的文字区域作为可点目标，在等待页面时本地自动关闭已记住的弹窗，并记住各应用已验证的页面特征。\n- **语音通话后台与锁屏保持。** Android、iOS、鸿蒙三端均支持在语音通话期间切到后台或锁屏后继续保持通话、字幕恢复与远程流式连接。\n- **伙伴小屋重塑与看屏陪伴升级。** 重塑伙伴小屋界面与动效，支持自定义外观背景；可在小屋内直接悬浮展开聊天并切换模型；细化看屏陪伴控制项，看屏吐槽会留存在对话里并进入长期记忆，便于后续接着聊。\n- **对话消息原地切换版本。** 对话中重新生成或编辑重发消息时，可直接在原位置切换不同版本，不用重开分支。\n- **内联读图预览与富文件预览。** 工具读取图片时，对话流支持内联预览，折叠工具组与回合摘要右侧显示微缩图条；文件预览现已支持直接渲染网页与 SVG、播放音视频以及浏览 ZIP 压缩包目录。\n- **自定义主题工作"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:11.040443+00:00"
+  },
+  {
+    "repository": "vectorize-io/hindsight",
+    "canonical": "hindsightai/hindsight",
+    "repository_id": 1086419061,
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "license": "MIT",
+    "ref": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+    "commit_date": "2026-12-11T17:20:06Z",
+    "commit_url": "https://github.com/hindsightai/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+    "readme_url": "https://github.com/hindsightai/hindsight/blob/fe2a6ddba4b05af7a0acced50cc207bcc97ec001/README.md",
+    "readme_excerpt": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shiel",
+    "releases_in_period": [
+      {
+        "tag": "v1.3.2",
+        "published_at": "2026-12-10T17:25:53Z",
+        "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
+        "body": "## What's Changed\n* feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202\n* chore(deps): update cross-spawn, glob and tar in coding-agents lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7204\n* chore(deps): update cross-spawn and glob in zapier lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7205\n* chore(deps): update glob in eliza lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7206\n* chore(deps): update cross-spawn, websocket-driver, ws, webpack-dev-middleware, http-proxy-middleware and terser in root lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7203\n* docs: v1.3.1 changelog, release post and Hindsight Wrapped 2026 post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7186\n* perf(memories): page the memory scan by keyset, not offset (#7116) by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7183\n* docs(blog): embed the 1.3.1 video in the release post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7223\n* perf: walk banks and obs"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:15.806282+00:00"
+  },
+  {
+    "repository": "hindsightai/hindsight",
+    "canonical": "hindsightai/hindsight",
+    "repository_id": 1086419061,
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "license": "MIT",
+    "ref": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+    "commit_date": "2026-12-11T17:20:06Z",
+    "commit_url": "https://github.com/hindsightai/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+    "readme_url": "https://github.com/hindsightai/hindsight/blob/fe2a6ddba4b05af7a0acced50cc207bcc97ec001/README.md",
+    "readme_excerpt": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shiel",
+    "releases_in_period": [
+      {
+        "tag": "v1.3.2",
+        "published_at": "2026-12-10T17:25:53Z",
+        "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
+        "body": "## What's Changed\n* feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202\n* chore(deps): update cross-spawn, glob and tar in coding-agents lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7204\n* chore(deps): update cross-spawn and glob in zapier lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7205\n* chore(deps): update glob in eliza lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7206\n* chore(deps): update cross-spawn, websocket-driver, ws, webpack-dev-middleware, http-proxy-middleware and terser in root lockfile by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7203\n* docs: v1.3.1 changelog, release post and Hindsight Wrapped 2026 post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7186\n* perf(memories): page the memory scan by keyset, not offset (#7116) by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7183\n* docs(blog): embed the 1.3.1 video in the release post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7223\n* perf: walk banks and obs"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:14.959143+00:00"
+  },
+  {
+    "repository": "wrong-nebula/forma",
+    "canonical": "wrong-nebula/sculta",
+    "repository_id": 1481116531,
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "license": "GPL-3.0",
+    "ref": "2e93b4429b7528057ef5319ae871569ea9100738",
+    "commit_date": "2026-12-12T15:51:01Z",
+    "commit_url": "https://github.com/wrong-nebula/sculta/commit/2e93b4429b7528057ef5319ae871569ea9100738",
+    "readme_url": "https://github.com/wrong-nebula/sculta/blob/2e93b4429b7528057ef5319ae871569ea9100738/README.md",
+    "readme_excerpt": "# Sculta\n\n**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**\n\n<p align=\"center\">\n  <img src=\"assets/readme_hero.png\" alt=\"Sculta — Pure-Rust Rewrite of Headless Blender for AI Agents\" width=\"100%\" />\n</p>\n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n",
+    "releases_in_period": [
+      {
+        "tag": "v0.4.6",
+        "published_at": "2026-12-07T06:24:26Z",
+        "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.6",
+        "body": "## What's Changed\n* feat(core,mcp,docs): add CAD feature compiler with wall p01, agent setup runbook, and print/craftsmanship blueprint upgrades by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/124\n* feat(mcp,core,lang,wasm): MCP AX ergonomics, actionable boolean diagnostics, and AX eval harness by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/153\n* chore(lints,wasm,core): add workspace Clippy lints, harden WASM FFI, and fix all warnings by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/165\n* fix(docs): SKILL.md CLI example splits --render and --draw into Bash commands by @Komorebi-GZM in https://github.com/wrong-nebula/forma/pull/176\n* fix(cli): print npm eval critique findings in text mode by @shiaho777 in https://github.com/wrong-nebula/forma/pull/151\n* fix(obj): accept inline comments on face records by @ShuaixinHuang in https://github.com/wrong-nebula/forma/pull/50\n* Add a verified goal planner for rigid assemblies by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/212\n* Document the goal planner and companion engines by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/214\n* Generalize the goal planner across engi"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:15.306192+00:00"
+  },
+  {
+    "repository": "wrong-nebula/sculta",
+    "canonical": "wrong-nebula/sculta",
+    "repository_id": 1481116531,
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "license": "GPL-3.0",
+    "ref": "2e93b4429b7528057ef5319ae871569ea9100738",
+    "commit_date": "2026-12-12T15:51:01Z",
+    "commit_url": "https://github.com/wrong-nebula/sculta/commit/2e93b4429b7528057ef5319ae871569ea9100738",
+    "readme_url": "https://github.com/wrong-nebula/sculta/blob/2e93b4429b7528057ef5319ae871569ea9100738/README.md",
+    "readme_excerpt": "# Sculta\n\n**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**\n\n<p align=\"center\">\n  <img src=\"assets/readme_hero.png\" alt=\"Sculta — Pure-Rust Rewrite of Headless Blender for AI Agents\" width=\"100%\" />\n</p>\n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n",
+    "releases_in_period": [
+      {
+        "tag": "v0.4.6",
+        "published_at": "2026-12-07T06:24:26Z",
+        "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.6",
+        "body": "## What's Changed\n* feat(core,mcp,docs): add CAD feature compiler with wall p01, agent setup runbook, and print/craftsmanship blueprint upgrades by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/124\n* feat(mcp,core,lang,wasm): MCP AX ergonomics, actionable boolean diagnostics, and AX eval harness by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/153\n* chore(lints,wasm,core): add workspace Clippy lints, harden WASM FFI, and fix all warnings by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/165\n* fix(docs): SKILL.md CLI example splits --render and --draw into Bash commands by @Komorebi-GZM in https://github.com/wrong-nebula/forma/pull/176\n* fix(cli): print npm eval critique findings in text mode by @shiaho777 in https://github.com/wrong-nebula/forma/pull/151\n* fix(obj): accept inline comments on face records by @ShuaixinHuang in https://github.com/wrong-nebula/forma/pull/50\n* Add a verified goal planner for rigid assemblies by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/212\n* Document the goal planner and companion engines by @wrong-nebula in https://github.com/wrong-nebula/forma/pull/214\n* Generalize the goal planner across engi"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:14.169436+00:00"
+  },
+  {
+    "repository": "magnitudedev/magnitude",
+    "canonical": "magnitudedev/magnitude",
+    "repository_id": 1267145484,
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "license": "Apache-2.0",
+    "ref": "6e51686adb68a0a49558eb319a632ada9b15bf44",
+    "commit_date": "2026-12-12T03:43:19Z",
+    "commit_url": "https://github.com/magnitudedev/magnitude/commit/6e51686adb68a0a49558eb319a632ada9b15bf44",
+    "readme_url": "https://github.com/magnitudedev/magnitude/blob/6e51686adb68a0a49558eb319a632ada9b15bf44/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\">\n    <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Magnitude</h1>\n\n<p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shields.io/badge/-Download-gray?style=flat-square&labelColor=0369a1&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTIiLz48cGF0aCBkPSJtNyAxMCA1IDUgNS01Ii8%2BPH",
+    "releases_in_period": [
+      {
+        "tag": "@magnitudedev/cli@0.3.28",
+        "published_at": "2026-12-11T23:56:50Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.28",
+        "body": "## 0.3.28\n\n### Patch Changes\n\n- [`205aa94`](https://github.com/magnitudedev/magnitude/commit/205aa94d9384f15fe250ef57f5199f186e28aef9) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix Windows WDDM `ullAvailPageFile` virtual-commit collapse after large `cuMemAlloc` VRAM allocations by accounting for active auto-expandable pagefile capacity in `HostSample` supply and pressure (outside job-object commit limits), eliminating double subtraction of `windows_floor` when `free_zero < floor`, and bounding WDDM discrete elastic VRAM bank growth by live host commit headroom so fixed/disabled pagefile systems never trip post-load `FloorShort` unloads or commit-limit OOM ([#460](https://github.com/magnitudedev/magnitude/issues/460)).\n\n- [`28df076`](https://github.com/magnitudedev/magnitude/commit/28df0763ca775feeecde850d3df8617c5f8d5713) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Accelerate x86 CPU IQ quantization dot paths (`iq4xs`, `iq2s`, `iq3xxs`, `iq3s`, `iq4g32s`) in `seismic-native-cpu` with bit-exact AVX2 and AVX-512 VNNI tile kernels, add per-quant CPU relative element timing and CPU library cache versioning to streaming site cost estimation, and calibrate"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.27",
+        "published_at": "2026-12-11T17:49:31Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.27",
+        "body": "## 0.3.27\n\n### Patch Changes\n\n- [`b51824f`](https://github.com/magnitudedev/magnitude/commit/b51824f33e0c196bf4bd8b2e761dfff007479efa) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Replace the 2-second `notify::PollWatcher` on Windows with a native IOCP `ReadDirectoryChangesW` watcher that opens watched directories in O(1) without directory traversal, passes `lpBytesReturned = NULL` for async calls, and drains all pending overlapped I/O via `CancelIoEx` before teardown; share a single ignored-directory predicate across model discovery and filesystem watching to skip OS volume/system directories (`$RECYCLE.BIN`, `System Volume Information`, `$WinREAgent`, `Config.Msi`, `Recovery`, `lost+found`) and hidden dot-directories; cap total visited entries during recursive model scans; offload async `rewatch()` setup via `spawn_blocking`; and stop `openLogFile` from appending past `maxBytes` when both rename and in-place truncate fail under an external file lock ([#502](https://github.com/magnitudedev/magnitude/issues/502)).\n\n- [`aa440ce`](https://github.com/magnitudedev/magnitude/commit/aa440ce9c1bf4c45e8c35a43bb03b587408ac9ac) Thanks [@thrgreenwald](https://github.com/thrgreen"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.26",
+        "published_at": "2026-12-11T07:40:04Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.26",
+        "body": "## 0.3.26\n\n### Patch Changes\n\n- [#498](https://github.com/magnitudedev/magnitude/pull/498) [`6b84928`](https://github.com/magnitudedev/magnitude/commit/6b849282bbcb2d6061fdbc434d8a1b2ac9a3d34b) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Run elastic streamed MoE expert banks at full resident speed whenever all experts fit in memory, and allow Auto context selection to choose higher context windows when short prompts run at resident speed:\n\n  - Rehome displaced experts back into their home slots at idle boundaries using zero-copy slab pointer swaps (with hazard-free wave copies for lent slots) and range-sliced bounded expert reloads, switching execution to the resident fast path without streaming overhead or mid-decode disk stalls.\n  - Align assessment and runtime elastic reserve budgets, gate prefill row promotion under tight VRAM, and calibrate streamed-vs-resident cache valuation so models stay at full resident speed on short prompts and recover cleanly after long prompts or external GPU/RAM pressure spikes.\n\n- [`e78a15f`](https://github.com/magnitudedev/magnitude/commit/e78a15f94189dd8b2b092d03c3859a7ec7ac93c2) Thanks [@thrgreenwald](https://github.com/thrgreenwal"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.25",
+        "published_at": "2026-12-10T06:48:34Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.25",
+        "body": "## 0.3.25\n\n### Patch Changes\n\n- [`0748e9d`](https://github.com/magnitudedev/magnitude/commit/0748e9db8e3caa0dd51f52c9229fda96798ddb6a) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Bump `SEARCH_VERSION` from 47 to 48 to invalidate poisoned on-disk `ReferenceFallback` tuning cache records written by `0.3.20..0.3.23` prior to [#417](https://github.com/magnitudedev/magnitude/issues/417) (`412b2d975`), so affected users recover automatically on upgrade without manually clearing their kernel cache ([#417](https://github.com/magnitudedev/magnitude/issues/417)).\n\n- [`1cdb8a4`](https://github.com/magnitudedev/magnitude/commit/1cdb8a4d800df58429ded05e43f631fde55ed0f1) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix streamed `HostTier` starvation during active requests, stop clamping Linux CUDA `HostTier` to POSIX `RLIMIT_MEMLOCK`, restore dynamic staging and `vram_stage` allocation after banks grow from `floor=6`, and harden Windows `inference.log` rotation/reopen so transient file locks no longer mute logging ([#413](https://github.com/magnitudedev/magnitude/issues/413), [#418](https://github.com/magnitudedev/magnitude/issues/418)).\n\n- [`97a2c15`](https://github"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.24",
+        "published_at": "2026-12-09T22:42:49Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.24",
+        "body": "## 0.3.24\n\n### Patch Changes\n\n- [`431af21`](https://github.com/magnitudedev/magnitude/commit/431af21e8acdb2d8f822898b7583e265acdc315f) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix Linux discrete CUDA double-subtracting competing GPU memory (`others`) in `bank_budget` by removing the stale global `CudaCtxTrack` reserve tracker and using the pure capacity-derived elastic headroom `(capacity / 32).clamp(256 MiB, 512 MiB).min(capacity / 4)`, restoring full VRAM utilization and dynamic bank growth when external GPU memory frees ([#431](https://github.com/magnitudedev/magnitude/issues/431)).\n\n- [`36b007e`](https://github.com/magnitudedev/magnitude/commit/36b007e48f20cf727062936c3f1683022c051c40) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Eliminate Desktop Chat cold-start flash and model-selector jitter by holding the startup loading skeleton until installed models finish initial assessment and servable models catch up, without ever blanking an already-settled chat view.\n\n- [`f5c7054`](https://github.com/magnitudedev/magnitude/commit/f5c705429855bdd952125744ca8c7215f86603f9) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix Linux Desktop cras"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.23",
+        "published_at": "2026-12-09T09:48:41Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.23",
+        "body": "## 0.3.23\n\n### Patch Changes\n\n- [`600deb5`](https://github.com/magnitudedev/magnitude/commit/600deb5eaaa839f1a5b11d77019ef1da590a8c03) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix Desktop in-app updater downloads failing with `\"Could not download Magnitude ...\"` across macOS, Windows, and Linux by executing `redirect: \"manual\"` requests through Electron's `net.request` (returning the real `3xx` `Response` and `Location` header instead of `net.fetch` throwing `Error: Redirect was cancelled`), while preserving Electron's proxy and Keychain authentication stack and logging underlying update transfer failures."
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.22",
+        "published_at": "2026-12-09T08:55:02Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.22",
+        "body": "## 0.3.22\n\n### Patch Changes\n\n- [`d55e0b3`](https://github.com/magnitudedev/magnitude/commit/d55e0b301857fac8f44dfac7db367a4d32c02b81) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix a Windows WDDM CUDA load-time panic (\"a graph is recorded only with no device work queued\") by retiring stream-level state with `cuStreamSynchronize` in `Device::drain`, after `cuGraphUpload` in `DirectGraphBuilder::instantiate`, and during graph cost calibration ([#427](https://github.com/magnitudedev/magnitude/issues/427)).\n\n- [`859bdab`](https://github.com/magnitudedev/magnitude/commit/859bdab1061695d79a3c95aaf70e1ad5d663537f) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Support multi-GPU execution for `PostNorm`, `ScaledPostNorm`, and `GatedPostNorm` models (including Ergo) and enable pooled multi-GPU streamed-MoE admission backed by host RAM with accurate mixed-quantization and rank-0 auxiliary/shared-expert pricing ([#412](https://github.com/magnitudedev/magnitude/issues/412)).\n\n- [`903d132`](https://github.com/magnitudedev/magnitude/commit/903d1329df880d6a98e52efd6f391b26bd8a8712) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Prevent permanent cross-upgr"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.21",
+        "published_at": "2026-12-09T00:24:44Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.21",
+        "body": "## 0.3.21\n\n### Patch Changes\n\n- [#397](https://github.com/magnitudedev/magnitude/pull/397) [`a004a3b`](https://github.com/magnitudedev/magnitude/commit/a004a3bbd5b05d64cda78ee023817353a36b1b7e) Thanks [@HEOJUNFO](https://github.com/HEOJUNFO)! - Stop each streamed Anthropic Messages content block before the next one starts, as the Anthropic API does, so Anthropic SDK clients report each thinking, text and tool-use block when it ends instead of the last block repeated.\n\n- [`ae19a83`](https://github.com/magnitudedev/magnitude/commit/ae19a8300bdf623625c3d8c61d621796cf5c80e1) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Support system and authenticated HTTP/HTTPS proxies across Desktop, CLI, and auto-updates by resolving macOS System Settings/Keychain and shell proxy configuration and failing fast with a typed `ProxyAuthenticationRequired` error on HTTP 407 ([#392](https://github.com/magnitudedev/magnitude/issues/392)).\n\n- [`2cd26f8`](https://github.com/magnitudedev/magnitude/commit/2cd26f847196c1bbe9efa67274850d60e3ed04f8) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix startup invariant panic (`Claim::into_cache`) on RNN DSpark drafters (e.g. `inkling-2-sm"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.20",
+        "published_at": "2026-12-08T00:19:53Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.20",
+        "body": "## 0.3.20\n\n### Patch Changes\n\n- [`f634e8a`](https://github.com/magnitudedev/magnitude/commit/f634e8a226187da6be912b7be6662da17b1337f2) Thanks [@anerli](https://github.com/anerli)! - Add full Amazon Ergo (1.1T / 55B active MoE) family support and Magnitude-native `rht256` input-basis rotation across CPU, Metal, CUDA, and Vulkan:\n\n  - Add the `magnitude-family-ergo` family crate and registry wiring for Ergo's 64-layer hybrid attention (3:1 local 512-window SWA with interleaved RoPE / global NoPE), leading dense non-gated ReLU^2 layer, biased sigmoid top-8 MoE with per-expert and shared-expert output RMSNorm, and spherical gated post-norm residuals.\n  - Add cross-backend `gated_post_norm_residual`, `routed_expert_norm`, fused `routed_down_norm_combine`, and streamed plain-expansion `routed_up_part` kernels with import-time spherical skip/sigmoid folding and CPU-site 5-stage `NORM_COMBINE` support.\n  - Add fail-closed `magnitude.input_basis` (`rht256`) support with exact 256-lane SplitMix64 Sylvester FWHT kernels (`block_fwht_256` and fused `routed_experts_up` RHT across BF16 and INT8 paths) for high-fidelity 2-bit routed expert quants (`IQ2_XXS`, `IQ2_S`).\n  - Add native Ergo chat tem"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.19",
+        "published_at": "2026-12-06T06:28:52Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.19",
+        "body": "## 0.3.19\n\n### Patch Changes\n\n- [`e377f22`](https://github.com/magnitudedev/magnitude/commit/e377f2207a549667551674dab2f355fc4c2822f8) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix runtime `bar shared_slot` VRAM exhaustion and unbounded graph cache growth on BlockAttnRes (Inkling 2) and RNN/DSpark drafter models ([#370](https://github.com/magnitudedev/magnitude/issues/370)):\n\n  - Deduplicate and eagerly materialize BlockAttnRes fused projection weights at bind time with exact certify/prepare/bind parity, eliminating ~46–87 MiB of unbudgeted lazy allocations out of `constants_claim`.\n  - Pre-allocate a single shared `NativeExecutionArena` and 2-slot reusable `decode_bufs` at `BoundBlockAttnRes::bind`, binding prefill `shared_slot` and `decode_ring` slots via `new_slot_in` (zero standalone runtime `shared_slot` allocations) and removing the unbacked `576 MiB` elastic headroom inflation.\n  - Replace unbounded `bound_bar.families` accumulation with `BarFamilyCache` eviction across KV layout growths (evicting stale `layer_shapes`, inactive tail prefill families, and LRU-capping decode families) so device memory and recorded CUDA graphs stay strictly O(1).\n  - Attach are"
+      },
+      {
+        "tag": "@magnitudedev/cli@0.3.18",
+        "published_at": "2026-12-05T23:54:50Z",
+        "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.18",
+        "body": "## 0.3.18\n\n### Patch Changes\n\n- [`ea659e3`](https://github.com/magnitudedev/magnitude/commit/ea659e34050bf2e51aaeb4e9318bc1fa6c7ddcf3) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Fix post-long-prefill decode collapse and prompt-group VRAM/host-RAM stranding on streamed MoE models ([#194](https://github.com/magnitudedev/magnitude/issues/194)):\n\n  - Guard `ExecutorDomain::yield_state` with `StoreBindings::has_shrinkable` and `seismic::Pool::can_return_freed` so unvacatable `CacheKind::Spare` slabs in partially-occupied state pool blocks no longer call `Queue::conclude` on every flight boundary (eliminating per-token pipelined decode successor orphaning and `cuGraphExecKernelNodeSetParams` thrash that collapsed post-16k decode by 3–4×).\n  - Pause `Behind::Continuation` decode pipelining for a single quiet flight gap when an open `group_class` needs to close into `IdleClass` or a yielding `IdleClass` (`CacheKind::GraphSlots`) release is waiting for a quiet gap, so prompt-group buffers detach immediately at decode start and return VRAM/host RAM to the expert bank.\n  - Generalize `grow_expert_bank` and `value_cache` `CacheKind::GraphSlots` marginal valuation/eviction to `B"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:17.884996+00:00"
+  },
+  {
+    "repository": "thesysdev/openui",
+    "canonical": "thesysdev/openui",
+    "repository_id": 897268988,
+    "url": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "license": "MIT",
+    "ref": "d347e541969ff2757e9f699977e5177bbfa3eb97",
+    "commit_date": "2026-12-11T10:04:21Z",
+    "commit_url": "https://github.com/thesysdev/openui/commit/d347e541969ff2757e9f699977e5177bbfa3eb97",
+    "readme_url": "https://github.com/thesysdev/openui/blob/d347e541969ff2757e9f699977e5177bbfa3eb97/README.md",
+    "readme_excerpt": "<div align=\"center\">\n\n<a href=\"https://www.burnthechat.com/?utm_source=github&utm_medium=readme&utm_campaign=burn_the_chat\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img\n    src=\"./assets/burn-the-chat-strip.png\"\n    alt=\"Burn The Chat. Join the OpenUI Buildathon.\"\n    width=\"100%\"\n  >\n</a>\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https:",
+    "releases_in_period": [
+      {
+        "tag": "@openuidev/dashboard-library@1.2.0",
+        "published_at": "2026-12-11T11:23:07Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/dashboard-library%401.2.0",
+        "body": "### Minor Changes\n\n- [#1917](https://github.com/thesysdev/openui/pull/1917) [`1281fcd`](https://github.com/thesysdev/openui/commit/1281fcdc972bc9b3b8becc20cb0aad44373d07b9) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Fixes from dashboard QA:\n\n  - `@DateRange($range)` turns a date filter's value (a preset such as \"30d\", or a custom \"from..to\" range) into start and end dates, plus the period before, so queries get real dates. It reads \"<n>d\", \"<n>w\", \"<n>m\", \"<n>y\", \"today\", \"yesterday\", \"mtd\", \"qtd\", \"ytd\" and \"all\"; a DateRangeFilter leaves out any option it can't read, and shows \"Pick dates\" for a starting value it can't read. Month and year presets count whole months from a month's last day (\"1m\" on March 31 starts March 1), and a custom range with a day that isn't on the calendar is not a range. The live example and rules use it instead of working out days in SQL.\n  - `SearchFilter` is back. A Table's `search` takes its `$variable`; text written there is ignored.\n  - SelectFilter and MultiSelectFilter options can hold a loaded list beside fixed options (`[{value: \"all\", …}, loaded]`), read as one list.\n  - A Table date column of timestamps shows the time of day.\n "
+      },
+      {
+        "tag": "@openuidev/server@0.9.0",
+        "published_at": "2026-12-10T18:12:21Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/server%400.9.0",
+        "body": "### Minor Changes\n\n- [#1794](https://github.com/thesysdev/openui/pull/1794) [`d89a765`](https://github.com/thesysdev/openui/commit/d89a765653f372a0ec1e673681d43a44ee238f61) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Dashboards: a plain `create` or `edit` (and the dashboard tools without `stream`) now waits until the dashboard is saved or failed, and returns the message saying which, instead of returning once generation starts. A failed build is no longer missed. A plain `create` refused once it has started (no credits, or an unknown model) now returns \"Couldn't create the dashboard: …\" instead of throwing. The call often takes a minute or more, so give the route that makes it a long enough timeout. The tools' reply reminder now asks the model to name the dashboard only if it was built, so a failed build isn't reported as ready.\n\n### Patch Changes\n\n- [#1915](https://github.com/thesysdev/openui/pull/1915) [`cb7413a`](https://github.com/thesysdev/openui/commit/cb7413a67678fe60e15bc679c38d7d163f701c7b) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Dashboard calls (`create`, `edit`, `get` and their tools) now throw `OpenUIApiError` with `invalid_input` for a"
+      },
+      {
+        "tag": "@openuidev/server@0.8.0",
+        "published_at": "2026-12-09T10:10:09Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/server%400.8.0",
+        "body": "### Minor Changes\n\n- [#1894](https://github.com/thesysdev/openui/pull/1894) [`5a35151`](https://github.com/thesysdev/openui/commit/5a351515c0d6eb41e90b3c19d01b6520995c97e9) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Add `openui.search`: web and image search through the Gateway, plus `search.tools()` (`web_search`, `image_search`) for your agent."
+      },
+      {
+        "tag": "@openuidev/intelligent-ui-library@0.0.6",
+        "published_at": "2026-12-09T10:10:06Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/intelligent-ui-library%400.0.6",
+        "body": "### Patch Changes\n\n- [#1887](https://github.com/thesysdev/openui/pull/1887) [`16efaf5`](https://github.com/thesysdev/openui/commit/16efaf5d361caaec8511a44e03064f72c305a44a) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Fix rendering bugs found in visual and responsive audits: underscores inside words no longer turn into italics, text stays readable on ink, muted, faint, chart and named-color Box backgrounds, line and area charts fit every point instead of scrolling, RadioGroup options wrap long words, timeline markers line up when short, long and missing markers are mixed, Cards in a Row share a height and wrap when narrow, a Badge beside a title drops to the next line instead of breaking the title mid-word, Table cells wrap instead of hiding columns, bar charts fit the width, big numbers stay big inside Cards, a Card's closing button sits at the bottom, a Row with a Spacer wraps its far column when narrow, and a selectable Pressable keeps room for its check badge."
+      },
+      {
+        "tag": "@openuidev/intelligent-ui-library@0.0.5",
+        "published_at": "2026-12-08T14:19:16Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/intelligent-ui-library%400.0.5",
+        "body": "### Patch Changes\n\n- [#1875](https://github.com/thesysdev/openui/pull/1875) [`e8b9eea`](https://github.com/thesysdev/openui/commit/e8b9eeaf283f9ab764ab6236543fd0c805e7893c) Thanks [@i-subham23](https://github.com/i-subham23)! - Flashcard: only the face turned toward the viewer shows. The front no longer shows mirrored behind the back in Firefox, the hint no longer stays mirrored in Safari, and the card stays visible through the whole flip."
+      },
+      {
+        "tag": "@openuidev/cli@0.6.4",
+        "published_at": "2026-12-08T14:19:19Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/cli%400.6.4",
+        "body": "### Patch Changes\n\n- [#1868](https://github.com/thesysdev/openui/pull/1868) [`41b22dd`](https://github.com/thesysdev/openui/commit/41b22dd83c86d4745ef11a7e20262d50be08acba) Thanks [@ankit-thesys](https://github.com/ankit-thesys)! - Keep `openui create` running while it waits to retry. Report local Git failures without a network warning, skip retries for permanent HTTP errors, and identify failures writing the project's environment file after sign-in."
+      },
+      {
+        "tag": "@openuidev/vue-lang@1.3.0",
+        "published_at": "2026-12-07T13:05:54Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/vue-lang%401.3.0",
+        "body": "### Minor Changes\n\n- [#1802](https://github.com/thesysdev/openui/pull/1802) [`b96b22f`](https://github.com/thesysdev/openui/commit/b96b22f3cc6b703815cfa181c04125e5fb10cdd2) Thanks [@Aditya-thesys](https://github.com/Aditya-thesys)! - vue-lang runs on lang-core's renderer runtime (`@openuidev/lang-core/runtime`, lang-core 1.3) and reaches react-lang's feature set: `$state`, queries and mutations, action plans, custom actions, library functions, form validation, structured errors through `onError`, renderer slots and an element error boundary that keeps the last valid render. The components are render functions (no `.vue` files ship). It depends on the workspace lang-core instead of the published 0.4. `useIsStreaming()` / `useIsQueryLoading()` return `Readonly<Ref<boolean>>`. Upgrade `@openuidev/lang-core` to 1.3 alongside if the app depends on it directly. `Renderer` renders nothing until the response has a root (0.4 always rendered its `div`), and a custom `queryLoader` renders in flow. An invalid scripts section in a stored message is reported as `parse-failed`. `RendererProps<typeof library>` types `onAction` by the library's custom actions (the default stays `ActionEvent`). See "
+      },
+      {
+        "tag": "@openuidev/svelte-lang@1.3.0",
+        "published_at": "2026-12-07T13:05:51Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/svelte-lang%401.3.0",
+        "body": "### Minor Changes\n\n- [#1801](https://github.com/thesysdev/openui/pull/1801) [`3413fae`](https://github.com/thesysdev/openui/commit/3413fae9227da1bd9fa04abc543bb442c87c157a) Thanks [@Aditya-thesys](https://github.com/Aditya-thesys)! - Version aligned with lang-core 1.3. svelte-lang now runs on lang-core's renderer runtime and matches react-lang's features: `$state`, queries and mutations, action plans, custom actions, library functions, structured errors via `onError`, `Renderer` slots and an element error boundary.\n\n  Breaking changes (see \"Migration from 0.4\" in the README):\n\n  - Peer range: `svelte ^5.50.3`. Upgrade `@openuidev/lang-core` to 1.3 if the app depends on it directly.\n  - `OpenUIContextValue` and `FormValidationContextValue` gain required fields; `triggerAction` returns `void | Promise<void>`.\n  - `Renderer` without children wraps the root in two `div`s, as react-lang.\n  - A new `initialState` adds or overwrites state instead of clearing unlisted forms.\n  - A new `library` starts a new message (state resets, queries rerun): build it once at module scope.\n\n### Patch Changes\n\n- Updated dependencies [[`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884"
+      },
+      {
+        "tag": "@openuidev/server@0.7.0",
+        "published_at": "2026-12-07T13:05:48Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/server%400.7.0",
+        "body": "### Minor Changes\n\n- [#1858](https://github.com/thesysdev/openui/pull/1858) [`4b7f6e0`](https://github.com/thesysdev/openui/commit/4b7f6e0941cbe7223a9b5c14320c4b6dad704694) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Re-export `generateSystemPrompt` (and its `SystemPromptSpec`, `SystemPromptOptions`, `CloudPromptOptions` types) from `@openuidev/lang-core`, so servers can build the system prompt without installing lang-core themselves.\n\n### Patch Changes\n\n- [#1808](https://github.com/thesysdev/openui/pull/1808) [`1d0c9f5`](https://github.com/thesysdev/openui/commit/1d0c9f5625ea703e765ee4af41e7eebe65b52704) Thanks [@AbhinRustagi](https://github.com/AbhinRustagi)! - Input errors the SDK raises itself (`invalid_input`) now carry `status: 400`, so `error.status ?? 500` answers 400 rather than 500.\n- Updated dependencies [[`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884d2c65f0011e9f852b6a20221), [`41b0cbf`](https://github.com/thesysdev/openui/commit/41b0cbf6e1f97e733041c43f3720cd1c5692e559), [`fd88769`](https://github.com/thesysdev/openui/commit/fd88769bc0af634e3c845918dd3c49187104d10a), [`026b3d6`](https://github.com/thesysdev/openui/commit/026b3d6e"
+      },
+      {
+        "tag": "@openuidev/react-lang@1.3.0",
+        "published_at": "2026-12-07T13:05:45Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/react-lang%401.3.0",
+        "body": "### Patch Changes\n\n- Updated dependencies [[`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884d2c65f0011e9f852b6a20221), [`41b0cbf`](https://github.com/thesysdev/openui/commit/41b0cbf6e1f97e733041c43f3720cd1c5692e559), [`fd88769`](https://github.com/thesysdev/openui/commit/fd88769bc0af634e3c845918dd3c49187104d10a), [`026b3d6`](https://github.com/thesysdev/openui/commit/026b3d6e57e47c9cdc6fcfc1905210c863f10296), [`4cabaf6`](https://github.com/thesysdev/openui/commit/4cabaf6e3c8e572fb977062191d663e7b760e5fa), [`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884d2c65f0011e9f852b6a20221)]:\n  - @openuidev/lang-core@1.3.0"
+      },
+      {
+        "tag": "@openuidev/lang-core@1.3.0",
+        "published_at": "2026-12-07T13:05:39Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/lang-core%401.3.0",
+        "body": "### Minor Changes\n\n- [#1800](https://github.com/thesysdev/openui/pull/1800) [`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884d2c65f0011e9f852b6a20221) Thanks [@Aditya-thesys](https://github.com/Aditya-thesys)! - New entry `@openuidev/lang-core/runtime`: the renderer runtime (parsing, Cloud bundles, state, queries, mutations, actions and error collection for one rendered message) that the Vue, Svelte and Angular renderers are built on, with `rendersSame`, `createFieldValidator` and `reactive`.\n\n  `createRendererRuntime({ library, initialState, toolProvider, callbacks })` returns a runtime with `render(response, isStreaming)` (memoized `{ view, tree }`), `mount`, `commit`, `unmount`, `subscribe`, `retry`, `getParseResult`, `setRenderError` and `reportOnServer`. The entry resolves through `exports` (and `typesVersions` for types); tools that ignore `exports`, such as webpack 4 or Jest before 28, cannot load it.\n\n### Patch Changes\n\n- [#1800](https://github.com/thesysdev/openui/pull/1800) [`560f24d`](https://github.com/thesysdev/openui/commit/560f24ddd3161884d2c65f0011e9f852b6a20221) Thanks [@Aditya-thesys](https://github.com/Aditya-thesys)! - `library.extend`'s no"
+      },
+      {
+        "tag": "@openuidev/angular-lang@1.3.0",
+        "published_at": "2026-12-07T13:05:42Z",
+        "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/angular-lang%401.3.0",
+        "body": "### Minor Changes\n\n- [#1803](https://github.com/thesysdev/openui/pull/1803) [`85304b6`](https://github.com/thesysdev/openui/commit/85304b63d5535ac5c0428140912aaa8d7ef4c489) Thanks [@Aditya-thesys](https://github.com/Aditya-thesys)! - angular-lang runs on lang-core's renderer runtime (`@openuidev/lang-core/runtime`, lang-core 1.3) and reaches react-lang's feature set: `$state`, queries and mutations, action plans, custom actions, library functions, form validation, structured errors through `(error)`, projected renderer slots (`<openui-renderer-content [hideContent]>` hides the content and keeps it mounted; `<ng-template openuiSlotContent>` creates a slot's content only while the slot shows) and an element error boundary that keeps the last valid render. It renders on the server without calling tools; declared state defaults apply in the browser, as in react-lang. New `injectStateField(() => ({ name, value }))` returns `{ name, value, isReactive }` signals; `value` is writable through the store, so `[(ngModel)]=\"field.value\"` binds an input. `ComponentRenderProps<P>` also takes a Zod schema type. `(action)` is typed by the library's custom actions (`LibraryActionEvent<L>`, inferred "
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:18.101031+00:00"
+  },
+  {
+    "repository": "VoltAgent/awesome-design-md",
+    "canonical": "VoltAgent/awesome-design-md",
+    "repository_id": 1197515131,
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "license": "MIT",
+    "ref": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+    "commit_date": "2026-12-11T11:18:58Z",
+    "commit_url": "https://github.com/VoltAgent/awesome-design-md/commit/f263c872e7ca1d41581cfee762df0017ce9018cc",
+    "readme_url": "https://github.com/VoltAgent/awesome-design-md/blob/f263c872e7ca1d41581cfee762df0017ce9018cc/README.md",
+    "readme_excerpt": "\n<a href=\"https://github.com/VoltAgent/voltagent\">\n     <img width=\"1500\"  alt=\"claude-skills\" src=\"https://cdn.voltagent.dev/awesome-repo/logo.json.svg\" />\n</a>\n\n\n<br/>\n<br/>\n\n<div align=\"center\">\n    <strong>Curated collection of DESIGN.md analysis by developer focused websites.</strong>\n    <br />\n    <br />\n\n</div>\n\n<div align=\"center\">\n\n[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-134-10b981?style=classic)\n[![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-design-md)\n[![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)\n[![Official MCP Servers](https://img.shields.io/badge/Officia",
+    "releases_in_period": [],
+    "observedAt": "2026-12-13T01:04:18.214224+00:00"
+  },
+  {
+    "repository": "tt-a1i/archify",
+    "canonical": "tt-a1i/archify",
+    "repository_id": 1211139949,
+    "url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "license": "Apache-2.0",
+    "ref": "e49d268e89f10970039b2e14975a2da39720fa73",
+    "commit_date": "2026-12-12T04:39:28Z",
+    "commit_url": "https://github.com/tt-a1i/archify/commit/e49d268e89f10970039b2e14975a2da39720fa73",
+    "readme_url": "https://github.com/tt-a1i/archify/blob/e49d268e89f10970039b2e14975a2da39720fa73/README.md",
+    "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" />\n    <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" />\n  </picture>\n</p>\n<h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3>\n\n<p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify — interactive diagrams\" width=\"960\" /></p>\n\n<p align=\"center\"><strong>Official channels：</strong> <a href=\"https://archify.si\">archify.si</a> · <a href=\"https://github.com/tt-a1i/archify\">GitHub</a><br/>Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. <a href=\"#official-services\">Service details →</a></p>\n\n<p align=\"center\">Start with an idea, a question, or a plan. Describ",
+    "releases_in_period": [
+      {
+        "tag": "v3.3.5",
+        "published_at": "2026-12-06T12:27:08Z",
+        "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+        "body": "## What's Changed\n* release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551\n* chore: sync dev with main and start v3.3.5-dev.1 cycle by @tt-a1i in https://github.com/tt-a1i/archify/pull/1552\n* feat(seo): add source-verified open-source agent-skill chooser to compare pages by @tt-a1i in https://github.com/tt-a1i/archify/pull/1582\n* feat(seo): add source-verified open-source agent-skill chooser to compare pages by @tt-a1i in https://github.com/tt-a1i/archify/pull/1583\n* feat(website): search contributor cards by name and link them from the homepage by @tt-a1i in https://github.com/tt-a1i/archify/pull/1584\n* feat(website): search contributor cards by name and link them from the homepage (main) by @tt-a1i in https://github.com/tt-a1i/archify/pull/1585\n* feat(website): add a Contributors nav section and make the author card searchable by @tt-a1i in https://github.com/tt-a1i/archify/pull/1586\n* feat(website): add a Contributors nav section and make the author card searchable (main) by @tt-a1i in https://github.com/tt-a1i/archify/pull/1587\n* feat(renderers,explainer,code-analysis): planarize 10-family layouts, verify one-turn repairs, and s"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:19.216778+00:00"
+  },
+  {
+    "repository": "RinDig/icm-architect",
+    "canonical": "RinDig/icm-architect",
+    "repository_id": 1304957651,
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "license": "MIT",
+    "ref": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+    "commit_date": "2026-10-24T02:19:43Z",
+    "commit_url": "https://github.com/RinDig/icm-architect/commit/8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+    "readme_url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/README.md",
+    "readme_excerpt": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n- Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.or",
+    "releases_in_period": [],
+    "observedAt": "2026-12-13T01:04:20.519375+00:00"
+  },
+  {
+    "repository": "exa-labs/agent-skills",
+    "canonical": "exa-labs/agent-skills",
+    "repository_id": 1287779992,
+    "url": "https://github.com/exa-labs/agent-skills",
+    "description": "Official skills for the Exa API.",
+    "license": "MIT",
+    "ref": "0b6a56fc341be13f2f90949f27517eceae661319",
+    "commit_date": "2026-12-10T03:26:11Z",
+    "commit_url": "https://github.com/exa-labs/agent-skills/commit/0b6a56fc341be13f2f90949f27517eceae661319",
+    "readme_url": "https://github.com/exa-labs/agent-skills/blob/0b6a56fc341be13f2f90949f27517eceae661319/README.md",
+    "readme_excerpt": "# Exa Agent Skills\n\n[![skills.sh](https://skills.sh/b/exa-labs/agent-skills)](https://skills.sh/exa-labs/agent-skills)\n\nConnect AI assistants to Exa's API skills: search, contents extraction, answer, Agent API, monitors, websets, and OpenAI-compatible endpoints.\n\n> [!NOTE]\n> Get an API key from the [Exa Dashboard](https://dashboard.exa.ai/) and expose it as `EXA_API_KEY` to the agent environment.\n\n## Choose by task\n\n| I want to… | Use |\n| --- | --- |\n| Add Exa to an application, choose an endpoint, or debug an SDK/API request | `build-with-exa` |\n| Search the web directly through `POST /search` without an SDK | `exa-search` |\n| Extract content from URLs I already have through `POST /contents` | `exa-contents` |\n| Research a company, market, competitors, funding, news, or leadership | `company-research` |\n| Build and enrich an ICP-based prospect list or CSV | `lead-generation` |\n\n## Skill",
+    "releases_in_period": [
+      {
+        "tag": "v2026.12.10-0b6a56f",
+        "published_at": "2026-12-10T03:26:22Z",
+        "url": "https://github.com/exa-labs/agent-skills/releases/tag/v2026.12.10-0b6a56f",
+        "body": "## What's Changed\n* chore: update agent polling and search guidance by @exa-oss-publish[bot] in https://github.com/exa-labs/agent-skills/pull/24\n\n\n**Full Changelog**: https://github.com/exa-labs/agent-skills/compare/v2026.11.23-53c2b03...v2026.12.10-0b6a56f"
+      }
+    ],
+    "observedAt": "2026-12-13T01:04:21.148144+00:00"
+  },
+  {
+    "repository": "MiniMax-AI/MFlashKV",
+    "canonical": "MiniMax-AI/MFlashKV",
+    "repository_id": 1484365786,
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "description": null,
+    "license": "MIT",
+    "ref": "bb41d635687cb3e2e5ae3ab09d13bcba4e5e1ae8",
+    "commit_date": "2026-12-10T13:56:49Z",
+    "commit_url": "https://github.com/MiniMax-AI/MFlashKV/commit/bb41d635687cb3e2e5ae3ab09d13bcba4e5e1ae8",
+    "readme_url": "https://github.com/MiniMax-AI/MFlashKV/blob/bb41d635687cb3e2e5ae3ab09d13bcba4e5e1ae8/README.md",
+    "readme_excerpt": "# MFlashKV\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-007EC6.svg)](LICENSE)\n[![Paper: PDF](https://img.shields.io/badge/Paper-PDF-B45309.svg)](docs/MFlashKV-MiniMax.pdf)\n[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=cplusplus&logoColor=white)](Makefile)\n[![CUDA: SM90+](https://img.shields.io/badge/CUDA-SM90%2B-4C7100.svg?logo=nvidia&logoColor=76B900)](#build)\n[![Ascend: 950 AIV](https://img.shields.io/badge/Ascend-950_AIV-CF0A2C.svg?logo=huawei&logoColor=white)](#ascend)\n[![NVMe: 4 KiB](https://img.shields.io/badge/NVMe-4_KiB-6F42C1.svg)](API_IOLINK.md)\n\n[Read the paper (PDF)](docs/MFlashKV-MiniMax.pdf)\n\nMFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit a",
+    "releases_in_period": [],
+    "observedAt": "2026-12-13T01:06:20.889351+00:00"
+  }
+]

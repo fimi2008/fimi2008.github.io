@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2612.12725",
+    "observedAt": "2026-12-13T01:08:01.976782+00:00",
+    "abstract_excerpt": "Abstract: Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku 4.5 and Claude Sonnet 5 within Claude Cod",
+    "history": "Submission history  From: Md Juhaer Adittya Pasha [ view email ]            [v1] \n        Tue, 8 Dec 2026 08:25:06 UTC (32 KB)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.09352",
+    "observedAt": "2026-12-13T01:08:02.234626+00:00",
+    "abstract_excerpt": "Abstract: Skills allow large language model (LLM) agents to reuse experience across related tasks. However, the same skill may help one model but harm another, so skill utility depends on the model that follows it. Generating or revising a skill should therefore use that model's behavior. We formulate this process as generalized Bayesian updating. Supervised fine tuning (SFT) defines a prior over plausible candidates, while paired executions provide behavioral evidence about their effects on the recorded source task. Based on this formulation, we propose Bayesian-Skill (B-Skill), a method that trains an LLM to generate or revise a skill from ",
+    "history": "Submission history  From: Xinyi Wang [ view email ]            [v1] \n        Sun, 6 Dec 2026 03:20:50 UTC (462 KB)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.09588",
+    "observedAt": "2026-12-13T01:08:02.495408+00:00",
+    "abstract_excerpt": "Abstract: Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long cross-node read latency. As existing sparse-attention offloading systems treat the model as a black box, they lose the opportunity to hide this latency behind inference computation.\n We present MFlashKV, a model-storage ",
+    "history": "Submission history  From: Weiwei Chen [ view email ]            [v1] \n        Sun, 6 Dec 2026 10:15:44 UTC (1,660 KB)"
+  }
+]

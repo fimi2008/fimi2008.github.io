@@ -1,0 +1,125 @@
+{
+  "observedAt": "2026-12-13T01:06:57.301Z",
+  "trending": {
+    "url": "https://github.com/trending?since=weekly",
+    "items": [
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "        ",
+        "weeklyDisplay": "8,325 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/jesdga95/basalt",
+        "description": "        ",
+        "weeklyDisplay": "3,362 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "        ",
+        "weeklyDisplay": "3,784 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "        ",
+        "weeklyDisplay": "4,248 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/thesysdev/openui",
+        "description": "        ",
+        "weeklyDisplay": "5,302 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/Niko1221/Strata",
+        "description": "        ",
+        "weeklyDisplay": "9,798 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/andrewyng/openworker",
+        "description": "        ",
+        "weeklyDisplay": "2,656 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/Infisical/infisical",
+        "description": "        ",
+        "weeklyDisplay": "2,254 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/stablyai/orca",
+        "description": "        ",
+        "weeklyDisplay": "19,818 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "        ",
+        "weeklyDisplay": "2,655 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/jundot/omlx",
+        "description": "        ",
+        "weeklyDisplay": "1,245 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "        ",
+        "weeklyDisplay": "5,515 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "description": "        ",
+        "weeklyDisplay": "3,177 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "        ",
+        "weeklyDisplay": "2,659 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "description": "        ",
+        "weeklyDisplay": "1,291 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "        ",
+        "weeklyDisplay": "1,817 stars this week"
+      },
+      {
+        "repo": "Sorry, something went wrong.",
+        "url": "https://github.com/ArnasDon/wacrm",
+        "description": "        ",
+        "weeklyDisplay": "1,389 stars this week"
+      }
+    ],
+    "status": "partial: repository URLs and counters loaded, headings contain error placeholders; discovery only"
+  },
+  "reddit": {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf4as0/minimax_casually_drops_a_way_to_replace_expensive/",
+    "post": {
+      "title": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+      "published_at": "2026-12-07T14:18:04.056000+0000",
+      "score": "3114",
+      "comments": "457",
+      "text": "转到“LocalLLaMA”\nr/LocalLLaMA\n•\n5天前\nu/chillinewman\nMiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.\nMiniMax 随意抛出一种用 SSD 替换昂贵 GPU 内存进行 AI 推理的方法，几乎没有性能损失。每 GB 便宜 176 倍。\nNews\n共享"
+    }
+  },
+  "douyin": {
+    "url": "https://www.douyin.com/video/7716971640931798323",
+    "note": "Initial page loading snapshot omitted; verified public metadata retained in douyin-source.json."
+  }
+}

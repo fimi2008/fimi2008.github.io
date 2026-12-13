@@ -1,0 +1,49 @@
+[
+  {
+    "query": "OpenFace",
+    "api": "https://hn.algolia.com/api/v1/search?query=OpenFace&tags=story&hitsPerPage=20",
+    "observedAt": "2026-12-13T01:07:38.220098+00:00",
+    "rows": [
+      {
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "id": "50850418",
+        "url": "https://openface.co/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+        "published_at": "2026-12-11T08:57:01Z",
+        "points": 985,
+        "comments": 183
+      },
+      {
+        "title": "GitHub – Openface-AI/Openface",
+        "id": "50852309",
+        "url": "https://github.com/openface-ai/openface",
+        "discussion_url": "https://news.ycombinator.com/item?id=50852309",
+        "published_at": "2026-12-11T13:00:55Z",
+        "points": 2,
+        "comments": 0
+      }
+    ]
+  },
+  {
+    "query": "Minimail",
+    "api": "https://hn.algolia.com/api/v1/search?query=Minimail&tags=story&hitsPerPage=20",
+    "observedAt": "2026-12-13T01:07:38.852730+00:00",
+    "rows": [
+      {
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "id": "50807502",
+        "url": "https://github.com/riseandignite/minimail",
+        "discussion_url": "https://news.ycombinator.com/item?id=50807502",
+        "published_at": "2026-12-08T12:47:36Z",
+        "points": 58,
+        "comments": 36
+      }
+    ]
+  },
+  {
+    "query": "Moat",
+    "api": "https://hn.algolia.com/api/v1/search?query=Moat&tags=story&hitsPerPage=20",
+    "observedAt": "2026-12-13T01:07:39.920780+00:00",
+    "rows": []
+  }
+]

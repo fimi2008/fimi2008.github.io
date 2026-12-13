@@ -1,0 +1,69 @@
+{
+  "issue": "2026-12-12",
+  "period": {
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "timezone": "Asia/Shanghai"
+  },
+  "utc_interval": {
+    "inclusive_start": "2026-12-05T16:00:00Z",
+    "exclusive_end": "2026-12-12T16:00:00Z"
+  },
+  "collection_date": "2026-12-13",
+  "last30days": {
+    "source": "mvanhorn/last30days-skill",
+    "ref": "f918b496b021fbc4db270ff3442fabf373a4a5f4",
+    "root_skill_sha256": "f5e9cba2a06d1d3804c6bc73bf50bdd6136e6c847cb38cd9db6692323200085c",
+    "runtime": "Python 3.13",
+    "preflight": "ready",
+    "browserCookies": "off",
+    "native_search": true,
+    "flags": [
+      "--days",
+      "7",
+      "--as-of",
+      "2026-12-12",
+      "--no-browser-cookies",
+      "--search",
+      "reddit,hackernews,github",
+      "--subreddits",
+      "AI_Agents,LLMDevs,LocalLLaMA",
+      "--emit=json",
+      "--save-dir=",
+      "--quick",
+      "--plan",
+      "-"
+    ]
+  },
+  "independent_queries": {
+    "x": [
+      "(\"open source\" OR \"just released\") (AI OR agent) since:2026-12-06 until:2026-12-13"
+    ],
+    "douyin": [
+      "AI 开源 项目 最新"
+    ],
+    "reddit": [
+      "r/LocalLLaMA open source, top, week"
+    ],
+    "web": [
+      "open source AI tools December 6 December 12 2026 github releases",
+      "agent skills December 2026 December 6 December 12 open source released",
+      "Magnitude SSD LLM github inferSSD December 2026",
+      "MiniMax MFlashKV github release December 2026",
+      "\"agent skill\" \"December\" \"2026\" \"8\" release site:github.com"
+    ]
+  },
+  "sourceOutcomes": {
+    "rankRadar": "Both full snapshots archived. Eight unflagged pairs compared; original previous metrics rechecked; two alias pairs verified by repository ID. Invalid/approximate baselines excluded from rates. Observation-time drift disclosed.",
+    "githubTrending": "Browser discovery returned repository links and week counters with error placeholders in headings; not used in the comparison. Current live cutpoint also differs from archived data.",
+    "github": "Authenticated gh verified canonical ID, historical commit README, SKILL.md and Releases. No product execution. Engine returned no GitHub result rows; direct API supplements it.",
+    "skillsSh": "Three single skill details and cumulative directory sampled Dec13 ~09:05. Prior run sampled Dec12, so no seven-day install delta; sparkline dates not assumed.",
+    "x": "Broad query returned eligible posts plus one Dec12 UTC late-night post that is Dec13 Beijing. Latter excluded; sample interactions are not weekly additions.",
+    "douyin": "Broad query and specific original page. Publication Dec9 12:30 verified; public title/description only, not video efficacy review.",
+    "reddit": "Engine partial; browser generic week search and two MFlashKV original posts supplemented with exact DOM timestamps. No statement of exhaustive coverage.",
+    "hackernews": "Engine ok; HN OpenFace discussion verified with Algolia exact publication timestamp and sampled metrics. Satirical high-engagement story excluded from factual tool reporting.",
+    "youtube": "A YouTube safety-video link appeared through HN; no usable transcript or timestamped product test collected. No video-efficacy claims used.",
+    "papers": "arXiv first-version timestamps and abstracts verified; skill evaluation method section read to distinguish task-specific information from general skill benefit."
+  },
+  "privacy": "Only public data, canonical URLs and brief excerpts; no cookies, session/challenge query parameters, credentials, personal private material or debug logs."
+}

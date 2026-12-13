@@ -1,0 +1,29 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "skills workflows",
+      "search_query": "AI agent skills",
+      "ranking_query": "Which open-source skills attracted attention and introduce useful engineering workflows?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 1
+    },
+    {
+      "label": "skill evaluation",
+      "search_query": "agent skill evaluation",
+      "ranking_query": "What evidence tests whether skills improve task results and explains limitations?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 0.8
+    }
+  ]
+}

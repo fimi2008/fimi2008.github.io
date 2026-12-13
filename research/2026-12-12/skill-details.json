@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://www.skills.sh/tt-a1i/archify/archify",
+    "observedAt": "2026-12-13T01:05:30.652Z",
+    "install_display": "204.0K",
+    "installation_command": "$ npx skills add https://github.com/tt-a1i/archify --skill archify",
+    "excerpt": "skills\n/\ntt-a1i\n/\narchify\n/\narchify\narchify\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/tt-a1i/archify --skill archify\nSKILL.md\nArchify\n\nCreate checked standalone HTML as a native diagram or a one-page explainer that answers a question.\n\nRun commands from your working directory. Unless the user names another location, give each new artifact request its own folder .archify/<type>-<slug>-<YYYYMMDD-HHMMSS>/ there (local time, chosen once): keep the candidate and <slug>.html in it and reuse it for repairs. Native diagrams use candidate.json with meta.output relative to the working directory; explainers may use candidate.archify.md and a portable output filename. A later request gets a new folder. Replace bin/archify.mjs in every command with the installed package's absolute path, or its path relative to your working directory; CLI input and output paths resolve from that directory.\n\nFor a native diagram of a real codebase, read Repository authoring while tracing the requested behavior. A system description uses the native steps below; a frozen candidate uses the hando"
+  },
+  {
+    "url": "https://www.skills.sh/rindig/icm-architect/icm-architect",
+    "observedAt": "2026-12-13T01:05:31.815Z",
+    "install_display": "516",
+    "installation_command": "$ npx skills add https://github.com/rindig/icm-architect --skill icm-architect",
+    "excerpt": "skills\n/\nrindig\n/\nicm-architect\n/\nicm-architect\nicm-architect\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/rindig/icm-architect --skill icm-architect\nSKILL.md\nICM Architect\n\nBuild workspaces where the folder structure does the orchestration. One agent, reading the right files at the right moment, replaces a multi-agent framework: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. A person can open any folder and see what state the system is in, because state is just files. The routing files are the catalog: small and stable, they point at the shelves where the content lives.\n\nMethod: Interpretable Context Methodology (Van Clief & McDermott, arXiv:2603.16021, MIT-licensed). It runs in any agent or model that can read files: nothing in a workspace depends on one vendor's tools.\n\nThe invariants\n\nEvery ICM starts from these ten. They are defaults: when you know what works and need a nuanced change, break one on purpose and write why in the nearest CONTEXT.md or AGENTS.md.\n\nShow more\nINSTALLS\n516\nREPOSITORY\nrindig/icm"
+  },
+  {
+    "url": "https://www.skills.sh/exa-labs/agent-skills/exa-search",
+    "observedAt": "2026-12-13T01:05:33.014Z",
+    "install_display": "2.1K",
+    "installation_command": "$ npx skills add https://github.com/exa-labs/agent-skills --skill exa-search",
+    "excerpt": "skills\n/\nexa-labs\n/\nagent-skills\n/\nexa-search\nexa-search\nINSTALLATION\nCommand\nPrompt\n$ npx skills add https://github.com/exa-labs/agent-skills --skill exa-search\nSKILL.md\nExa Search\n\nRequires API key: Get one at https://dashboard.exa.ai/api-keys\n\nHeader: x-api-key: $EXA_API_KEY\n\nUse POST https://api.exa.ai/search for semantic web retrieval, ranked results, and optional result-level extraction in one raw HTTP call. Start with type: \"auto\" for general retrieval. Add contents only when the caller needs page text, highlights, summaries, freshness-controlled crawling, subpages, or extracted links.\n\nQuick Start (cURL)\nBasic search\nShow more\nINSTALLS\n2.1K\nREPOSITORY\nexa-labs/agent-skills\nGITHUB STARS\n81\nFIRST SEEN\nJul 3, 2026\nSECURITY AUDITS\nGen Agent Trust Hub\nPASS\nSocket\nPASS\nSnyk\nWARN"
+  }
+]

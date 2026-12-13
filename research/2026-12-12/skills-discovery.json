@@ -1,0 +1,170 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 19,
+      "sources": [
+        "reddit"
+      ],
+      "summary": "I've been a developer for about 16 years, former tech lead. I'm releasing a small library as open source, and to move fast I let an agent write most of it on the best model I can pay for.\n\nIt worked in about 4 days. Then I started reading it properly before publishing.\n\nThree weeks later I'm still cleaning. Every time I fix one thing there's another underneath it. Error handling that swallows exce",
+      "title": "Cleaning up agent code is taking longer than writing it would have"
+    },
+    {
+      "engagement_total": 58,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "I have one email address which is fed by many groups. I would love to have something like this that had a permission system. So I connect minimail to the root gmail account, and then I can launch an MCP that can only see the emails which were sent to \"blah@1.com\", and the another MCP that can only s... Add the ability to reply to emails via your own custom domain. Gmail has that feature but Google is taking it away starting Jan. Add ability compose a reply in markdown, then you convert to HTML when sending. Add ability to use AI (user supplies API key) to fix grammar mistakes while staying close t... Look into https://pimalaya.org I'm currently testing...",
+      "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "title": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust"
+    },
+    {
+      "engagement_total": 12,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents"
+    },
+    {
+      "engagement_total": 11,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec"
+    },
+    {
+      "engagement_total": 15,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "How do you scope access per agent: one key per organization, or per user?\nHaving built an MCP server, I found the key model the hardest part to get right.",
+      "title": "Show HN: Entity MCP for AI agents \u2013 schema, UI, and RLS/FLS, not raw SQL"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-13T01:04:16.145925Z",
+  "query": "AI agent skills",
+  "results": [
+    {
+      "candidate_id": "https://reddit.com/r/AI_Agents/comments/1yifey2/cleaning_up_agent_code_is_taking_longer_than",
+      "cluster": 0,
+      "engagement": {
+        "num_comments": 33,
+        "score": 19
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.3153,
+      "source": "reddit",
+      "summary": "I've been a developer for about 16 years, former tech lead. I'm releasing a small library as open source, and to move fast I let an agent write most of it on the best model I can pay for.\n\nIt worked in about 4 days. Then I started reading it properly before publishing.\n\nThree weeks later I'm still cleaning. Every time I fix one thing there's another underneath it. Error handling that swallows exce",
+      "title": "Cleaning up agent code is taking longer than writing it would have",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yifey2/cleaning_up_agent_code_is_taking_longer_than/"
+    },
+    {
+      "candidate_id": "https://github.com/riseandignite/minimail",
+      "cluster": 1,
+      "engagement": {
+        "comments": 36,
+        "points": 58
+      },
+      "published_at": "2026-12-08",
+      "relevance_score": 0.261,
+      "source": "hackernews",
+      "summary": "I have one email address which is fed by many groups. I would love to have something like this that had a permission system. So I connect minimail to the root gmail account, and then I can launch an MCP that can only see the emails which were sent to \"blah@1.com\", and the another MCP that can only s... Add the ability to reply to emails via your own custom domain. Gmail has that feature but Google is taking it away starting Jan. Add ability compose a reply in markdown, then you convert to HTML when sending. Add ability to use AI (user supplies API key) to fix grammar mistakes while staying close t... Look into https://pimalaya.org I'm currently testing...",
+      "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail"
+    },
+    {
+      "candidate_id": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "cluster": 2,
+      "engagement": {
+        "comments": 13,
+        "points": 8
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.2445,
+      "source": "hackernews",
+      "summary": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "title": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "url": "https://github.com/Dicklesworthstone/pi_agent_rust"
+    },
+    {
+      "candidate_id": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "cluster": 3,
+      "engagement": {
+        "comments": 1,
+        "points": 12
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.2437,
+      "source": "hackernews",
+      "summary": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+    },
+    {
+      "candidate_id": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "cluster": 4,
+      "engagement": {
+        "comments": 0,
+        "points": 11
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.2344,
+      "source": "hackernews",
+      "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+      "candidate_id": "https://cribbinsb.github.io/nanocodec",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "points": 9
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.2312,
+      "source": "hackernews",
+      "summary": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/"
+    },
+    {
+      "candidate_id": "https://github.com/yourappspace/yourappspace-mcp",
+      "cluster": 6,
+      "engagement": {
+        "comments": 1,
+        "points": 15
+      },
+      "published_at": "2026-12-09",
+      "relevance_score": 0.2026,
+      "source": "hackernews",
+      "summary": "How do you scope access per agent: one key per organization, or per user?\nHaving built an MCP server, I found the key model the hardest part to get right.",
+      "title": "Show HN: Entity MCP for AI agents \u2013 schema, UI, and RLS/FLS, not raw SQL",
+      "url": "https://github.com/yourappspace/yourappspace-mcp"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "hackernews": "ok",
+    "reddit": "partial"
+  },
+  "usage": null,
+  "window_days": 7
+}

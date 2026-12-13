@@ -1,0 +1,56 @@
+{
+  "observedAt": "2026-12-13T01:13:09.209846+00:00",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2612.12725",
+      "published_at": "2026-12-08T08:25:06Z",
+      "finding": "Task-specific skills; section3.3 explicitly identifies location/fix-information confound and weak evidence for general-domain skill benefit."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09352",
+      "published_at": "2026-12-06T03:20:50Z",
+      "finding": "B-Skill uses paired execution evidence to train a model-conditioned skill generator; not an installable universal skill pack."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09588",
+      "published_at": "2026-12-06T10:15:44Z",
+      "finding": "MFlashKV co-design concerns sparse-attention KV history, not arbitrary GPU memory or model weights."
+    },
+    {
+      "url": "https://github.com/MiniMax-AI/MFlashKV/commit/f58813da3003a5a789750e679d200106dac604dd",
+      "published_at": "2026-12-09T20:08:50Z",
+      "beijing_date": "2026-12-10",
+      "finding": "Local NVMe addition postdates Dec7 community posts."
+    },
+    {
+      "url": "https://github.com/exa-labs/agent-skills/releases/tag/v2026.12.10-0b6a56f",
+      "published_at": "2026-12-10T03:26:22Z",
+      "finding": "Search guidance and asynchronous Agent API paging/ polling updates; distinguish individual skill scope."
+    },
+    {
+      "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+      "published_at": "2026-12-06T12:27:08Z",
+      "finding": "Stable release includes layout, export and checking work; capabilities are cumulative, not all newly invented this week."
+    }
+  ],
+  "cli_installation_validation": "skills --help was inspected: add supports --skill and -a/--agent. Installation commands are project-scoped examples; no featured skill was installed or executed.",
+  "excluded_or_unverified": [
+    {
+      "subject": "Specific Mac 180B / 56 tokens-per-second claim",
+      "reason": "Complete benchmark conditions not verified; omitted."
+    },
+    {
+      "subject": "RBesT December8 release claim",
+      "reason": "Search index and primary NEWS/Release dates conflicted; omitted."
+    },
+    {
+      "subject": "High-engagement HN Is your son an open source AI hacker",
+      "reason": "Satire, excluded as factual project evidence."
+    },
+    {
+      "subject": "Dec12T23:56Z Raspberry Pi X post",
+      "reason": "Beijing date Dec13, outside issue."
+    }
+  ],
+  "test_scope": "Acquisition, source review and blog build/link checks only. No featured tool/model/benchmark execution."
+}

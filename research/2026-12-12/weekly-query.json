@@ -1,0 +1,29 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "open source tools",
+      "search_query": "open source AI tools",
+      "ranking_query": "Which open-source AI tools gained substantive community discussion and releases?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 1
+    },
+    {
+      "label": "local inference",
+      "search_query": "local AI inference SSD memory",
+      "ranking_query": "Which local inference projects introduce new memory mechanisms and what are their limits?",
+      "sources": [
+        "reddit",
+        "hackernews",
+        "github"
+      ],
+      "weight": 0.8
+    }
+  ]
+}
